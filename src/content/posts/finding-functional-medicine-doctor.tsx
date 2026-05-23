@@ -231,6 +231,15 @@ export default function Post() {
         patient meets is one I would send my own family to.
       </p>
 
+      <h2 id="related-reading">Related reading from Dr. Kaufman</h2>
+      <ul>
+        <li><Link to="/blog/functional-vs-conventional-medicine">Functional vs. conventional medicine — what the data actually says</Link></li>
+        <li><Link to="/blog/biological-age-test-longevity-blood-panel">Biological age test: what a longevity blood panel actually measures</Link></li>
+        <li><Link to="/blog/leaky-gut-symptoms-and-healing">Leaky gut symptoms — what's real, what's hype</Link></li>
+        <li><Link to="/blog/perimenopause-vs-menopause">Perimenopause vs. menopause — the physician's guide</Link></li>
+      </ul>
+
+
       <p className="text-sm italic mt-12">
         <strong>Medical disclaimer.</strong> This article is educational only. It is not medical
         advice and does not create a doctor-patient relationship. See the full{' '}

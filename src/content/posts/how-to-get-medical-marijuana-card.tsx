@@ -208,6 +208,15 @@ export default function Post() {
         </a>.
       </p>
 
+      <h2 id="related-reading">Related reading from Dr. Kaufman</h2>
+      <ul>
+        <li><Link to="/blog/cannabis-and-chronic-pain-evidence-2026">Cannabis and chronic pain — what the 2026 evidence actually shows</Link></li>
+        <li><Link to="/blog/cbd-vs-thc-for-anxiety">CBD vs. THC for anxiety — what a physician recommends</Link></li>
+        <li><Link to="/blog/cant-sleep-through-the-night">Can't sleep through the night? A physician's protocol</Link></li>
+        <li><Link to="/blog/finding-functional-medicine-doctor">How to find a functional medicine doctor</Link></li>
+      </ul>
+
+
       <p className="text-sm italic mt-12">
         <strong>Medical disclaimer.</strong> This article is educational only. It is not
         medical advice and does not create a doctor-patient relationship. State laws change

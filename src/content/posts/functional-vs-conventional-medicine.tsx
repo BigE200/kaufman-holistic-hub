@@ -246,6 +246,15 @@ export default function Post() {
         </a>.
       </p>
 
+      <h2 id="related-reading">Related reading from Dr. Kaufman</h2>
+      <ul>
+        <li><Link to="/blog/finding-functional-medicine-doctor">How to find a functional medicine doctor — the 7-question checklist</Link></li>
+        <li><Link to="/blog/biological-age-test-longevity-blood-panel">Biological age test — what a longevity blood panel really measures</Link></li>
+        <li><Link to="/blog/leaky-gut-symptoms-and-healing">Leaky gut — what's real, what's hype</Link></li>
+        <li><Link to="/blog/glp-1-functional-medicine-perspective">GLP-1 medications — a functional medicine perspective</Link></li>
+      </ul>
+
+
       <p className="text-sm italic mt-12">
         <strong>Medical disclaimer.</strong> This article is educational only. It is not
         medical advice and does not create a doctor-patient relationship. See the full{' '}
