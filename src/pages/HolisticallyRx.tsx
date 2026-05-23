@@ -30,6 +30,9 @@ const HolisticallyRx = () => {
         keywords="integrative medicine near me, functional medicine near me, holistic medicine near me, telehealth functional medicine, Holistically Rx"
         canonical="https://drerickkaufman.com/holistically-rx"
       />
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(hrxSchema)}</script>
+      </Helmet>
       <Navigation />
       
       <main>

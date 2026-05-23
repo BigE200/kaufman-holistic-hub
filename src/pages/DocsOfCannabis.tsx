@@ -35,6 +35,9 @@ const DocsOfCannabis = () => {
         keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, Docs of Cannabis"
         canonical="https://drerickkaufman.com/docs-of-cannabis"
       />
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(docSchema)}</script>
+      </Helmet>
       <Navigation />
 
       <main>
