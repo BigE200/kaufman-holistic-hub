@@ -69,15 +69,15 @@ const LeadMagnetSection = () => {
   const benefits = [
     {
       icon: BookOpen,
-      text: 'The 4 Pillars of Whole-Person Health — explained in plain language',
+      text: 'The 7 questions to ask any functional medicine doctor before booking',
     },
     {
       icon: Microscope,
-      text: 'What the research actually says about integrative vs. conventional care',
+      text: 'Red flags that signal marketing-driven (not evidence-driven) practices',
     },
     {
       icon: Users,
-      text: 'How to find and evaluate a vetted integrative medicine provider',
+      text: 'How to verify credentials, insurance coverage, and transparent pricing',
     },
   ];
 
@@ -94,15 +94,15 @@ const LeadMagnetSection = () => {
               </div>
 
               <p className="text-sm font-semibold text-white/60 uppercase tracking-widest mb-3">
-                Free Guide
+                Free Checklist
               </p>
 
               <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4 leading-tight">
-                The EKMD Guide to Integrative Health
+                The 7-Question Checklist for Choosing a Functional Medicine Doctor
               </h2>
 
               <p className="text-white/75 mb-8 leading-relaxed">
-                A practical, evidence-based introduction to whole-person care — written by a medical scientist with 30+ years of clinical experience and 232 peer-reviewed citations.
+                What every patient should ask before their first appointment — written by Dr. Erick Kaufman, MD, a medical scientist with 30+ years of clinical experience and 232 peer-reviewed citations.
               </p>
 
               <div className="space-y-4">
@@ -191,7 +191,7 @@ const LeadMagnetSection = () => {
                         Sending…
                       </>
                     ) : (
-                      'Send Me the Free Guide'
+                      'Send Me the Checklist'
                     )}
                   </button>
                 </form>

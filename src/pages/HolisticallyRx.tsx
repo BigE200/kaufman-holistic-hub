@@ -8,9 +8,10 @@ import { ExternalLink, Heart, Stethoscope, Users, ShoppingBag, FlaskConical, Lea
 const HolisticallyRx = () => {
   return (
     <div className="min-h-screen bg-white">
-      <SEOHead 
-        title="Holistically Rx — Whole Person Care & Integrative Medicine | Dr. Erick Kaufman"
-        description="Holistically Rx (HRx) is Dr. Kaufman's platform for whole-person, integrative care. Connect with vetted independent providers and access the HRx supplement dispensary powered by Fullscript."
+      <SEOHead
+        title="Integrative Medicine Near Me — Holistically Rx Provider Network"
+        description="Holistically Rx connects you with vetted functional and integrative medicine providers via secure telehealth. Whole-person care, professional-grade supplements through Fullscript."
+        keywords="integrative medicine near me, functional medicine near me, holistic medicine near me, telehealth functional medicine, Holistically Rx, HRx supplements"
         canonical="https://drerickkaufman.com/holistically-rx"
       />
       <Navigation />
