@@ -77,6 +77,29 @@ const BlogPost = () => {
 
       <main role="main" id="main-content">
         <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-6 text-sm text-medical-gray-600"
+          >
+            <ol className="flex flex-wrap items-center gap-1.5">
+              <li>
+                <Link to="/" className="hover:text-medical-primary hover:underline">
+                  Home
+                </Link>
+              </li>
+              <li aria-hidden="true" className="text-medical-gray-400">/</li>
+              <li>
+                <Link to="/blog" className="hover:text-medical-primary hover:underline">
+                  Blog
+                </Link>
+              </li>
+              <li aria-hidden="true" className="text-medical-gray-400">/</li>
+              <li className="text-professional-navy font-medium truncate max-w-[60ch]" aria-current="page">
+                {post.title}
+              </li>
+            </ol>
+          </nav>
+
           <Link
             to="/blog"
             className="inline-flex items-center gap-1 text-medical-primary text-sm font-medium mb-8 hover:underline"
