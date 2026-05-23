@@ -211,7 +211,7 @@ export default function Post() {
         <li>Pressure to stop conventional medications immediately.</li>
         <li>Refusal to coordinate with your primary care physician.</li>
         <li>Promises of cure for chronic disease.</li>
-        <li>Supplement revenue >40% of the practice.</li>
+        <li>Supplement revenue {'>'} 40% of the practice.</li>
         <li>Vague pricing or surprise charges after the visit.</li>
       </ul>
 
