@@ -87,10 +87,9 @@ const SEOEnhancements = ({ structuredData, hreflang = [], breadcrumbs = [] }: SE
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:creator" content="@drerikkaufman" />
       
-      {/* Medical-specific meta tags */}
-      <meta name="medical-specialties" content="Integrative Medicine, Alternative Medicine, Medical Cannabis" />
-      <meta name="healthcare-provider" content="Licensed Physician" />
-      <meta name="telehealth-services" content="Available" />
+      {/* Authority-hub meta tags (Dr. Kaufman is not in active clinical practice) */}
+      <meta name="content-type" content="Health education and provider network referrals" />
+      <meta name="editorial-role" content="Medical scientist, educator, founder" />
     </Helmet>
   );
 };

@@ -10,7 +10,8 @@ import LeadMagnetSection from '@/components/LeadMagnetSection';
 import AIChat from '@/components/AIChat';
 import ErrorBoundary from '@/components/ErrorBoundary';
 import SEOHead from '@/components/SEOHead';
-import { PersonSchema, WebSiteSchema, MedicalServiceSchema, FAQSchema } from '@/components/StructuredData';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
+import { PersonSchema, WebSiteSchema, FAQSchema } from '@/components/StructuredData';
 
 const Index = () => {
   return (
@@ -25,8 +26,8 @@ const Index = () => {
       {/* Structured Data for SEO */}
       <PersonSchema
         name="Dr. Erick Kaufman, MD"
-        jobTitle="Medical Scientist & Healthcare Systems Builder"
-        description="Board-certified physician with 30+ years of experience and 232 peer-reviewed citations. Founder of Holistically Rx and Docs of Cannabis. Connecting patients with vetted integrative medicine providers."
+        jobTitle="Medical Scientist, Educator & Healthcare Systems Builder"
+        description="Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Holistically Rx and Docs of Cannabis. Not currently in direct clinical practice — connects patients with vetted, independent licensed providers."
         url="https://drerickkaufman.com"
         image="https://drerickkaufman.com/dr-kaufman-social.jpg"
         sameAs={[
@@ -36,7 +37,6 @@ const Index = () => {
         ]}
       />
       <WebSiteSchema />
-      <MedicalServiceSchema />
       <FAQSchema
         questions={[
           {
