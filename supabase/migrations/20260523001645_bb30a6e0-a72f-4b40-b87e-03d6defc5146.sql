@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS public.kaufman_newsletter_subscribers CASCADE;
