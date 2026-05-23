@@ -93,6 +93,7 @@ const Index = () => {
         </main>
       </ErrorBoundary>
 
+      <DisclaimerBanner />
       <Footer />
 
       <ErrorBoundary fallback={null}>
