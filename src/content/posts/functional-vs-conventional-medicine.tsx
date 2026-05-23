@@ -219,6 +219,33 @@ export default function Post() {
         Both make the rest of your care better.
       </p>
 
+      <p>
+        For practical examples of this hybrid approach in action, see the Holistically Rx
+        clinical team's writing on{' '}
+        <a
+          href="https://holisticallyrx.com/health-blog/what-is-continuous-glucose-monitoring"
+          target="_blank"
+          rel="noopener"
+        >
+          continuous glucose monitoring
+        </a>{' '}
+        and{' '}
+        <a
+          href="https://holisticallyrx.com/health-blog/unlock-your-weight-loss-potential-with-oral-tirzepatide"
+          target="_blank"
+          rel="noopener"
+        >
+          oral tirzepatide for weight loss
+        </a>, and the Docs of Cannabis team's{' '}
+        <a
+          href="https://docsofcannabis.com/blog/the-ultimate-guide-to-the-best-marijuana-strains-for-pain-management"
+          target="_blank"
+          rel="noopener"
+        >
+          strain guide for chronic pain
+        </a>.
+      </p>
+
       <p className="text-sm italic mt-12">
         <strong>Medical disclaimer.</strong> This article is educational only. It is not
         medical advice and does not create a doctor-patient relationship. See the full{' '}

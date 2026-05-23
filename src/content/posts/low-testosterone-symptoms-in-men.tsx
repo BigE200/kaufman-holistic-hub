@@ -320,7 +320,17 @@ export default function Post() {
         >
           seven-question guide to finding a functional medicine doctor
         </Link>{' '}
-        applies here line-for-line.
+        applies here line-for-line. Body composition matters more than the scale in T
+        management — the Holistically Rx team's primer on{' '}
+        <a
+          href="https://holisticallyrx.com/health-blog/what-is-continuous-glucose-monitoring"
+          target="_blank"
+          rel="noopener"
+          className="text-medical-primary"
+        >
+          continuous glucose monitoring
+        </a>{' '}
+        is a useful companion for the metabolic side of the workup.
       </p>
 
       <h2 id="bottom-line">The bottom line</h2>

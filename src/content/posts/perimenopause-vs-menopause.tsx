@@ -237,7 +237,16 @@ export default function Post() {
         medicine doctor</Link>. For how functional and conventional medicine fit together
         across a complete plan, see{' '}
         <Link to="/blog/functional-vs-conventional-medicine">functional vs. conventional
-        medicine</Link>.
+        medicine</Link>. Because so much of the perimenopausal metabolic shift shows up
+        on glucose curves before it shows up on a scale, the Holistically Rx primer on{' '}
+        <a
+          href="https://holisticallyrx.com/health-blog/what-is-continuous-glucose-monitoring"
+          target="_blank"
+          rel="noopener"
+        >
+          continuous glucose monitoring
+        </a>{' '}
+        is a useful companion read.
       </p>
 
       <p className="text-sm italic mt-12">
