@@ -1,5 +1,6 @@
 import { ComponentType } from 'react';
 import findingFmd, { meta as findingFmdMeta } from './posts/finding-functional-medicine-doctor';
+import fmVsConventional, { meta as fmVsConventionalMeta } from './posts/functional-vs-conventional-medicine';
 
 export interface PostMeta {
   slug: string;
@@ -21,6 +22,7 @@ export interface Post extends PostMeta {
 // Authoritative, in-repo content registry. Add new posts here.
 export const posts: Post[] = [
   { ...findingFmdMeta, Component: findingFmd },
+  { ...fmVsConventionalMeta, Component: fmVsConventional },
 ].sort((a, b) => (a.date < b.date ? 1 : -1));
 
 export function getPost(slug: string): Post | undefined {
