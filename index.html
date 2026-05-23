@@ -73,7 +73,7 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Person",
+          "@type": ["Person", "Physician"],
           "@id": "https://drerickkaufman.com/#person",
           "name": "Dr. Erick Kaufman",
           "givenName": "Erick",
@@ -85,7 +85,8 @@
           "image": "https://drerickkaufman.com/dr-kaufman-headshot.jpg",
           "description": "Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Holistically Rx and Docs of Cannabis. Builds vetted, independent provider networks for integrative medicine and medical cannabis care.",
           "disambiguatingDescription": "Dr. Kaufman holds an active medical degree but is not currently in direct clinical practice. He serves as authority, educator, and founder of healthcare networks where care is delivered by independent licensed providers.",
-          "knowsAbout": ["Functional Medicine", "Integrative Medicine", "Medical Cannabis Policy", "Cannabinoid Science", "Healthcare Systems Design", "Evidence-Based Medicine"],
+          "medicalSpecialty": ["https://schema.org/Internal", "Functional Medicine", "Integrative Medicine", "Cannabinoid Medicine"],
+          "knowsAbout": ["Functional Medicine", "Integrative Medicine", "Medical Cannabis Policy", "Cannabinoid Science", "Healthcare Systems Design", "Evidence-Based Medicine", "Perimenopause", "GLP-1 Receptor Agonists", "Sleep Medicine", "Chronic Pain"],
           "alumniOf": {"@type": "EducationalOrganization", "name": "United States Medical Training"},
           "worksFor": {"@id": "https://drerickkaufman.com/#organization"},
           "founder": [

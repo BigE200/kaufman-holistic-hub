@@ -18,8 +18,9 @@ const BlogPost = () => {
   const url = `https://drerickkaufman.com/blog/${post.slug}`;
   const articleSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': ['MedicalWebPage', 'Article'],
     headline: post.title,
+    name: post.title,
     description: post.description,
     datePublished: post.date,
     dateModified: post.date,
@@ -27,14 +28,18 @@ const BlogPost = () => {
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     author: {
-      '@type': 'Person',
+      '@type': ['Person', 'Physician'],
       '@id': 'https://drerickkaufman.com/#person',
       name: post.author,
       url: 'https://drerickkaufman.com/about',
     },
+    reviewedBy: { '@id': 'https://drerickkaufman.com/#person' },
     publisher: { '@id': 'https://drerickkaufman.com/#organization' },
     keywords: post.tags.join(', '),
     articleSection: post.category,
+    audience: { '@type': 'MedicalAudience', audienceType: 'Patient' },
+    isFamilyFriendly: true,
+    citation: 'Based on peer-reviewed clinical literature current as of publication date.',
   };
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
