@@ -84,7 +84,7 @@ const Contact = () => {
                 <h2 className="text-2xl font-semibold text-professional-navy mb-6">
                   Send a Message
                 </h2>
-                <ContactForm onSubmit={handleFormSubmit} />
+                <ContactForm />
               </div>
             </div>
 
