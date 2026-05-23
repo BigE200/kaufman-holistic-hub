@@ -3,169 +3,184 @@ import Footer from '@/components/Footer';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 import { Button } from '@/components/ui/button';
-import { ExternalLink, Leaf, Shield, Users, BookOpen } from 'lucide-react';
+import { ExternalLink, Leaf, Shield, Users, Star, CheckCircle } from 'lucide-react';
 
 const DocsOfCannabis = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEOHead 
-        title="Docs of Cannabis - Medical Cannabis Consultation | Dr. Erick Kaufman"
-        description="Connect with Docs of Cannabis for expert medical cannabis consultation and education. Professional guidance for cannabis-based therapeutics and treatment options."
+      <SEOHead
+        title="Medical Marijuana Doctor Online — Docs of Cannabis"
+        description="Connect with a licensed medical marijuana doctor through Docs of Cannabis. 45,000+ patients served, 4.6/5 Trustpilot rating, 1,200+ vetted physicians. State-law-compliant evaluations online."
+        keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, online medical marijuana card, Docs of Cannabis"
         canonical="https://drerickkaufman.com/docs-of-cannabis"
       />
       <Navigation />
-      
+
       <main>
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-medical-primary-light to-medical-accent-light py-16 lg:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
+              <div className="inline-block bg-medical-primary/10 text-medical-primary text-sm font-semibold px-4 py-1 rounded-full mb-4 uppercase tracking-wide">
+                Founded by Dr. Erick Kaufman, MD
+              </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-professional-navy mb-6">
-                Docs of Cannabis
+                Medical Marijuana Doctors, Online
               </h1>
-              <p className="text-xl md:text-2xl text-medical-gray-600 mb-8 max-w-3xl mx-auto">
-                Expert Medical Cannabis Consultation and Education
+              <p className="text-xl md:text-2xl text-medical-gray-600 mb-6 max-w-3xl mx-auto">
+                Docs of Cannabis connects patients with licensed physicians for safe, state-law-compliant medical cannabis evaluations.
               </p>
+
+              {/* Social proof row */}
+              <div className="flex flex-wrap justify-center items-center gap-6 sm:gap-10 mb-8 text-professional-navy">
+                <div className="text-center">
+                  <div className="text-3xl font-bold">45,000+</div>
+                  <div className="text-xs uppercase tracking-wide text-medical-gray-500">Patients Served</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold flex items-center justify-center gap-1">
+                    4.6 <Star className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                  </div>
+                  <div className="text-xs uppercase tracking-wide text-medical-gray-500">Trustpilot Rating</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold">1,200+</div>
+                  <div className="text-xs uppercase tracking-wide text-medical-gray-500">Licensed Physicians</div>
+                </div>
+              </div>
+
               <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <Button 
+                <Button
                   size="lg"
                   className="bg-medical-primary text-white hover:bg-medical-accent"
                   asChild
                 >
-                  <a 
-                    href="https://docsofcannabis.com" 
-                    target="_blank" 
+                  <a
+                    href="https://docsofcannabis.com"
+                    target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center"
                   >
-                    Visit Docs of Cannabis
+                    Find a Cannabis Doctor
                     <ExternalLink className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
               </div>
+              <p className="text-xs text-medical-gray-400 mt-4">
+                EKMD connects patients with independent licensed physicians and does not provide direct medical care.
+              </p>
             </div>
           </div>
         </section>
 
-        {/* About Section */}
+        {/* What it does Section */}
         <section className="py-16 lg:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <h2 className="text-3xl md:text-4xl font-bold text-professional-navy mb-6">
-                  Professional Cannabis Medicine Expertise
+                  An Online Medical Cannabis Card, Done Right
                 </h2>
                 <p className="text-lg text-medical-gray-600 mb-6">
-                  Docs of Cannabis is our trusted partner specializing in medical cannabis 
-                  consultation and education. They provide evidence-based guidance for patients 
-                  exploring cannabis-based therapeutics as part of their treatment plan.
+                  Docs of Cannabis (DOC) was founded by Dr. Erick Kaufman to give patients a safe, compliant path to medical cannabis — guided by physicians who actually know the science, not a forms factory.
                 </p>
                 <p className="text-lg text-medical-gray-600 mb-8">
-                  With a focus on safety, efficacy, and patient education, Docs of Cannabis 
-                  helps patients navigate the complex landscape of medical cannabis with 
-                  professional oversight and support.
+                  Every consultation runs through a licensed physician in your state. Every recommendation is grounded in current evidence on dosing, drug interactions, and condition-specific protocols.
                 </p>
                 <div className="space-y-4">
-                  <div className="flex items-center">
-                    <Leaf className="h-6 w-6 text-medical-primary mr-3" />
-                    <span className="text-medical-gray-700">Evidence-based cannabis medicine</span>
+                  <div className="flex items-start">
+                    <CheckCircle className="h-6 w-6 text-medical-primary mr-3 flex-shrink-0 mt-0.5" />
+                    <span className="text-medical-gray-700">Licensed physicians in your state — fully compliant evaluations</span>
                   </div>
-                  <div className="flex items-center">
-                    <Shield className="h-6 w-6 text-medical-primary mr-3" />
-                    <span className="text-medical-gray-700">Safe and regulated approach</span>
+                  <div className="flex items-start">
+                    <CheckCircle className="h-6 w-6 text-medical-primary mr-3 flex-shrink-0 mt-0.5" />
+                    <span className="text-medical-gray-700">Secure telehealth — no clinic visit required in most states</span>
                   </div>
-                  <div className="flex items-center">
-                    <BookOpen className="h-6 w-6 text-medical-primary mr-3" />
-                    <span className="text-medical-gray-700">Comprehensive patient education</span>
+                  <div className="flex items-start">
+                    <CheckCircle className="h-6 w-6 text-medical-primary mr-3 flex-shrink-0 mt-0.5" />
+                    <span className="text-medical-gray-700">Evidence-based dosing and strain guidance for your condition</span>
                   </div>
-                  <div className="flex items-center">
-                    <Users className="h-6 w-6 text-medical-primary mr-3" />
-                    <span className="text-medical-gray-700">Expert medical oversight</span>
+                  <div className="flex items-start">
+                    <CheckCircle className="h-6 w-6 text-medical-primary mr-3 flex-shrink-0 mt-0.5" />
+                    <span className="text-medical-gray-700">Founder-led: built by an MD with 232 peer-reviewed citations</span>
                   </div>
                 </div>
               </div>
               <div className="bg-medical-gray-50 rounded-2xl p-8">
                 <h3 className="text-2xl font-semibold text-professional-navy mb-6">
-                  Services Offered
+                  Common Qualifying Conditions
                 </h3>
-                <ul className="space-y-4 text-medical-gray-600">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-medical-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    Medical cannabis consultations
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-medical-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    Patient education and guidance
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-medical-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    Dosage and administration support
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-medical-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    Treatment monitoring and follow-up
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-medical-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    Cannabis medicine research insights
-                  </li>
+                <ul className="space-y-3 text-medical-gray-600">
+                  {[
+                    'Chronic pain',
+                    'PTSD and anxiety',
+                    'Cancer and chemotherapy side effects',
+                    'Epilepsy and seizure disorders',
+                    'Multiple sclerosis',
+                    'Glaucoma',
+                    'Severe nausea',
+                    'Inflammatory conditions',
+                  ].map((c) => (
+                    <li key={c} className="flex items-start">
+                      <span className="w-2 h-2 bg-medical-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                      {c}
+                    </li>
+                  ))}
                 </ul>
+                <p className="text-xs text-medical-gray-500 mt-6">
+                  Qualifying conditions vary by state. Your DOC physician will confirm eligibility during your consultation.
+                </p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Educational Focus Section */}
+        {/* Why DOC Section */}
         <section className="py-16 lg:py-20 bg-medical-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-professional-navy mb-6">
-                Evidence-Based Cannabis Medicine
+                Why 45,000+ Patients Chose DOC
               </h2>
               <p className="text-xl text-medical-gray-600 max-w-3xl mx-auto">
-                Cannabis medicine is rapidly evolving with new research and therapeutic applications. 
-                Our partners at Docs of Cannabis stay current with the latest developments to provide 
-                the most informed guidance.
+                Most online cannabis-card services are forms-only. DOC is physician-led, evidence-based, and built by an MD who has spent his career fighting for safer, more transparent healthcare.
               </p>
             </div>
-            
+
             <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-white rounded-xl p-8 shadow-sm">
-                <div className="w-12 h-12 bg-medical-primary-light rounded-lg flex items-center justify-center mb-6">
-                  <BookOpen className="h-6 w-6 text-medical-primary" />
-                </div>
-                <h3 className="text-xl font-semibold text-professional-navy mb-4">
-                  Patient Education
-                </h3>
-                <p className="text-medical-gray-600">
-                  Comprehensive education about cannabis medicine, including benefits, risks, 
-                  and proper usage for optimal therapeutic outcomes.
-                </p>
-              </div>
-              
               <div className="bg-white rounded-xl p-8 shadow-sm">
                 <div className="w-12 h-12 bg-medical-primary-light rounded-lg flex items-center justify-center mb-6">
                   <Shield className="h-6 w-6 text-medical-primary" />
                 </div>
                 <h3 className="text-xl font-semibold text-professional-navy mb-4">
-                  Safety First
+                  State-Law Compliant
                 </h3>
                 <p className="text-medical-gray-600">
-                  Prioritizing patient safety through careful assessment, monitoring, 
-                  and adherence to medical cannabis best practices.
+                  Every evaluation follows the specific medical-cannabis statutes of your state — no gray-area workarounds, no compliance surprises.
                 </p>
               </div>
-              
+
+              <div className="bg-white rounded-xl p-8 shadow-sm">
+                <div className="w-12 h-12 bg-medical-primary-light rounded-lg flex items-center justify-center mb-6">
+                  <Users className="h-6 w-6 text-medical-primary" />
+                </div>
+                <h3 className="text-xl font-semibold text-professional-navy mb-4">
+                  Real Physicians, Not Forms
+                </h3>
+                <p className="text-medical-gray-600">
+                  1,200+ licensed physicians who actually examine your case and tailor recommendations to your condition, medications, and goals.
+                </p>
+              </div>
+
               <div className="bg-white rounded-xl p-8 shadow-sm">
                 <div className="w-12 h-12 bg-medical-primary-light rounded-lg flex items-center justify-center mb-6">
                   <Leaf className="h-6 w-6 text-medical-primary" />
                 </div>
                 <h3 className="text-xl font-semibold text-professional-navy mb-4">
-                  Personalized Care
+                  Evidence-Based Dosing
                 </h3>
                 <p className="text-medical-gray-600">
-                  Tailored cannabis medicine recommendations based on individual patient 
-                  needs, conditions, and treatment goals.
+                  Start-low, go-slow protocols grounded in current cannabis research — including drug-interaction screening and follow-up support.
                 </p>
               </div>
             </div>
@@ -176,27 +191,29 @@ const DocsOfCannabis = () => {
         <section className="bg-professional-navy py-16 lg:py-20">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-              Explore Medical Cannabis Options
+              Get a Medical Marijuana Card from a Real Doctor
             </h2>
             <p className="text-xl text-medical-gray-300 mb-8">
-              Connect with Docs of Cannabis to learn more about medical cannabis 
-              consultation and how it may fit into your healthcare journey.
+              Book an online evaluation with a state-licensed physician through Docs of Cannabis. Safe, compliant, evidence-based.
             </p>
-            <Button 
+            <Button
               size="lg"
               className="bg-medical-primary text-white hover:bg-medical-accent"
               asChild
             >
-              <a 
-                href="https://docsofcannabis.com" 
-                target="_blank" 
+              <a
+                href="https://docsofcannabis.com"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center"
               >
-                Learn More
+                Start Your Evaluation
                 <ExternalLink className="ml-2 h-5 w-5" />
               </a>
             </Button>
+            <p className="text-xs text-medical-gray-400 mt-6">
+              EKMD refers patients to independent licensed physicians. It does not provide direct medical care, diagnosis, or treatment.
+            </p>
           </div>
         </section>
       </main>
