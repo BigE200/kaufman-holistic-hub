@@ -2,6 +2,7 @@ import { ComponentType } from 'react';
 import findingFmd, { meta as findingFmdMeta } from './posts/finding-functional-medicine-doctor';
 import fmVsConventional, { meta as fmVsConventionalMeta } from './posts/functional-vs-conventional-medicine';
 import mmjCard, { meta as mmjCardMeta } from './posts/how-to-get-medical-marijuana-card';
+import cannabisPain, { meta as cannabisPainMeta } from './posts/cannabis-and-chronic-pain-evidence-2026';
 
 export interface PostMeta {
   slug: string;
@@ -25,6 +26,7 @@ export const posts: Post[] = [
   { ...findingFmdMeta, Component: findingFmd },
   { ...fmVsConventionalMeta, Component: fmVsConventional },
   { ...mmjCardMeta, Component: mmjCard },
+  { ...cannabisPainMeta, Component: cannabisPain },
 ].sort((a, b) => (a.date < b.date ? 1 : -1));
 
 export function getPost(slug: string): Post | undefined {
