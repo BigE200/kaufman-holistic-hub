@@ -17,8 +17,9 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <SEOHead
         canonical="https://drerickkaufman.com/"
-        title="Dr. Erick Kaufman, MD | Integrative Medicine & Cannabis Care"
-        description="Medical scientist Dr. Erick Kaufman, MD connects patients with vetted integrative medicine and medical cannabis providers via Holistically Rx and Docs of Cannabis."
+        title="Functional Medicine Doctor Network | Dr. Erick Kaufman, MD"
+        description="Find a vetted functional medicine doctor through Dr. Erick Kaufman's provider network. Whole-person care, telehealth-ready, evidence-based — built by an MD with 232 peer-reviewed citations."
+        keywords="functional medicine doctor, functional medicine near me, integrative medicine near me, holistic medicine doctor, telehealth functional medicine, Dr Erick Kaufman MD"
       />
 
       {/* Structured Data for SEO */}
