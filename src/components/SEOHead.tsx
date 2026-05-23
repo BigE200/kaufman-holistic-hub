@@ -61,7 +61,7 @@ const SEOHead = ({
       <meta name="health-topic" content="Integrative Medicine, Alternative Medicine, Medical Cannabis" />
       
       {/* Structured Data Indicators */}
-      <meta name="schema-type" content="Person, MedicalBusiness, WebPage" />
+      <meta name="schema-type" content="Person, Organization, WebPage" />
     </Helmet>
   );
 };

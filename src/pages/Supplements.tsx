@@ -2,6 +2,7 @@ import { ArrowRight, ShieldCheck, Truck, FlaskConical, Star, ExternalLink } from
 import { Button } from '@/components/ui/button';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 
@@ -231,6 +232,7 @@ const Supplements = () => {
         </section>
       </main>
 
+      <DisclaimerBanner />
       <Footer />
 
       <AIChat />

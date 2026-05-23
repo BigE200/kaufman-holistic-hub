@@ -1,6 +1,7 @@
 import { Mail, Phone, MapPin, Clock, Shield, Award } from 'lucide-react';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import ContactForm from '@/components/forms/ContactForm';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
@@ -181,6 +182,7 @@ const Contact = () => {
         </ErrorBoundary>
       </main>
       
+      <DisclaimerBanner />
       <Footer />
       <AIChat />
     </div>

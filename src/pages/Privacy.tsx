@@ -1,5 +1,6 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import SEOHead from '@/components/SEOHead';
 
 const Privacy = () => {
@@ -319,7 +320,8 @@ const Privacy = () => {
           </div>
         </main>
         
-        <Footer />
+        <DisclaimerBanner />
+      <Footer />
       </div>
     </>
   );

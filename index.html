@@ -66,7 +66,7 @@
     <!-- Canonical URL -->
     <link rel="canonical" href="https://drerickkaufman.com/" />
     
-    <!-- Enhanced JSON-LD Structured Data for SEO -->
+    <!-- Enhanced JSON-LD Structured Data for SEO (Authority Hub Model) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -79,39 +79,62 @@
           "familyName": "Kaufman",
           "honorificPrefix": "Dr.",
           "honorificSuffix": "MD",
-          "jobTitle": "Board Certified Integrative Medicine Physician",
+          "jobTitle": "Medical Scientist, Educator & Healthcare Systems Builder",
           "url": "https://drerickkaufman.com",
           "image": "https://drerickkaufman.com/dr-kaufman-headshot.jpg",
-          "description": "Board certified physician specializing in integrative medicine and medical cannabis with expertise in holistic healthcare approaches",
-          "medicalSpecialty": ["Integrative Medicine", "Medical Cannabis", "Holistic Healthcare", "Alternative Medicine"],
-          "address": {
-            "@type": "PostalAddress",
-            "addressRegion": "Oklahoma",
-            "addressCountry": "US"
-          },
-          "knowsAbout": ["Integrative Medicine", "Medical Cannabis", "Holistic Health", "Alternative Medicine", "Chronic Pain Management"],
-          "hasCredential": "Board Certified Physician"
+          "description": "Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Holistically Rx and Docs of Cannabis. Builds vetted, independent provider networks for integrative medicine and medical cannabis care.",
+          "disambiguatingDescription": "Dr. Kaufman holds an active medical degree but is not currently in direct clinical practice. He serves as authority, educator, and founder of healthcare networks where care is delivered by independent licensed providers.",
+          "knowsAbout": ["Functional Medicine", "Integrative Medicine", "Medical Cannabis Policy", "Cannabinoid Science", "Healthcare Systems Design", "Evidence-Based Medicine"],
+          "alumniOf": {"@type": "EducationalOrganization", "name": "United States Medical Training"},
+          "worksFor": {"@id": "https://drerickkaufman.com/#organization"},
+          "founder": [
+            {"@id": "https://holisticallyrx.com/#organization"},
+            {"@id": "https://docsofcannabis.com/#organization"}
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/c-erick-kaufman-md-32a76b26",
+            "https://holisticallyrx.com",
+            "https://docsofcannabis.com"
+          ]
         },
         {
-          "@type": "MedicalBusiness",
-          "@id": "https://drerickkaufman.com/#medicalbusiness",
-          "name": "Dr. Erick Kaufman MD Practice",
+          "@type": "Organization",
+          "@id": "https://drerickkaufman.com/#organization",
+          "name": "EKMD LLC",
+          "alternateName": "Dr. Erick Kaufman, MD",
           "url": "https://drerickkaufman.com",
+          "logo": "https://drerickkaufman.com/dr-kaufman-headshot.jpg",
+          "description": "Authority hub and education platform founded by Dr. Erick Kaufman, MD. Connects patients and clinicians with vetted, independent provider networks for functional medicine, integrative care, and medical cannabis.",
           "founder": {"@id": "https://drerickkaufman.com/#person"},
-          "medicalSpecialty": "Integrative Medicine",
-          "availableService": [
-            {"@type": "MedicalTherapy", "name": "Telehealth Consultations"},
-            {"@type": "MedicalTherapy", "name": "Medical Cannabis Evaluations"},
-            {"@type": "MedicalTherapy", "name": "Integrative Health Consultations"}
+          "subOrganization": [
+            {
+              "@type": "Organization",
+              "@id": "https://holisticallyrx.com/#organization",
+              "name": "Holistically Rx",
+              "url": "https://holisticallyrx.com",
+              "description": "Independent provider network delivering evidence-based functional and integrative medicine via telehealth."
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://docsofcannabis.com/#organization",
+              "name": "Docs of Cannabis",
+              "url": "https://docsofcannabis.com",
+              "description": "Nationwide network of state-licensed physicians providing compliant medical cannabis evaluations. 45,000+ patients served, 4.6/5 Trustpilot rating."
+            }
+          ],
+          "sameAs": [
+            "https://holisticallyrx.com",
+            "https://docsofcannabis.com",
+            "https://www.linkedin.com/in/c-erick-kaufman-md-32a76b26"
           ]
         },
         {
           "@type": "WebSite",
           "@id": "https://drerickkaufman.com/#website",
           "url": "https://drerickkaufman.com",
-          "name": "Dr. Erick Kaufman MD - Integrative Medicine",
-          "description": "Professional website of Dr. Erick Kaufman, board certified integrative medicine physician",
-          "publisher": {"@id": "https://drerickkaufman.com/#person"},
+          "name": "Dr. Erick Kaufman, MD — Authority Hub",
+          "description": "Education and authority hub for functional medicine, integrative care, and medical cannabis. Care delivered by independent providers via Holistically Rx and Docs of Cannabis.",
+          "publisher": {"@id": "https://drerickkaufman.com/#organization"},
           "potentialAction": {
             "@type": "SearchAction",
             "target": "https://drerickkaufman.com/?s={search_term_string}",

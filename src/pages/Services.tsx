@@ -1,6 +1,7 @@
 import { CheckCircle, Search, ClipboardCheck, MessageCircle, Award, Heart, Leaf, Stethoscope } from 'lucide-react';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 import ErrorBoundary from '@/components/ErrorBoundary';
@@ -202,6 +203,7 @@ const Services = () => {
         </ErrorBoundary>
       </main>
 
+      <DisclaimerBanner />
       <Footer />
       <AIChat />
     </div>

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { BookOpen, Mail, CheckCircle, Loader2 } from 'lucide-react';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 
@@ -138,6 +139,7 @@ const ContentLibrary = () => {
         </div>
       </main>
 
+      <DisclaimerBanner />
       <Footer />
       <AIChat />
     </div>

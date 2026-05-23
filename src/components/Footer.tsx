@@ -143,6 +143,7 @@ const Footer = () => {
             </h4>
             <ul className="space-y-3">
               {[
+                { label: 'Medical Disclaimer', to: '/medical-disclaimer' },
                 { label: 'Privacy Policy', to: '/privacy' },
                 { label: 'Terms of Service', to: '/terms' },
               ].map(({ label, to }) => (
@@ -161,13 +162,19 @@ const Footer = () => {
       </div>
 
       {/* Compliance Disclaimer */}
-      <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <p className="text-white/30 text-xs leading-relaxed text-center max-w-4xl mx-auto mb-4">
-            Dr. Erick Kaufman, MD is not currently in clinical practice and does not provide direct medical care, diagnosis, or prescriptions through this website. EKMD is a marketing, education, and referral platform that connects individuals with independent, licensed healthcare providers. Content on this site is for educational purposes only and does not constitute medical advice. Always consult a licensed healthcare professional before making any health decisions.
+      <div className="border-t border-white/10 bg-black/20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-4">
+          <p className="text-white/75 text-sm leading-relaxed max-w-4xl mx-auto text-center">
+            <span className="font-semibold text-white">Medical Disclaimer.</span>{' '}
+            Dr. Erick Kaufman, MD is not currently in clinical practice and does not provide direct medical care, diagnosis, or prescriptions through this website. EKMD LLC is an education and authority platform that connects individuals with independent, state-licensed healthcare providers via Holistically Rx and Docs of Cannabis. Content on this site is for educational purposes only and does not constitute medical advice or create a doctor-patient relationship.{' '}
+            <Link to="/medical-disclaimer" className="underline hover:text-white">Read the full disclaimer →</Link>
           </p>
-          <p className="text-white/20 text-xs text-center">
-            © {currentYear} Dr. Erick Kaufman, MD · EKMD LLC · All rights reserved.
+          <p className="text-white/60 text-xs leading-relaxed max-w-4xl mx-auto text-center">
+            <span className="font-semibold text-white/80">Cannabis Compliance.</span>{' '}
+            Cannabis remains a controlled substance under federal law. Medical cannabis access is governed at the state level and requires evaluation and certification by a state-licensed physician. Nothing on this site is a prescription or recommendation for cannabis use. Always comply with the laws of your state.
+          </p>
+          <p className="text-white/40 text-xs text-center pt-2 border-t border-white/5">
+            © {currentYear} EKMD LLC · Dr. Erick Kaufman, MD · All rights reserved.
           </p>
         </div>
       </div>
