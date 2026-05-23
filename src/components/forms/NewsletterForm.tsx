@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { toast } from '@/hooks/use-toast';
 import LoadingSpinner from '@/components/LoadingSpinner';
+import { supabase } from '@/integrations/supabase/client';
 
 interface NewsletterFormData {
   email: string;
@@ -47,23 +48,16 @@ const NewsletterForm = ({ onSubscribe, compact = false }: NewsletterFormProps) =
       if (onSubscribe) {
         await onSubscribe({ email, firstName });
       } else {
-        // Submit to Supabase Edge Function
-        const response = await fetch('/api/v1/newsletter-signup', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify({ 
-            email, 
+        const { data: result, error } = await supabase.functions.invoke('newsletter-signup', {
+          body: {
+            email,
             name: firstName || undefined,
-            source: 'website-newsletter'
-          }),
+            source: 'website-newsletter',
+          },
         });
 
-        const result = await response.json();
-
-        if (!result.success) {
-          throw new Error(result.error || 'Failed to subscribe');
+        if (error || !result?.success) {
+          throw new Error(error?.message || result?.error || 'Failed to subscribe');
         }
 
         toast({
