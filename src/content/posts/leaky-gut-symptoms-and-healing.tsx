@@ -325,7 +325,17 @@ export default function Post() {
           className="text-medical-primary"
         >
           functional vs. conventional medicine
-        </Link>.
+        </Link>. For the dietary foundation that supports any gut-healing protocol, the
+        Holistically Rx team's{' '}
+        <a
+          href="https://holisticallyrx.com/health-blog/10-healthy-eating-tips-to-help-you-lose-weight"
+          target="_blank"
+          rel="noopener"
+          className="text-medical-primary"
+        >
+          ten evidence-based healthy-eating principles
+        </a>{' '}
+        are a sane, non-restrictive starting point.
       </p>
 
       <h2 id="bottom-line">The bottom line</h2>

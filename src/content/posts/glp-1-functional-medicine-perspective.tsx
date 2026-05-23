@@ -219,6 +219,15 @@ export default function Post() {
         medicine</Link>. For women navigating perimenopause alongside metabolic
         changes — a common and under-addressed combination — see{' '}
         <Link to="/blog/perimenopause-vs-menopause">perimenopause vs. menopause</Link>.
+        For a deep dive on oral tirzepatide outcomes from the Holistically Rx clinical
+        team, see their{' '}
+        <a
+          href="https://holisticallyrx.com/health-blog/unlock-your-weight-loss-potential-with-oral-tirzepatide"
+          target="_blank"
+          rel="noopener"
+        >
+          oral tirzepatide weight-loss analysis
+        </a>.
       </p>
 
       <p className="text-sm italic mt-12">

@@ -228,7 +228,14 @@ export default function Post() {
         at <Link to="/docs-of-cannabis">Docs of Cannabis</Link> approach cannabinoids
         with the same rigor — see{' '}
         <Link to="/blog/cannabis-and-chronic-pain-evidence-2026">cannabis and chronic
-        pain</Link>. For the broader frame on functional vs conventional approaches, see{' '}
+        pain</Link>, and the Docs of Cannabis{' '}
+        <a
+          href="https://docsofcannabis.com/blog/top-marijuana-strains-for-better-sleep-a-comprehensive-guide"
+          target="_blank"
+          rel="noopener"
+        >
+          strain guide for better sleep
+        </a>. For the broader frame on functional vs conventional approaches, see{' '}
         <Link to="/blog/functional-vs-conventional-medicine">functional vs. conventional
         medicine</Link>.
       </p>

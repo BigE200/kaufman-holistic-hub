@@ -289,7 +289,15 @@ export default function Post() {
         or have a state-licensed clinician evaluate you through{' '}
         <Link to="/docs-of-cannabis" className="text-medical-primary">
           Docs of Cannabis
-        </Link>.
+        </Link>. For a product- and strain-level companion read, see the Docs of Cannabis{' '}
+        <a
+          href="https://docsofcannabis.com/blog/the-best-marijuana-strains-for-anxiety-management-in-2025"
+          target="_blank"
+          rel="noopener"
+          className="text-medical-primary"
+        >
+          guide to marijuana strains for anxiety
+        </a>.
       </p>
 
       <h2 id="protocol">A reasonable starting protocol — discuss with your physician</h2>

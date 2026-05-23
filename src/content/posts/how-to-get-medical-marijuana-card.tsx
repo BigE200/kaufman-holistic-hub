@@ -183,6 +183,31 @@ export default function Post() {
         any clinic — including ours — to it.
       </p>
 
+      <p>
+        State-specific deep dives from the Docs of Cannabis clinical team:{' '}
+        <a
+          href="https://docsofcannabis.com/blog/oklahoma-medical-marijuana-card-renewal-your-complete-guide"
+          target="_blank"
+          rel="noopener"
+        >
+          Oklahoma MMJ card renewal guide
+        </a>,{' '}
+        <a
+          href="https://docsofcannabis.com/states/new-jersey"
+          target="_blank"
+          rel="noopener"
+        >
+          New Jersey medical cannabis program
+        </a>, and{' '}
+        <a
+          href="https://docsofcannabis.com/blog/how-telehealth-enhances-privacy-for-medical-cannabis-users"
+          target="_blank"
+          rel="noopener"
+        >
+          how telehealth enhances privacy for cannabis patients
+        </a>.
+      </p>
+
       <p className="text-sm italic mt-12">
         <strong>Medical disclaimer.</strong> This article is educational only. It is not
         medical advice and does not create a doctor-patient relationship. State laws change

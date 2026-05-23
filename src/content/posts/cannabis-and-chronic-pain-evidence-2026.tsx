@@ -236,7 +236,15 @@ export default function Post() {
         marijuana card process</Link>. For the broader question of how to choose a
         functional or integrative physician to manage chronic pain holistically, see{' '}
         <Link to="/blog/finding-functional-medicine-doctor">how to find a functional
-        medicine doctor</Link>.
+        medicine doctor</Link>. For a strain-level companion read from the clinical team
+        at Docs of Cannabis, see their{' '}
+        <a
+          href="https://docsofcannabis.com/blog/the-ultimate-guide-to-the-best-marijuana-strains-for-pain-management"
+          target="_blank"
+          rel="noopener"
+        >
+          guide to marijuana strains for pain management
+        </a>.
       </p>
 
       <p className="text-sm italic mt-12">
