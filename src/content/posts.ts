@@ -5,6 +5,7 @@ import mmjCard, { meta as mmjCardMeta } from './posts/how-to-get-medical-marijua
 import cannabisPain, { meta as cannabisPainMeta } from './posts/cannabis-and-chronic-pain-evidence-2026';
 import periVsMeno, { meta as periVsMenoMeta } from './posts/perimenopause-vs-menopause';
 import glp1, { meta as glp1Meta } from './posts/glp-1-functional-medicine-perspective';
+import sleep, { meta as sleepMeta } from './posts/cant-sleep-through-the-night';
 
 export interface PostMeta {
   slug: string;
@@ -31,6 +32,7 @@ export const posts: Post[] = [
   { ...cannabisPainMeta, Component: cannabisPain },
   { ...periVsMenoMeta, Component: periVsMeno },
   { ...glp1Meta, Component: glp1 },
+  { ...sleepMeta, Component: sleep },
 ].sort((a, b) => (a.date < b.date ? 1 : -1));
 
 export function getPost(slug: string): Post | undefined {
