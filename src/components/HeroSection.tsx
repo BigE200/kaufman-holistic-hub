@@ -19,17 +19,17 @@ const HeroSection = () => {
           <div className="space-y-6 lg:space-y-8 text-center lg:text-left">
             <div className="space-y-3 lg:space-y-4 animate-fade-in">
               <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-professional-navy leading-tight">
-                Stop managing disease.{" "}
+                I don't see patients anymore.{" "}
                 <span className="text-medical-primary block mt-1">
-                  Start optimizing
+                  I built the networks
                 </span>
                 <span className="text-trust-blue block mt-1">
-                  your whole health.
+                  that do.
                 </span>
               </h1>
               
               <p className="text-lg sm:text-xl text-medical-gray-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                Healthcare that treats the whole person — not just symptoms. Get matched with vetted, independent providers who actually listen.
+                Vetted, independent, evidence-based providers across functional medicine and medical cannabis — connected through the platforms I founded so patients actually get whole-person care.
               </p>
             </div>
 
