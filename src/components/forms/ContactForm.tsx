@@ -52,26 +52,19 @@ const ContactForm = ({ onSubmit }: ContactFormProps) => {
       if (onSubmit) {
         await onSubmit(data);
       } else {
-        // Submit to Supabase Edge Function
-        const response = await fetch('/api/v1/contact-submission', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify({
+        const { data: result, error } = await supabase.functions.invoke('contact-submission', {
+          body: {
             name: `${data.firstName} ${data.lastName}`,
             email: data.email,
             phone: data.phone || '',
-            company: '', // Can add company field later if needed
+            company: '',
             message: `Subject: ${data.subject}\n\n${data.message}`,
-            inquiryType: data.inquiryType
-          }),
+            inquiryType: data.inquiryType,
+          },
         });
 
-        const result = await response.json();
-
-        if (!result.success) {
-          throw new Error(result.error || 'Failed to send message');
+        if (error || !result?.success) {
+          throw new Error(error?.message || result?.error || 'Failed to send message');
         }
       }
 
