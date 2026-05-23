@@ -8,11 +8,7 @@ import ErrorBoundary from '@/components/ErrorBoundary';
 import { Button } from '@/components/ui/button';
 
 const Contact = () => {
-  // Form submission handling would connect to your backend API
-  const handleFormSubmit = async (data: any) => {
-    // In production, this would make an API call to your secure backend
-    // await api.submitContactForm(data);
-  };
+
 
   const contactMethods = [
     {
