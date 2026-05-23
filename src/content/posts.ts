@@ -7,6 +7,7 @@ import periVsMeno, { meta as periVsMenoMeta } from './posts/perimenopause-vs-men
 import glp1, { meta as glp1Meta } from './posts/glp-1-functional-medicine-perspective';
 import sleep, { meta as sleepMeta } from './posts/cant-sleep-through-the-night';
 import leakyGut, { meta as leakyGutMeta } from './posts/leaky-gut-symptoms-and-healing';
+import lowT, { meta as lowTMeta } from './posts/low-testosterone-symptoms-in-men';
 
 export interface PostMeta {
   slug: string;
@@ -35,6 +36,7 @@ export const posts: Post[] = [
   { ...glp1Meta, Component: glp1 },
   { ...sleepMeta, Component: sleep },
   { ...leakyGutMeta, Component: leakyGut },
+  { ...lowTMeta, Component: lowT },
 ].sort((a, b) => (a.date < b.date ? 1 : -1));
 
 export function getPost(slug: string): Post | undefined {
