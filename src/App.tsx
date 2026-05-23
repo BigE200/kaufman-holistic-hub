@@ -14,6 +14,8 @@ const Index = lazy(() => import("./pages/Index"));
 const About = lazy(() => import("./pages/About"));
 const Services = lazy(() => import("./pages/Services"));
 const ContentLibrary = lazy(() => import("./pages/ContentLibrary"));
+const Blog = lazy(() => import("./pages/Blog"));
+const BlogPost = lazy(() => import("./pages/BlogPost"));
 const Resources = lazy(() => import("./pages/Resources"));
 const HolisticallyRx = lazy(() => import("./pages/HolisticallyRx"));
 const DocsOfCannabis = lazy(() => import("./pages/DocsOfCannabis"));
@@ -45,7 +47,8 @@ const App = () => (
                 <Route path="/about" element={<About />} />
                 <Route path="/services" element={<Services />} />
                 <Route path="/content-library" element={<ContentLibrary />} />
-                <Route path="/blog" element={<ContentLibrary />} />
+                <Route path="/blog" element={<Blog />} />
+                <Route path="/blog/:slug" element={<BlogPost />} />
                 <Route path="/media" element={<ContentLibrary />} />
                 <Route path="/resources" element={<Resources />} />
                 <Route path="/holistically-rx" element={<HolisticallyRx />} />
