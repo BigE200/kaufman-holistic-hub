@@ -54,6 +54,7 @@ const Navigation = () => {
 
   const navLinks = [
     { name: 'About', path: '/about' },
+    { name: 'Blog', path: '/blog' },
     { name: 'Content Library', path: '/content-library' },
     { name: 'Resources', path: '/resources' },
   ];
