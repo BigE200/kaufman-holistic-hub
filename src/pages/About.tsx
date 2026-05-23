@@ -41,9 +41,9 @@ const About = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title="Dr. Erick Kaufman, MD — Medical Scientist & Founder of HRx and DOC"
-        description="Dr. Erick Kaufman, MD: 30+ years in medicine, 232 peer-reviewed citations. Founder of Holistically Rx (functional medicine network) and Docs of Cannabis (45,000+ patients served)."
-        keywords="Dr Erick Kaufman MD, Erick Kaufman doctor, medical scientist, functional medicine founder, Docs of Cannabis founder, Holistically Rx founder"
+        title="Dr. Erick Kaufman, MD — Medical Scientist & Founder"
+        description="Medical scientist with 232 peer-reviewed citations. Founder of Holistically Rx and Docs of Cannabis (45,000+ patients served)."
+        keywords="Dr Erick Kaufman MD, medical scientist, functional medicine founder, Docs of Cannabis founder, Holistically Rx founder"
         canonical="https://drerickkaufman.com/about"
       />
       

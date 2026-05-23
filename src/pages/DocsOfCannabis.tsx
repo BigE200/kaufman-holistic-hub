@@ -10,9 +10,9 @@ const DocsOfCannabis = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Medical Marijuana Doctor Online — Docs of Cannabis"
-        description="Connect with a licensed medical marijuana doctor through Docs of Cannabis. 45,000+ patients served, 4.6/5 Trustpilot rating, 1,200+ vetted physicians. State-law-compliant evaluations online."
-        keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, online medical marijuana card, Docs of Cannabis"
+        title="Docs of Cannabis — Medical Marijuana Doctor Online"
+        description="Connect with a licensed medical marijuana doctor through Docs of Cannabis. 45,000+ patients, 4.6★ rating, 1,200+ vetted physicians."
+        keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, Docs of Cannabis"
         canonical="https://drerickkaufman.com/docs-of-cannabis"
       />
       <Navigation />

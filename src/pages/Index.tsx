@@ -18,9 +18,9 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <SEOHead
         canonical="https://drerickkaufman.com/"
-        title="Functional Medicine Doctor Network | Dr. Erick Kaufman, MD"
-        description="Find a vetted functional medicine doctor through Dr. Erick Kaufman's provider network. Whole-person care, telehealth-ready, evidence-based — built by an MD with 232 peer-reviewed citations."
-        keywords="functional medicine doctor, functional medicine near me, integrative medicine near me, holistic medicine doctor, telehealth functional medicine, Dr Erick Kaufman MD"
+        title="Dr. Erick Kaufman, MD | Functional Medicine Hub"
+        description="Find a vetted functional medicine doctor through Dr. Kaufman's provider network. Whole-person, evidence-based care — telehealth-ready."
+        keywords="functional medicine doctor, functional medicine near me, integrative medicine near me, holistic medicine doctor, Dr Erick Kaufman MD"
       />
 
       {/* Structured Data for SEO */}

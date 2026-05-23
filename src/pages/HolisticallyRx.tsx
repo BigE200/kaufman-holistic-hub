@@ -10,9 +10,9 @@ const HolisticallyRx = () => {
   return (
     <div className="min-h-screen bg-white">
       <SEOHead
-        title="Integrative Medicine Near Me — Holistically Rx Provider Network"
-        description="Holistically Rx connects you with vetted functional and integrative medicine providers via secure telehealth. Whole-person care, professional-grade supplements through Fullscript."
-        keywords="integrative medicine near me, functional medicine near me, holistic medicine near me, telehealth functional medicine, Holistically Rx, HRx supplements"
+        title="Holistically Rx — Integrative Medicine Provider Network"
+        description="Holistically Rx connects you with vetted functional and integrative medicine providers via secure telehealth. Whole-person, evidence-based care."
+        keywords="integrative medicine near me, functional medicine near me, holistic medicine near me, telehealth functional medicine, Holistically Rx"
         canonical="https://drerickkaufman.com/holistically-rx"
       />
       <Navigation />

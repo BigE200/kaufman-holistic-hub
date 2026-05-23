@@ -56,9 +56,9 @@ const Services = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="How to Find a Functional Medicine Doctor — A 7-Question Guide"
-        description="A medical scientist's 7-question checklist for choosing a functional or integrative medicine doctor. Vetted, evidence-based, transparent care — what to look for and what to avoid."
-        keywords="how to find a functional medicine doctor, what is a functional medicine doctor, are functional medicine doctors legitimate, integrative medicine doctor checklist, functional medicine provider"
+        title="Find a Functional Medicine Doctor — 7-Question Guide"
+        description="A medical scientist's 7-question checklist for choosing a functional or integrative medicine doctor. Evidence-based and transparent."
+        keywords="how to find a functional medicine doctor, functional medicine doctor checklist, integrative medicine doctor, functional medicine provider"
         canonical="https://drerickkaufman.com/services"
       />
 
