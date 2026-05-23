@@ -9,6 +9,7 @@ import sleep, { meta as sleepMeta } from './posts/cant-sleep-through-the-night';
 import leakyGut, { meta as leakyGutMeta } from './posts/leaky-gut-symptoms-and-healing';
 import lowT, { meta as lowTMeta } from './posts/low-testosterone-symptoms-in-men';
 import cbdThc, { meta as cbdThcMeta } from './posts/cbd-vs-thc-for-anxiety';
+import bioAge, { meta as bioAgeMeta } from './posts/biological-age-test-longevity-blood-panel';
 
 export interface PostMeta {
   slug: string;
@@ -39,6 +40,7 @@ export const posts: Post[] = [
   { ...leakyGutMeta, Component: leakyGut },
   { ...lowTMeta, Component: lowT },
   { ...cbdThcMeta, Component: cbdThc },
+  { ...bioAgeMeta, Component: bioAge },
 ].sort((a, b) => (a.date < b.date ? 1 : -1));
 
 export function getPost(slug: string): Post | undefined {
