@@ -20,8 +20,8 @@ const Footer = () => {
                 Dr. Erick Kaufman, MD
               </span>
             </div>
-            <p className="text-white/60 text-sm leading-relaxed mb-6 max-w-xs">
-              Medical scientist and healthcare systems builder. Connecting patients with vetted integrative medicine and cannabis care providers — Accessible, Affordable, Authoritative, and Patient-Centered.
+            <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-xs">
+              The authority and education hub for <Link to="/holistically-rx" className="underline hover:text-white">Holistically Rx</Link> and <Link to="/docs-of-cannabis" className="underline hover:text-white">Docs of Cannabis</Link>. Dr. Kaufman is not in clinical practice — care is delivered by independent, state-licensed providers in those networks.
             </p>
             {/* Social Icons */}
             <div className="flex space-x-4">
