@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
+import { FAQSchema } from '@/components/StructuredData';
 import ErrorBoundary from '@/components/ErrorBoundary';
 import { Button } from '@/components/ui/button';
 
@@ -56,10 +57,18 @@ const Services = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="How to Find a Functional Medicine Doctor — A 7-Question Guide"
-        description="A medical scientist's 7-question checklist for choosing a functional or integrative medicine doctor. Vetted, evidence-based, transparent care — what to look for and what to avoid."
-        keywords="how to find a functional medicine doctor, what is a functional medicine doctor, are functional medicine doctors legitimate, integrative medicine doctor checklist, functional medicine provider"
+        title="Find a Functional Medicine Doctor — 7-Question Guide"
+        description="A medical scientist's 7-question checklist for choosing a functional or integrative medicine doctor. Evidence-based and transparent."
+        keywords="how to find a functional medicine doctor, functional medicine doctor checklist, integrative medicine doctor, functional medicine provider"
         canonical="https://drerickkaufman.com/services"
+      />
+      <FAQSchema
+        questions={[
+          { question: 'What is a functional medicine doctor?', answer: 'A licensed physician (MD, DO, or NP) who diagnoses and treats by investigating root causes — diet, environment, genetics, lifestyle — rather than only matching symptoms to prescriptions.' },
+          { question: 'Are functional medicine doctors legitimate?', answer: 'When they hold an active medical license and practice within the evidence, yes. Vet credentials the same way you would any specialist — license, training, references, transparency.' },
+          { question: 'Are functional medicine doctors covered by insurance?', answer: 'Coverage is inconsistent. Many practices operate out-of-network, but core services (labs, prescriptions, conventional visits performed by the same MD) are often reimbursable. Always confirm fees and coverage before booking.' },
+          { question: 'Can functional medicine doctors prescribe medication?', answer: 'If they hold a medical license (MD/DO) or are an authorized NP, yes — with the same prescribing authority as any other physician in their state.' },
+        ]}
       />
 
       <Navigation />

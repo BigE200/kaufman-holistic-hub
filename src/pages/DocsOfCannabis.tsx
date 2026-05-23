@@ -3,18 +3,41 @@ import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
+import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import { ExternalLink, Leaf, Shield, Users, Star, CheckCircle } from 'lucide-react';
+
+const docSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://docsofcannabis.com/#organization',
+  name: 'Docs of Cannabis',
+  alternateName: 'DOC',
+  url: 'https://docsofcannabis.com',
+  description: 'Nationwide network of state-licensed physicians providing compliant medical cannabis evaluations.',
+  founder: { '@id': 'https://drerickkaufman.com/#person' },
+  parentOrganization: { '@id': 'https://drerickkaufman.com/#organization' },
+  areaServed: 'United States',
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: '4.6',
+    bestRating: '5',
+    ratingCount: '45000',
+  },
+};
 
 const DocsOfCannabis = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Medical Marijuana Doctor Online — Docs of Cannabis"
-        description="Connect with a licensed medical marijuana doctor through Docs of Cannabis. 45,000+ patients served, 4.6/5 Trustpilot rating, 1,200+ vetted physicians. State-law-compliant evaluations online."
-        keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, online medical marijuana card, Docs of Cannabis"
+        title="Docs of Cannabis — Medical Marijuana Doctor Online"
+        description="Connect with a licensed medical marijuana doctor through Docs of Cannabis. 45,000+ patients, 4.6★ rating, 1,200+ vetted physicians."
+        keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, Docs of Cannabis"
         canonical="https://drerickkaufman.com/docs-of-cannabis"
       />
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(docSchema)}</script>
+      </Helmet>
       <Navigation />
 
       <main>

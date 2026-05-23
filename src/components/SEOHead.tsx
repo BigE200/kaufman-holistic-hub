@@ -10,14 +10,14 @@ interface SEOHeadProps {
 }
 
 const SEOHead = ({ 
-  title = "Dr. Erick Kaufman, MD | Integrative Medicine & Cannabis Care",
-  description = "Medical scientist Dr. Erick Kaufman, MD connects patients with vetted integrative medicine and medical cannabis providers via Holistically Rx and Docs of Cannabis.",
-  keywords = "Dr Erick Kaufman MD, integrative medicine, alternative medicine doctor, telehealth physician, holistic healthcare, plant-based medicine, chronic pain treatment",
+  title = "Dr. Erick Kaufman, MD | Functional Medicine Hub",
+  description = "Authority hub for functional medicine, integrative care, and medical cannabis. Care delivered by vetted independent providers via HRx and DOC.",
+  keywords = "Dr Erick Kaufman MD, functional medicine, integrative medicine, medical cannabis, holistic healthcare, Holistically Rx, Docs of Cannabis",
   canonical,
   ogImage = "https://drerickkaufman.com/dr-kaufman-social.jpg",
   noIndex = false
 }: SEOHeadProps) => {
-  const fullTitle = title.includes('Dr. Erick Kaufman') ? title : `${title} | Dr. Erick Kaufman, MD`;
+  const fullTitle = title;
   
   return (
     <Helmet>

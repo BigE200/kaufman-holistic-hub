@@ -3,18 +3,36 @@ import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
+import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import { ExternalLink, Heart, Stethoscope, Users, ShoppingBag, FlaskConical, Leaf } from 'lucide-react';
+
+const hrxSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://holisticallyrx.com/#organization',
+  name: 'Holistically Rx',
+  alternateName: 'HRx',
+  url: 'https://holisticallyrx.com',
+  description: 'Independent provider network delivering evidence-based functional and integrative medicine via secure telehealth.',
+  founder: { '@id': 'https://drerickkaufman.com/#person' },
+  parentOrganization: { '@id': 'https://drerickkaufman.com/#organization' },
+  areaServed: 'United States',
+  knowsAbout: ['Functional Medicine', 'Integrative Medicine', 'Telehealth', 'Professional-grade supplements'],
+};
 
 const HolisticallyRx = () => {
   return (
     <div className="min-h-screen bg-white">
       <SEOHead
-        title="Integrative Medicine Near Me — Holistically Rx Provider Network"
-        description="Holistically Rx connects you with vetted functional and integrative medicine providers via secure telehealth. Whole-person care, professional-grade supplements through Fullscript."
-        keywords="integrative medicine near me, functional medicine near me, holistic medicine near me, telehealth functional medicine, Holistically Rx, HRx supplements"
+        title="Holistically Rx — Integrative Medicine Provider Network"
+        description="Holistically Rx connects you with vetted functional and integrative medicine providers via secure telehealth. Whole-person, evidence-based care."
+        keywords="integrative medicine near me, functional medicine near me, holistic medicine near me, telehealth functional medicine, Holistically Rx"
         canonical="https://drerickkaufman.com/holistically-rx"
       />
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(hrxSchema)}</script>
+      </Helmet>
       <Navigation />
       
       <main>
