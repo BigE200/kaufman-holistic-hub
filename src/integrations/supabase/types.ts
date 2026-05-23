@@ -53,39 +53,6 @@ export type Database = {
         }
         Relationships: []
       }
-      kaufman_newsletter_subscribers: {
-        Row: {
-          email: string
-          id: string
-          name: string | null
-          source: string
-          status: string
-          subscribed_at: string
-          unsubscribed_at: string | null
-          updated_at: string
-        }
-        Insert: {
-          email: string
-          id?: string
-          name?: string | null
-          source?: string
-          status?: string
-          subscribed_at?: string
-          unsubscribed_at?: string | null
-          updated_at?: string
-        }
-        Update: {
-          email?: string
-          id?: string
-          name?: string | null
-          source?: string
-          status?: string
-          subscribed_at?: string
-          unsubscribed_at?: string | null
-          updated_at?: string
-        }
-        Relationships: []
-      }
       user_roles: {
         Row: {
           created_at: string
