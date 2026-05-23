@@ -59,10 +59,15 @@ Deno.serve(async (req) => {
     const rawHistory = Array.isArray(body.conversationHistory) ? body.conversationHistory : [];
     const history = rawHistory
       .slice(-MAX_HISTORY_ITEMS)
-      .filter((m: any) => m && typeof m.text === 'string')
+      .filter(
+        (m: any) =>
+          m &&
+          (m.role === 'user' || m.role === 'assistant') &&
+          typeof m.content === 'string'
+      )
       .map((m: any) => ({
-        role: m.sender === 'user' ? 'user' : 'assistant',
-        content: String(m.text).slice(0, MAX_HISTORY_ITEM_CHARS),
+        role: m.role as 'user' | 'assistant',
+        content: String(m.content).slice(0, MAX_HISTORY_ITEM_CHARS),
       }));
 
     const anthropicApiKey = Deno.env.get('ANTHROPIC_API_KEY');
