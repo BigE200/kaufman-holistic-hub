@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight, PlayCircle } from 'lucide-react';
-import drKaufmanOptimized from '@/assets/dr-kaufman-optimized.webp';
-import drKaufmanImage from '@/assets/dr-kaufman-headshot.jpg';
+
+
 
 const HeroSection = () => {
   return (
