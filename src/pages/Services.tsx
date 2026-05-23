@@ -83,8 +83,8 @@ const Services = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title="Integrative Medicine Services - Dr. Erick Kaufman, MD"
-        description="Comprehensive integrative medicine services including holistic health consultations, medical cannabis guidance, mental health support, and corporate wellness programs."
+        title="Integrative Medicine Services | Dr. Erick Kaufman, MD"
+        description="Holistic health consultations, medical cannabis guidance, integrative mental health, and corporate wellness — via Dr. Kaufman's vetted provider network."
         canonical="https://drerickkaufman.com/services"
       />
       
