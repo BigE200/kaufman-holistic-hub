@@ -100,30 +100,29 @@ const HeroSection = () => {
           <div className="relative order-first lg:order-last">
             <div className="relative z-10">
                 <picture>
-                  <source srcSet={drKaufmanOptimized} type="image/webp" />
+                  <source
+                    type="image/avif"
+                    srcSet="/hero/dr-kaufman-mobile.avif 480w, /hero/dr-kaufman.avif 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                  />
+                  <source
+                    type="image/webp"
+                    srcSet="/hero/dr-kaufman-mobile.webp 480w, /hero/dr-kaufman.webp 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                  />
                   <img
-                    src={drKaufmanImage}
+                    src="/hero/dr-kaufman.jpg"
                     alt="Dr. C. Erick Kaufman MD - Medical Scientist and Healthcare Entrepreneur"
-                    className="w-full max-w-sm sm:max-w-md mx-auto rounded-2xl shadow-2xl loading"
+                    className="w-full max-w-sm sm:max-w-md mx-auto rounded-2xl shadow-2xl"
                     fetchPriority="high"
                     decoding="async"
                     loading="eager"
                     width={380}
                     height={444}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
-                    onLoad={(e) => {
-                      const img = e.target as HTMLImageElement;
-                      img.classList.remove('loading');
-                      img.classList.add('loaded');
-                    }}
-                    style={{ 
-                      contentVisibility: 'auto', 
-                      containIntrinsicSize: '400px 500px',
-                      objectFit: 'cover',
-                      objectPosition: 'center top'
-                    }}
+                    style={{ objectFit: 'cover', objectPosition: 'center top' }}
                   />
                 </picture>
+
               
               {/* Credentials Badge */}
               <div className="absolute -bottom-4 sm:-bottom-6 -right-4 sm:-right-6 bg-background p-3 sm:p-4 rounded-xl shadow-lg border border-medical-gray-200">
