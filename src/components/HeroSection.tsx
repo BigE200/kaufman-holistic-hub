@@ -94,11 +94,6 @@ const HeroSection = () => {
                 </a>
               </div>
             </div>
-            
-            {/* Compliance Disclaimer */}
-            <div className="text-xs text-medical-gray-500 italic mt-2 text-center lg:text-left">
-              EKMD is a referral platform connecting patients with independent licensed professionals. It does not provide direct medical care.
-            </div>
           </div>
 
           {/* Professional Image */}

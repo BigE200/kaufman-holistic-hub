@@ -7,8 +7,8 @@ const Resources = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title="Trusted Resources & Independent Practices | Dr. Erick Kaufman"
-        description="Discover trusted independent practices and resources to support your holistic health journey. Functional medicine practices focused on root-cause wellness and personalized care."
+        title="Trusted Resources & Practices | Dr. Erick Kaufman, MD"
+        description="Vetted independent integrative and functional medicine practices recommended by Dr. Erick Kaufman, MD — focused on root-cause wellness."
         canonical="https://drerickkaufman.com/resources"
       />
       <Navigation />

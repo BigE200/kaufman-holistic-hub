@@ -1,0 +1,24 @@
+# Dr. Erick Kaufman, MD
+
+> Medical scientist and healthcare systems builder. Founder of Holistically Rx (integrative medicine) and Docs of Cannabis (medical cannabis care). Connects patients with vetted, independent licensed providers via the EKMD ecosystem. 30+ years in medicine, 232 peer-reviewed citations.
+
+EKMD is a referral and education platform — it does not provide direct medical care. All providers in the network are independent, licensed professionals practicing evidence-based integrative or cannabis medicine.
+
+## Pages
+
+- [Home](/): Overview of Dr. Kaufman, his mission, the EKMD ecosystem, and the four pillars (Accessible, Affordable, Authoritative, Patient-Centered).
+- [About](/about): Dr. Kaufman's biography, career arc from clinical care to academic research to systems building, and the founding stories of HRx and DOC.
+- [Services](/services): Integrative medicine consultations, medical cannabis evaluations, integrative mental health, and corporate wellness — all delivered via vetted independent providers.
+- [Holistically Rx](/holistically-rx): The HRx platform — whole-person integrative medicine via telehealth, plus the HRx supplement dispensary.
+- [Docs of Cannabis](/docs-of-cannabis): The DOC platform — licensed-physician medical cannabis consultations compliant with each state's law. 45,000+ patients, 4.6/5 Trustpilot.
+- [HRx Supplement Dispensary](/supplements): Professional-grade supplements and lab tests curated by Dr. Kaufman, powered by Fullscript.
+- [Content Library](/content-library): Articles, podcasts, and videos on integrative medicine, medical cannabis, and whole-person health.
+- [Blog](/blog): In-depth articles on integrative medicine, medical cannabis, telehealth, and healthcare innovation.
+- [Media](/media): Podcast episodes, video interviews, and press appearances featuring Dr. Kaufman.
+- [Resources](/resources): Curated list of trusted independent integrative and functional medicine practices.
+- [Contact](/contact): Speaking, consulting, media, and general inquiries.
+
+## Optional
+
+- [Privacy Policy](/privacy)
+- [Terms of Service](/terms)

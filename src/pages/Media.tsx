@@ -7,6 +7,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AIChat from '@/components/AIChat';
+import SEOHead from '@/components/SEOHead';
 
 const Media = () => {
   const [activeVideo, setActiveVideo] = useState(null);
@@ -90,6 +91,11 @@ const Media = () => {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Podcast & Media | Dr. Erick Kaufman, MD"
+        description="Podcast episodes, video interviews, and press appearances featuring Dr. Erick Kaufman on integrative medicine and medical cannabis."
+        canonical="https://drerickkaufman.com/media"
+      />
       <Navigation />
       {/* Header */}
       <section className="medical-section bg-medical-gray-50">

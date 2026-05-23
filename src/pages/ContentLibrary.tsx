@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AIChat from '@/components/AIChat';
+import SEOHead from '@/components/SEOHead';
 
 const ContentLibrary = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -294,6 +295,11 @@ const ContentLibrary = () => {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Content Library | Dr. Erick Kaufman, MD"
+        description="Articles, podcasts, videos, and courses on integrative medicine, medical cannabis, and whole-person health from Dr. Erick Kaufman."
+        canonical="https://drerickkaufman.com/content-library"
+      />
       <Navigation />
       
       {/* Header */}

@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AIChat from '@/components/AIChat';
+import SEOHead from '@/components/SEOHead';
 
 const Blog = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -96,6 +97,11 @@ const Blog = () => {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Blog | Dr. Erick Kaufman, MD"
+        description="Evidence-based articles on integrative medicine, medical cannabis, telehealth, and whole-person healthcare from Dr. Erick Kaufman, MD."
+        canonical="https://drerickkaufman.com/blog"
+      />
       <Navigation />
       {/* Header */}
       <section className="medical-section bg-medical-gray-50">

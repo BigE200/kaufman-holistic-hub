@@ -87,7 +87,7 @@ const Supplements = () => {
       <SEOHead
         canonical="https://drerickkaufman.com/supplements"
         title="HRx Supplement Dispensary | Dr. Erick Kaufman, MD"
-        description="Access professional-grade supplements and lab tests curated by Dr. Erick Kaufman, MD. Powered by Fullscript — the same dispensary trusted by integrative medicine providers nationwide."
+        description="Professional-grade supplements and lab tests curated by Dr. Erick Kaufman, MD. Powered by Fullscript — trusted by integrative medicine providers."
       />
 
       <Navigation />

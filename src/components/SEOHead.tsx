@@ -10,11 +10,11 @@ interface SEOHeadProps {
 }
 
 const SEOHead = ({ 
-  title = "Dr. Erick Kaufman, MD - Board Certified Integrative Medicine & Alternative Medicine Expert",
-  description = "Dr. Erick Kaufman, MD - Board Certified physician specializing in integrative medicine and alternative therapies. Founder of Holistically Rx & Docs of Cannabis. Telehealth consultations available.",
+  title = "Dr. Erick Kaufman, MD | Integrative Medicine & Cannabis Care",
+  description = "Medical scientist Dr. Erick Kaufman, MD connects patients with vetted integrative medicine and medical cannabis providers via Holistically Rx and Docs of Cannabis.",
   keywords = "Dr Erick Kaufman MD, integrative medicine, alternative medicine doctor, telehealth physician, holistic healthcare, plant-based medicine, chronic pain treatment",
   canonical,
-  ogImage = "/dr-kaufman-social.jpg",
+  ogImage = "https://drerickkaufman.com/dr-kaufman-social.jpg",
   noIndex = false
 }: SEOHeadProps) => {
   const fullTitle = title.includes('Dr. Erick Kaufman') ? title : `${title} | Dr. Erick Kaufman, MD`;
