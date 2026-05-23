@@ -3,8 +3,28 @@ import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
+import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import { ExternalLink, Leaf, Shield, Users, Star, CheckCircle } from 'lucide-react';
+
+const docSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://docsofcannabis.com/#organization',
+  name: 'Docs of Cannabis',
+  alternateName: 'DOC',
+  url: 'https://docsofcannabis.com',
+  description: 'Nationwide network of state-licensed physicians providing compliant medical cannabis evaluations.',
+  founder: { '@id': 'https://drerickkaufman.com/#person' },
+  parentOrganization: { '@id': 'https://drerickkaufman.com/#organization' },
+  areaServed: 'United States',
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: '4.6',
+    bestRating: '5',
+    ratingCount: '45000',
+  },
+};
 
 const DocsOfCannabis = () => {
   return (

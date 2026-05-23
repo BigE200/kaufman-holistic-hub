@@ -3,8 +3,23 @@ import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
+import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import { ExternalLink, Heart, Stethoscope, Users, ShoppingBag, FlaskConical, Leaf } from 'lucide-react';
+
+const hrxSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://holisticallyrx.com/#organization',
+  name: 'Holistically Rx',
+  alternateName: 'HRx',
+  url: 'https://holisticallyrx.com',
+  description: 'Independent provider network delivering evidence-based functional and integrative medicine via secure telehealth.',
+  founder: { '@id': 'https://drerickkaufman.com/#person' },
+  parentOrganization: { '@id': 'https://drerickkaufman.com/#organization' },
+  areaServed: 'United States',
+  knowsAbout: ['Functional Medicine', 'Integrative Medicine', 'Telehealth', 'Professional-grade supplements'],
+};
 
 const HolisticallyRx = () => {
   return (
