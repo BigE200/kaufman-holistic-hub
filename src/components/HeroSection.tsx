@@ -29,15 +29,7 @@ const HeroSection = () => {
               </h1>
               
               <p className="text-lg sm:text-xl text-medical-gray-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                You deserve healthcare that treats the whole person, not just the symptoms. Dr. Erick Kaufman, a medical scientist with 30+ years of experience, built the systems that connect you to vetted, independent providers who actually listen.
-              </p>
-            </div>
-
-            {/* Mission Statement */}
-            <div className="bg-background/70 backdrop-blur-sm p-4 sm:p-6 rounded-lg border border-medical-gray-200">
-              <h3 className="font-semibold text-professional-navy mb-2 text-base sm:text-lg">Our Mission</h3>
-              <p className="text-medical-gray-600 italic text-sm sm:text-base">
-                "To make whole-person care accessible, affordable, authoritative, and truly patient-centered."
+                Healthcare that treats the whole person — not just symptoms. Get matched with vetted, independent providers who actually listen.
               </p>
             </div>
 
