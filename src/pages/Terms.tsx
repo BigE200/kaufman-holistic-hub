@@ -1,5 +1,6 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import SEOHead from '@/components/SEOHead';
 
 const Terms = () => {
@@ -313,7 +314,8 @@ const Terms = () => {
           </div>
         </main>
         
-        <Footer />
+        <DisclaimerBanner />
+      <Footer />
       </div>
     </>
   );

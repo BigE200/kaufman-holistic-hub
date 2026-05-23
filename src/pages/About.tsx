@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 import { PersonSchema, WebPageSchema } from '@/components/StructuredData';
@@ -271,6 +272,7 @@ const About = () => {
         </div>
       </section>
 
+      <DisclaimerBanner />
       <Footer />
       <AIChat />
     </div>

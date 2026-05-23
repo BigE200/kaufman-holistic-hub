@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 
@@ -355,6 +356,7 @@ const Media = () => {
           </Card>
         </div>
       </section>
+      <DisclaimerBanner />
       <Footer />
       <AIChat />
     </div>

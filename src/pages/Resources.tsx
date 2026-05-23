@@ -1,5 +1,6 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import DisclaimerBanner from '@/components/DisclaimerBanner';
 import RecommendedPracticesSection from '@/components/RecommendedPracticesSection';
 import SEOHead from '@/components/SEOHead';
 
@@ -15,6 +16,7 @@ const Resources = () => {
       <main className="pt-20">
         <RecommendedPracticesSection />
       </main>
+      <DisclaimerBanner />
       <Footer />
     </div>
   );
