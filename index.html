@@ -45,9 +45,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
-    <!-- CSS preload for main bundle to reduce render blocking -->
-    <link rel="preload" href="/assets/index-DLpBoH_y.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="/assets/index-DLpBoH_y.css"></noscript>
+    <!-- Note: Vite emits hashed CSS filenames per build, so we let it inject the stylesheet
+         link itself rather than hard-coding a hash here that goes stale on every deploy. -->
     
     <link
       rel="preload"
