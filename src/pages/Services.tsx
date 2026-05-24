@@ -7,6 +7,7 @@ import SEOHead from '@/components/SEOHead';
 import { FAQSchema } from '@/components/StructuredData';
 import ErrorBoundary from '@/components/ErrorBoundary';
 import { Button } from '@/components/ui/button';
+import SleepResetLeadMagnet from '@/components/SleepResetLeadMagnet';
 
 const Services = () => {
   const checklist = [
@@ -172,6 +173,8 @@ const Services = () => {
               </div>
             </div>
           </div>
+
+          <SleepResetLeadMagnet />
 
           {/* CTA */}
           <div className="text-center bg-gradient-to-br from-medical-primary/5 to-trust-blue/5 rounded-2xl p-8">
