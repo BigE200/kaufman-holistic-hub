@@ -174,6 +174,8 @@ const Services = () => {
             </div>
           </div>
 
+          <SleepResetLeadMagnet />
+
           {/* CTA */}
           <div className="text-center bg-gradient-to-br from-medical-primary/5 to-trust-blue/5 rounded-2xl p-8">
             <h2 className="text-3xl font-bold text-professional-navy mb-4">
