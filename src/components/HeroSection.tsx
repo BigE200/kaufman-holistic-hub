@@ -94,13 +94,13 @@ const HeroSection = () => {
                 <picture>
                   <source
                     type="image/avif"
-                    srcSet="/hero/dr-kaufman-mobile.avif 480w, /hero/dr-kaufman.avif 800w"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                    srcSet="/hero/dr-kaufman-mobile.avif 512w, /hero/dr-kaufman-768.avif 768w, /hero/dr-kaufman.avif 944w"
+                    sizes="(max-width: 640px) 384px, (max-width: 1024px) 448px, 448px"
                   />
                   <source
                     type="image/webp"
-                    srcSet="/hero/dr-kaufman-mobile.webp 480w, /hero/dr-kaufman.webp 800w"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                    srcSet="/hero/dr-kaufman-mobile.webp 512w, /hero/dr-kaufman-768.webp 768w, /hero/dr-kaufman.webp 944w"
+                    sizes="(max-width: 640px) 384px, (max-width: 1024px) 448px, 448px"
                   />
                   <img
                     src="/hero/dr-kaufman.jpg"
