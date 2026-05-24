@@ -241,7 +241,10 @@ export default function Post() {
         medicine</Link>.
       </p>
 
+      <SleepResetLeadMagnet />
+
       <p className="text-sm italic mt-12">
+
         <strong>Medical disclaimer.</strong> This article is educational only. It is not
         medical advice and does not create a doctor-patient relationship. Do not start or
         stop sleep medications without talking to your clinician. See the full{' '}
