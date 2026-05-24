@@ -7,13 +7,30 @@ import TestimonialsSection from '@/components/TestimonialsSection';
 import EcosystemSection from '@/components/EcosystemSection';
 import AskAISection from '@/components/AskAISection';
 import LeadMagnetSection from '@/components/LeadMagnetSection';
-import AIChat from '@/components/AIChat';
+import { lazy, Suspense, useEffect, useState } from 'react';
+const AIChat = lazy(() => import('@/components/AIChat'));
 import ErrorBoundary from '@/components/ErrorBoundary';
 import SEOHead from '@/components/SEOHead';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import { PersonSchema, WebSiteSchema, FAQSchema } from '@/components/StructuredData';
 
 const Index = () => {
+  const [shouldLoadChat, setShouldLoadChat] = useState(false);
+  useEffect(() => {
+    const triggerLoad = () => setShouldLoadChat(true);
+    // Load on first user interaction, when chat is requested, or after 4s idle
+    const openHandler = () => setShouldLoadChat(true);
+    window.addEventListener('openAIChat', openHandler);
+    const events = ['scroll', 'pointerdown', 'keydown', 'touchstart'] as const;
+    events.forEach((e) => window.addEventListener(e, triggerLoad, { once: true, passive: true }));
+    const idleId = window.setTimeout(triggerLoad, 4000);
+    return () => {
+      window.removeEventListener('openAIChat', openHandler);
+      events.forEach((e) => window.removeEventListener(e, triggerLoad));
+      window.clearTimeout(idleId);
+    };
+  }, []);
+
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
@@ -96,9 +113,13 @@ const Index = () => {
       <DisclaimerBanner />
       <Footer />
 
-      <ErrorBoundary fallback={null}>
-        <AIChat />
-      </ErrorBoundary>
+      {shouldLoadChat && (
+        <ErrorBoundary fallback={null}>
+          <Suspense fallback={null}>
+            <AIChat />
+          </Suspense>
+        </ErrorBoundary>
+      )}
     </div>
   );
 };
