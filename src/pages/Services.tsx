@@ -7,6 +7,7 @@ import SEOHead from '@/components/SEOHead';
 import { FAQSchema } from '@/components/StructuredData';
 import ErrorBoundary from '@/components/ErrorBoundary';
 import { Button } from '@/components/ui/button';
+import SleepResetLeadMagnet from '@/components/SleepResetLeadMagnet';
 
 const Services = () => {
   const checklist = [

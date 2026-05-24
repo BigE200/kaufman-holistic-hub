@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import SleepResetLeadMagnet from '@/components/SleepResetLeadMagnet';
 
 export const meta = {
   slug: 'cant-sleep-through-the-night',
