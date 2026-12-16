@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight, PlayCircle } from 'lucide-react';
+import portrait from '@/assets/erick-cowboy-portrait.webp.asset.json';
 
 
 
@@ -91,29 +92,16 @@ const HeroSection = () => {
           {/* Professional Image */}
           <div className="relative order-first lg:order-last">
             <div className="relative z-10">
-                <picture>
-                  <source
-                    type="image/avif"
-                    srcSet="/hero/dr-kaufman-mobile.avif 512w, /hero/dr-kaufman-768.avif 768w, /hero/dr-kaufman.avif 944w"
-                    sizes="(max-width: 640px) 384px, (max-width: 1024px) 448px, 448px"
-                  />
-                  <source
-                    type="image/webp"
-                    srcSet="/hero/dr-kaufman-mobile.webp 512w, /hero/dr-kaufman-768.webp 768w, /hero/dr-kaufman.webp 944w"
-                    sizes="(max-width: 640px) 384px, (max-width: 1024px) 448px, 448px"
-                  />
                   <img
-                    src="/hero/dr-kaufman.jpg"
-                    alt="Dr. C. Erick Kaufman MD - Medical Scientist and Healthcare Entrepreneur"
+                    src={portrait.url}
+                    alt="Dr. C. Erick Kaufman, MD, wearing a white cowboy hat outdoors"
                     className="w-full max-w-sm sm:max-w-md mx-auto rounded-2xl shadow-2xl"
                     fetchPriority="high"
                     decoding="async"
                     loading="eager"
-                    width={380}
-                    height={444}
-                    style={{ objectFit: 'cover', objectPosition: 'center top' }}
+                    width={960}
+                    height={960}
                   />
-                </picture>
 
               
               {/* Credentials Badge */}
