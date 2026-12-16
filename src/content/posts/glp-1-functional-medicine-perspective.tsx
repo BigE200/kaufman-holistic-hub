@@ -25,7 +25,7 @@ export default function Post() {
         everything broken about how American medicine handles chronic disease: prescribed
         in 7-minute visits, with little nutritional support, no muscle-preservation plan,
         and almost no thinking about year three. As a physician, medical scientist, and
-        the founder of <Link to="/holistically-rx">Holistically Rx</Link>, here is the
+        a co-founder of <Link to="/holistically-rx">Holistically Rx</Link>, here is the
         honest functional-medicine take on these drugs in 2026.
       </p>
 

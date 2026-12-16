@@ -38,8 +38,8 @@ const Index = () => {
       {/* Structured Data for SEO */}
       <PersonSchema
         name="Dr. Erick Kaufman, MD"
-        jobTitle="Founder & Physician Advisor, Doctors of Cannabis and Holistically Rx"
-        description="Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Holistically Rx and Doctors of Cannabis. Not currently in direct clinical practice — connects patients with vetted, independent licensed providers."
+        jobTitle="Founder & Physician Advisor"
+        description="Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Doctors of Cannabis and co-founder of Holistically Rx. Does not see, diagnose or treat patients — connects patients with vetted, independent licensed providers."
         url="https://drerickkaufman.com"
         image="https://drerickkaufman.com/dr-kaufman-social.jpg"
       />
@@ -52,15 +52,15 @@ const Index = () => {
           },
           {
             question: "Is Dr. Kaufman currently seeing patients?",
-            answer: "Dr. Kaufman is no longer in direct clinical practice. He now serves as a medical scientist, educator, and systems builder — connecting patients with vetted, independent licensed providers through Holistically Rx and Doctors of Cannabis.",
+            answer: "No. Dr. Kaufman holds an active Oklahoma medical license but does not see, diagnose or treat patients. He serves as a medical scientist, educator, and systems builder — connecting patients with vetted, independent licensed providers through Holistically Rx and Doctors of Cannabis.",
           },
           {
             question: "What is Holistically Rx (HRx)?",
-            answer: "Holistically Rx is a platform founded by Dr. Kaufman that connects patients with independent providers who practice evidence-based integrative medicine. It is designed to make whole-person care accessible, affordable, and authoritative.",
+            answer: "Holistically Rx is a platform co-founded by Dr. Kaufman and Mary Pearson that connects patients with independent providers who practice evidence-based integrative medicine. It is designed to make whole-person care accessible, affordable, and authoritative.",
           },
           {
             question: "What is Doctors of Cannabis (DOC)?",
-            answer: "Doctors of Cannabis is a platform founded by Dr. Kaufman that connects patients with licensed physicians for safe, state-law-compliant medical cannabis consultations. It has served over 45,000 patients with a 4.6/5 Trustpilot rating.",
+            answer: "Doctors of Cannabis is a platform co-founded in 2018 by Dr. Kaufman and Mary Pearson that connects patients with licensed physicians for safe, state-law-compliant medical cannabis consultations. It has served over 45,000 patients with a 4.6/5 Trustpilot rating.",
           },
           {
             question: "How do I access professional-grade supplements?",

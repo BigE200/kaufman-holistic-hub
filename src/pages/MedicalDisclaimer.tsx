@@ -54,9 +54,10 @@ const MedicalDisclaimer = () => {
           {/* Lead */}
           <div className="bg-medical-primary/5 border border-medical-primary/20 rounded-lg p-6 mb-10">
             <p className="text-professional-navy font-medium leading-relaxed">
-              Dr. Erick Kaufman, MD (“EKMD”) holds an active medical degree and serves
+              Dr. Erick Kaufman, MD (“EKMD”) holds an active Oklahoma medical license, is a registered physician with
+              the Oklahoma Medical Marijuana Authority (OMMA), and serves
               as a medical scientist, educator, author, and founder. <strong>He is not
-              currently in direct clinical practice</strong> and does not provide medical
+              currently in direct clinical practice</strong>, does not see patients, and does not provide medical
               diagnosis, treatment, prescriptions, or doctor-patient care through this
               website. All clinical services referenced on this site are delivered by
               <strong> independent, state-licensed providers</strong> operating within their
@@ -139,8 +140,8 @@ const MedicalDisclaimer = () => {
 
             <Section icon={ShieldCheck} title="Independent Providers & Networks">
               <p>
-                Holistically Rx and Doctors of Cannabis are independent platforms founded
-                by Dr. Kaufman that connect patients with separately licensed,
+                Holistically Rx and Doctors of Cannabis are independent platforms co-founded
+                by Dr. Kaufman and Mary Pearson that connect patients with separately licensed,
                 independent healthcare providers. These providers exercise their own
                 clinical judgment, are responsible for their own care decisions, and
                 carry their own malpractice coverage. EKMD LLC does not practice

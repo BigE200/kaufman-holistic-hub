@@ -70,25 +70,24 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": ["Person", "Physician"],
+          "@type": "Person",
           "@id": "https://drerickkaufman.com/#person",
           "name": "Dr. Erick Kaufman",
           "givenName": "Erick",
           "familyName": "Kaufman",
           "honorificPrefix": "Dr.",
           "honorificSuffix": "MD",
-          "jobTitle": "Founder & Physician Advisor, Doctors of Cannabis and Holistically Rx",
-          "homeLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Oklahoma City", "addressRegion": "OK", "addressCountry": "US"}},
+          "jobTitle": "Founder & Physician Advisor",
+          "homeLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Springfield", "addressRegion": "MO", "addressCountry": "US"}},
           "url": "https://drerickkaufman.com",
           "image": "https://drerickkaufman.com/dr-kaufman-headshot.jpg",
-          "description": "Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Holistically Rx and Doctors of Cannabis. Builds vetted, independent provider networks for integrative medicine and medical cannabis care.",
-          "disambiguatingDescription": "Dr. Kaufman holds an active medical degree but is not currently in direct clinical practice. He serves as authority, educator, and founder of healthcare networks where care is delivered by independent licensed providers.",
-          "medicalSpecialty": ["https://schema.org/Internal", "Functional Medicine", "Integrative Medicine", "Cannabinoid Medicine"],
+          "description": "Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Doctors of Cannabis and co-founder of Holistically Rx. Builds vetted, independent provider networks for integrative medicine and medical cannabis care.",
+          "disambiguatingDescription": "Dr. Kaufman holds an active Oklahoma medical license and is a registered physician with the Oklahoma Medical Marijuana Authority (OMMA). He does not see, diagnose or treat patients. He personally vets every provider in the Doctors of Cannabis network; care is delivered by independent licensed providers.",
           "knowsAbout": ["Functional Medicine", "Integrative Medicine", "Medical Cannabis Policy", "Cannabinoid Science", "Healthcare Systems Design", "Evidence-Based Medicine", "Perimenopause", "GLP-1 Receptor Agonists", "Sleep Medicine", "Chronic Pain"],
           "alumniOf": [
             {"@type": "CollegeOrUniversity", "name": "University of Oklahoma College of Medicine"},
             {"@type": "CollegeOrUniversity", "name": "Oklahoma State University"},
-            {"@type": "EducationalOrganization", "name": "Providence St. Vincent Medical Center — Internal Medicine Residency"},
+            {"@type": "EducationalOrganization", "name": "Providence Portland Medical Center — Internal Medicine Residency"},
             {"@type": "EducationalOrganization", "name": "University of Arkansas for Medical Sciences — Ophthalmology Residency"}
           ],
           "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Board certification", "name": "Board Certified in Internal Medicine", "dateCreated": "1998"},
@@ -121,7 +120,9 @@
               "@id": "https://holisticallyrx.com/#organization",
               "name": "Holistically Rx",
               "url": "https://holisticallyrx.com",
-              "description": "Independent provider network delivering evidence-based functional and integrative medicine via telehealth."
+              "description": "Independent provider network delivering evidence-based functional and integrative medicine via telehealth.",
+              "founder": [{"@id": "https://drerickkaufman.com/#person"}, {"@type": "Person", "name": "Mary Pearson", "jobTitle": "Co-Founder"}],
+              "address": {"@type": "PostalAddress", "streetAddress": "1717 E Cherokee St, Suite 103", "addressLocality": "Springfield", "addressRegion": "MO", "postalCode": "65804", "addressCountry": "US"}
             },
             {
               "@type": "Organization",
@@ -130,7 +131,9 @@
               "alternateName": "DOC",
               "foundingDate": "2018",
               "url": "https://docsofcannabis.com",
-              "description": "Nationwide network of state-licensed physicians providing compliant medical cannabis evaluations. 45,000+ patients served, 4.6/5 Trustpilot rating."
+              "description": "Nationwide network of state-licensed physicians providing compliant medical cannabis evaluations. 45,000+ patients served, 4.6/5 Trustpilot rating.",
+              "founder": [{"@id": "https://drerickkaufman.com/#person"}, {"@type": "Person", "name": "Mary Pearson", "jobTitle": "Co-Founder"}],
+              "address": {"@type": "PostalAddress", "streetAddress": "5929 N May Ave", "addressLocality": "Oklahoma City", "addressRegion": "OK", "addressCountry": "US"}
             }
           ],
           "sameAs": [

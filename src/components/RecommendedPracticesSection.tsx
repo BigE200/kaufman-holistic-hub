@@ -22,7 +22,7 @@ const RecommendedPracticesSection = () => {
           <Card className="h-full flex flex-col border-2 border-medical-primary/20 hover:border-medical-primary/50 transition-colors">
             <CardHeader>
               <div className="text-xs font-semibold text-medical-primary uppercase tracking-wide mb-1">
-                Founded by Dr. Kaufman
+                Co-founded by Dr. Kaufman
               </div>
               <CardTitle className="text-xl">Holistically Rx (HRx)</CardTitle>
               <CardDescription className="text-base font-medium">

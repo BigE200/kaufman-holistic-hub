@@ -54,7 +54,7 @@ const CredentialsSection = () => {
 
   const affiliations = [
     "Founder & Physician Advisor - Doctors of Cannabis",
-    "Founder & Physician Advisor - Holistically Rx", 
+    "Co-Founder & Physician Advisor - Holistically Rx", 
     "Assistant Professor of Medicine - OU Health Sciences",
     "Internal Medicine Residency Clinic Medical Director"
   ];

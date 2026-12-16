@@ -10,7 +10,7 @@
 - [x] Compare controlled mobile loading before and after; verify page content, delayed Patient Stories clicks, and build.
 - [x] Public identity: real education, Doximity/NPI profile links, removed practice-implying search data.
 - [x] Public identity: apply confirmed brand name (Doctors of Cannabis), title (Founder & Physician Advisor), founding year 2018 site-wide.
-- [x] Public identity: apply home city (Oklahoma City, OK).
+- [x] Public identity: home location corrected to Springfield/Nixa, Missouri area (DOC stays Oklahoma City; HRx is Springfield, MO).
 - [x] Public identity: apply board certification wording (Internal Medicine, 1998).
 - [ ] Public identity: draft replacement text for HRx author page, DOC bio, LinkedIn, Doximity, US News, Vitals, RateMDs, The Org.
 - [ ] Measure post-publication visitor LCP after sufficient new visits.
@@ -18,3 +18,5 @@
 - [x] Public identity: prompt for Claude (DOC + HRx in HubSpot) saved to Files; re-read both sites after Erick reports Claude has published.
 - [x] Public identity: confirm the three open facts (more than 30 years in medicine; Mary Pearson co-founded Holistically Rx; University of Oklahoma faculty from 2010).
 - [ ] Public identity: re-read docsofcannabis.com and holisticallyrx.com after Claude publishes, and confirm they match the fact sheet.
+- [x] Public identity: apply Erick's 16 Dec corrections (Providence Portland residency, Mary Pearson co-founder of both brands, HRx title Co-Founder & Physician Advisor, addresses, Oklahoma license/OMMA, single Person identity) to site, memory, both plans and the Claude prompt in Files.
+- [ ] Erick to review the corrections in preview and publish when satisfied (not published by request).

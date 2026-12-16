@@ -27,19 +27,19 @@ const About = () => {
     {
       year: "Systemic Solutions",
       title: "Doctors of Cannabis (DOC)",
-      description: "Founded DOC to help patients safely navigate medical cannabis in compliance with state laws, anticipating federal alignment. Built a network of 1,200+ physicians serving 45,000+ patients.",
+      description: "Co-founded DOC with Mary Pearson in 2018 to help patients safely navigate medical cannabis in compliance with state laws, anticipating federal alignment. Built a network of 1,200+ physicians serving 45,000+ patients.",
       icon: Building2
     },
     {
       year: "Present",
       title: "Holistically Rx (HRx)",
-      description: "Created HRx to answer the question 'What else can you do?' — dismantling the reactive disease-based model and connecting patients with vetted integrative medicine providers.",
+      description: "Co-founded HRx with Mary Pearson to answer the question 'What else can you do?' — dismantling the reactive disease-based model and connecting patients with vetted integrative medicine providers.",
       icon: Network
     }
   ];
 
   const education = [
-    { what: "Residency, Internal Medicine", where: "Providence St. Vincent Medical Center, Portland, Oregon", when: "1996–1998" },
+    { what: "Residency, Internal Medicine", where: "Providence Portland Medical Center, Portland, Oregon", when: "1996–1998" },
     { what: "Residency, Ophthalmology", where: "University of Arkansas for Medical Sciences", when: "1994–1996" },
     { what: "Internship, Transitional Year", where: "University of Oklahoma College of Medicine", when: "1992–1993" },
     { what: "Doctor of Medicine", where: "University of Oklahoma College of Medicine", when: "1992" },
@@ -48,6 +48,7 @@ const About = () => {
 
   const honors = [
     "Board certified in Internal Medicine (1998)",
+    "Active Oklahoma medical license; registered physician with the Oklahoma Medical Marijuana Authority (OMMA)",
     "Graduate of Outstanding Distinction, University of Oklahoma College of Medicine (1992)",
     "Presbyterian Health Foundation Scholarship for Honors Research (1989)",
     "Former Assistant Professor of Internal Medicine, University of Oklahoma College of Medicine",
@@ -57,16 +58,16 @@ const About = () => {
     <div className="min-h-screen bg-background">
       <SEOHead 
         title="Dr. Erick Kaufman, MD — Medical Scientist & Founder"
-        description="Medical scientist with 232 peer-reviewed citations. Founder of Holistically Rx and Doctors of Cannabis (45,000+ patients served)."
-        keywords="Dr Erick Kaufman MD, medical scientist, functional medicine founder, Doctors of Cannabis founder, Holistically Rx founder"
+        description="Medical scientist with 232 peer-reviewed citations. Founder of Doctors of Cannabis and co-founder of Holistically Rx (45,000+ patients served)."
+        keywords="Dr Erick Kaufman MD, medical scientist, functional medicine founder, Doctors of Cannabis founder, Holistically Rx co-founder"
         canonical="https://drerickkaufman.com/about"
       />
       
       {/* Structured Data */}
       <PersonSchema 
         name="Dr. C. Erick Kaufman, MD"
-        jobTitle="Founder & Physician Advisor, Doctors of Cannabis and Holistically Rx"
-        description="Medical scientist and systems builder. Founder of Holistically Rx and Doctors of Cannabis."
+        jobTitle="Founder & Physician Advisor"
+        description="Medical scientist and systems builder. Founder of Doctors of Cannabis and co-founder of Holistically Rx."
         url="https://drerickkaufman.com/about"
         image="https://drerickkaufman.com/dr-kaufman-social.jpg"
       />
@@ -328,7 +329,7 @@ const About = () => {
           
           <div className="mt-8 text-center">
             <p className="text-xs text-medical-gray-500 italic">
-              Disclaimer: Dr. Kaufman is no longer practicing medicine. He does not diagnose, treat, or provide direct medical care. The EKMD platform markets to and connects patients with independent, licensed medical professionals.
+              Disclaimer: Dr. Kaufman holds an active Oklahoma medical license but does not see patients. He does not diagnose, treat, or provide direct medical care. The EKMD platform markets to and connects patients with independent, licensed medical professionals.
             </p>
           </div>
         </div>

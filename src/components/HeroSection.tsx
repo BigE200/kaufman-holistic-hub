@@ -74,27 +74,27 @@ const HeroSection = () => {
             </div>
 
             {/* Trust Indicators */}
-            <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 pt-4 text-center lg:text-left">
+            <div className="flex flex-col gap-2 pt-4 text-center lg:text-left">
               <div className="text-sm text-medical-gray-600">
-                <span className="font-semibold">Founder &amp; Physician Advisor:</span>
-              </div>
-              <div className="flex flex-wrap justify-center lg:justify-start gap-3 sm:gap-4">
-                <a 
-                  href="https://holisticallyrx.com" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-medical-primary hover:text-medical-accent font-medium text-sm sm:text-base transition-colors"
-                >
-                  Holistically Rx
-                </a>
-                <span className="text-medical-gray-300">•</span>
-                <a 
-                  href="https://docsofcannabis.com" 
-                  target="_blank" 
+                <span className="font-semibold">Founder &amp; Physician Advisor:</span>{' '}
+                <a
+                  href="https://docsofcannabis.com"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-medical-primary hover:text-medical-accent font-medium text-sm sm:text-base transition-colors"
                 >
                   Doctors of Cannabis
+                </a>
+              </div>
+              <div className="text-sm text-medical-gray-600">
+                <span className="font-semibold">Co-Founder &amp; Physician Advisor:</span>{' '}
+                <a
+                  href="https://holisticallyrx.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-medical-primary hover:text-medical-accent font-medium text-sm sm:text-base transition-colors"
+                >
+                  Holistically Rx
                 </a>
               </div>
             </div>

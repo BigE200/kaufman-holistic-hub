@@ -22,7 +22,7 @@ const EcosystemSection = () => {
     },
     {
       icon: Heart,
-      label: 'Founded by Dr. Kaufman',
+      label: 'Co-founded by Dr. Kaufman',
       title: 'Holistically Rx',
       subtitle: 'Whole-Person Integrative Medicine',
       description:

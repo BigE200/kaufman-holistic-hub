@@ -28,7 +28,7 @@ const BlogPost = () => {
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     author: {
-      '@type': ['Person', 'Physician'],
+      '@type': 'Person',
       '@id': 'https://drerickkaufman.com/#person',
       name: post.author,
       url: 'https://drerickkaufman.com/about',

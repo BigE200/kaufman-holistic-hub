@@ -8,10 +8,7 @@ On approval I will save the prompt below as a text file in your Files so you can
 
 ## Before you paste it
 
-Three facts in the prompt came from your public pages, not from you. They are marked "CONFIRM" inside the prompt. Correct them there if needed:
-- "More than 30 years" in medicine
-- Mary Pearson as co-founder of Holistically Rx
-- 2010 as the year you joined the University of Oklahoma faculty
+Nothing is left to confirm. The prompt below includes Dr. Kaufman's corrections of 16 December 2026: Providence Portland Medical Center residency, Mary Pearson as co-founder of both brands, the Holistically Rx title, both business addresses, active Oklahoma licensure and OMMA registration, and the Holistically Rx care model.
 
 ## The prompt
 
@@ -24,26 +21,47 @@ docsofcannabis.com (Doctors of Cannabis, "DOC") and holisticallyrx.com
 assistants compare these pages, so every one must state the same facts.
 
 WHY THIS MATTERS
-Dr. Kaufman no longer practices medicine. He is the founder, educator and
-physician advisor behind these brands; care is delivered by independent,
-licensed providers. Wording that implies he currently treats patients, or that
-conflicts between sites, weakens his authority and creates regulatory risk.
+Dr. Kaufman does not see, diagnose or treat patients. He is the founder,
+educator and physician advisor behind these brands; care is delivered by
+independent, licensed providers. He does hold an active Oklahoma medical
+license, is a registered OMMA physician, and personally vets every provider in
+the Doctors of Cannabis network. Wording that implies he treats or evaluates
+patients, or that conflicts between sites, weakens his authority and creates
+regulatory risk.
 
 THE FACT SHEET (use exactly; do not paraphrase names or titles)
 - Name: C. Erick Kaufman, MD (short: Dr. Erick Kaufman)
 - Cannabis brand: "Doctors of Cannabis", short form "DOC". Never
   "Docs of Cannabis" as a name; docsofcannabis.com is only the web address.
-- Title at both brands: "Founder & Physician Advisor". Not "Medical Director",
-  "Chief Executive Officer", "CEO" or "Co-Founder and Medical Director".
-- Doctors of Cannabis founded: 2018. He left academic medicine in 2017.
-- Location: Oklahoma City, OK.
+- Doctors of Cannabis: co-founded by Dr. Kaufman and Mary Pearson in 2018. His
+  title there is "Founder & Physician Advisor". Mary Pearson's title is
+  "Co-Founder".
+- Holistically Rx: co-founded by Dr. Kaufman and Mary Pearson. His title there
+  is "Co-Founder & Physician Advisor" (not "Founder & Physician Advisor").
+- Never "Medical Director", "Chief Executive Officer", "CEO" or "Co-Founder
+  and Medical Director".
+- He left academic medicine in 2017 and founded Doctors of Cannabis in 2018.
+- Locations:
+    Doctors of Cannabis: 5929 N May Ave, Oklahoma City, OK. Keep this; it
+      supports DOC's Google Business Profile.
+    Holistically Rx: 1717 E Cherokee St, Suite 103, Springfield, MO 65804.
+      HRx has never been an Oklahoma City or Oklahoma business.
+    Dr. Kaufman personally lives and works in the Springfield/Nixa, Missouri
+      area; HRx's Springfield clinic is his office. Keep street addresses out
+      of his Person JSON-LD.
+- Licensure: he holds an active Oklahoma medical license and is a registered
+  OMMA physician. He personally vets every provider in the Doctors of
+  Cannabis network. Present-tense statements about the license, the OMMA
+  registration and vetting DOC providers are accurate.
 - Board certification: "Board certified in Internal Medicine, 1998". Do not
   say or imply it is current. He completed an Ophthalmology residency but is
   NOT board certified in Ophthalmology.
-- Clinical status: not in clinical practice; does not see, diagnose or treat
-  patients.
-- Experience: "more than 30 years in medicine"  [CONFIRM]
-- Holistically Rx: co-founded with Mary Pearson  [CONFIRM]
+- Clinical status: does NOT see, diagnose or treat patients. Statements that
+  he treats or evaluates patients are not accurate.
+- HRx care model: care is delivered by independent, licensed providers. HRx
+  is planning to engage an outside physician group to supervise and provide
+  care, but nothing is signed. Do not name any provider group.
+- Experience: "more than 30 years in medicine"
 - Education and training:
     B.S., Psychology, Oklahoma State University, 1987
     M.D., University of Oklahoma College of Medicine, 1992 (Graduate of
@@ -52,10 +70,10 @@ THE FACT SHEET (use exactly; do not paraphrase names or titles)
       1992-1993
     Residency, Ophthalmology, University of Arkansas for Medical Sciences,
       1994-1996
-    Residency, Internal Medicine, Providence St. Vincent Medical Center,
-      Portland, Oregon, 1996-1998
+    Residency, Internal Medicine, Providence Portland Medical Center,
+      Portland, Oregon, 1996-1998 (NOT Providence St. Vincent)
 - Academic career: Assistant Professor of Internal Medicine, University of
-  Oklahoma College of Medicine, from 2010  [CONFIRM year]; Associate Program
+  Oklahoma College of Medicine, from 2010; Associate Program
   Director, Internal Medicine Residency; Medical Director, Residency Clinic;
   Chief Quality and Safety Officer, Department of Medicine. These are past
   roles and should read as past.
@@ -70,14 +88,21 @@ In HubSpot, search both sites - website pages, landing pages, blog posts,
 blog author records, global modules, headers, footers, templates, page titles,
 meta descriptions and structured data (JSON-LD) - for anything that conflicts
 with the fact sheet. Look specifically for:
-- "Medical Director", "Chief Executive Officer", "CEO", "Co-Founder"
+- "Medical Director", "Chief Executive Officer", "CEO"
+- "Founder & Physician Advisor" used for his Holistically Rx role (should be
+  "Co-Founder & Physician Advisor"), or Mary Pearson missing as co-founder
+- "Providence St. Vincent" (should be Providence Portland Medical Center)
+- Holistically Rx described as an Oklahoma or Oklahoma City business, or his
+  home location given as Oklahoma City
 - "Docs of Cannabis" used as the brand name
 - 2017 given as the founding year of Doctors of Cannabis
 - "20 years", "over 20 years" or other experience figures
 - Any Ophthalmology board certification claim
 - State lists such as "Oklahoma, Indiana, and West Virginia"
-- Present-tense statements that he treats, evaluates, sees or personally vets
-  patients or physicians
+- Present-tense statements that he treats, evaluates, sees or diagnoses
+  patients (statements that he is licensed in Oklahoma, OMMA registered, or
+  personally vets DOC providers are accurate; leave them)
+- Any named physician or provider group for Holistically Rx
 Report the findings as a table: URL, location on page, current text, proposed
 text. Do not change anything yet.
 
@@ -86,9 +111,9 @@ Blog author "Dr. Erick Kaufman, MD"
 (holisticallyrx.com/health-blog/author/c-erick-kaufman-md). Replace the bio
 with:
 
-"I'm C. Erick Kaufman, MD, Founder & Physician Advisor of Holistically Rx and
-Doctors of Cannabis. I've spent more than 30 years in medicine as a physician,
-educator and researcher.
+"I'm C. Erick Kaufman, MD, Founder & Physician Advisor of Doctors of Cannabis
+and Co-Founder & Physician Advisor of Holistically Rx. I've spent more than 30
+years in medicine as a physician, educator and researcher.
 
 I trained in ophthalmology and internal medicine, became board certified in
 Internal Medicine in 1998, and spent over a decade in multispecialty private
@@ -99,12 +124,13 @@ Clinic, and Chief Quality and Safety Officer for the Department of Medicine. I
 also contributed to published research on Sjogren's syndrome with the Oklahoma
 Medical Research Foundation.
 
-I left academic medicine in 2017 and founded Doctors of Cannabis in 2018, then
-co-founded Holistically Rx with Mary Pearson to help people who want a more
+I left academic medicine in 2017. In 2018 Mary Pearson and I founded Doctors
+of Cannabis, and we co-founded Holistically Rx to help people who want a more
 proactive, whole-person approach to their health.
 
-I no longer see patients. Care through Holistically Rx is delivered by
-independent, licensed providers. I write and review health education here and
+I hold an active Oklahoma medical license, but I do not see, diagnose or treat
+patients. Care through Holistically Rx is delivered by independent, licensed
+providers. I write and review health education here and
 at drerickkaufman.com.
 
 Honors include Graduate of Outstanding Distinction, University of Oklahoma
@@ -121,24 +147,31 @@ education and career detail, which are accurate. Change only:
 - Page title, heading and intro: "Founder & Physician Advisor" in place of
   "Medical Director".
 - Board certification wording to "Board certified in Internal Medicine, 1998".
-- Add one sentence stating he is not in clinical practice and that evaluations
-  are performed by independent, state-licensed physicians.
+- Internal Medicine residency: Providence Portland Medical Center, Portland,
+  Oregon, 1996-1998.
+- Name Mary Pearson as Co-Founder wherever the founding of DOC is described.
+- Add one sentence stating he does not see, diagnose or treat patients and
+  that evaluations are performed by independent, state-licensed physicians.
 - Add a visible link to https://drerickkaufman.com, plus the LinkedIn,
   Doximity and YouTube links.
-- The sentence that he "personally vets every physician" describes a current
-  activity. Do not rewrite it; quote it in your report and ask Dr. Kaufman
-  whether it is still true and how he wants it worded.
+- The sentence that he "personally vets every physician" is accurate and
+  current. Leave it as written.
 
 TASK 4 - STRUCTURED DATA
 On both sites, wherever Dr. Kaufman appears in JSON-LD:
 - Use "@id": "https://drerickkaufman.com/#person" so all three sites describe
   one person.
-- jobTitle "Founder & Physician Advisor"; sameAs = the four official profile
-  URLs listed above.
+- "@type": "Person" (not Physician); jobTitle "Founder & Physician Advisor";
+  sameAs = the four official profile URLs listed above. No street address in
+  his Person data.
 - Organization @ids must be "https://docsofcannabis.com/#organization" and
-  "https://holisticallyrx.com/#organization", each with founder pointing to
-  the person @id. Doctors of Cannabis: name "Doctors of Cannabis",
-  alternateName "DOC", foundingDate "2018".
+  "https://holisticallyrx.com/#organization". On each, founder lists both
+  Dr. Kaufman by {"@id": "https://drerickkaufman.com/#person"} and Mary
+  Pearson as {"@type": "Person", "name": "Mary Pearson"}.
+- Doctors of Cannabis: name "Doctors of Cannabis", alternateName "DOC",
+  foundingDate "2018", address 5929 N May Ave, Oklahoma City, OK.
+- Holistically Rx: address 1717 E Cherokee St, Suite 103, Springfield, MO
+  65804. No Oklahoma address.
 - Remove any markup presenting him as a currently practicing provider at
   either brand (for example Physician with a practice address, opening hours
   or "accepting new patients").
@@ -146,7 +179,7 @@ Validate every changed block and report the result.
 
 TASK 5 - TEXT FOR PROFILES YOU CANNOT EDIT
 Draft, for Dr. Kaufman to paste himself, short replacement text for: LinkedIn
-headline, About and location; Doximity title and website; the LinkedIn company
+headline, About and location (Springfield, Missouri area); Doximity title and website; the LinkedIn company
 page for Doctors of Cannabis (his role); The Org; and correction requests to
 US News, Vitals and RateMDs, which currently show him as accepting new
 patients with hospital affiliations. Keep each within the fact sheet.

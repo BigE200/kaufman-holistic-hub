@@ -16,7 +16,14 @@ const docSchema = {
   foundingDate: '2018',
   url: 'https://docsofcannabis.com',
   description: 'Nationwide network of state-licensed physicians providing compliant medical cannabis evaluations.',
-  founder: { '@id': 'https://drerickkaufman.com/#person' },
+  founder: [{ '@id': 'https://drerickkaufman.com/#person' }, { '@type': 'Person', name: 'Mary Pearson', jobTitle: 'Co-Founder' }],
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '5929 N May Ave',
+    addressLocality: 'Oklahoma City',
+    addressRegion: 'OK',
+    addressCountry: 'US',
+  },
   parentOrganization: { '@id': 'https://drerickkaufman.com/#organization' },
   areaServed: 'United States',
   aggregateRating: {
@@ -107,7 +114,7 @@ const DocsOfCannabis = () => {
                   An Online Medical Cannabis Card, Done Right
                 </h2>
                 <p className="text-lg text-medical-gray-600 mb-6">
-                  Doctors of Cannabis (DOC) was founded by Dr. Erick Kaufman to give patients a safe, compliant path to medical cannabis — guided by physicians who actually know the science, not a forms factory.
+                  Doctors of Cannabis (DOC) was co-founded in 2018 by Dr. Erick Kaufman and Mary Pearson to give patients a safe, compliant path to medical cannabis — guided by physicians who actually know the science, not a forms factory.
                 </p>
                 <p className="text-lg text-medical-gray-600 mb-8">
                   Every consultation runs through a licensed physician in your state. Every recommendation is grounded in current evidence on dosing, drug interactions, and condition-specific protocols.

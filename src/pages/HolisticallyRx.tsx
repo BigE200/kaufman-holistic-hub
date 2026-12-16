@@ -15,7 +15,15 @@ const hrxSchema = {
   alternateName: 'HRx',
   url: 'https://holisticallyrx.com',
   description: 'Independent provider network delivering evidence-based functional and integrative medicine via secure telehealth.',
-  founder: { '@id': 'https://drerickkaufman.com/#person' },
+  founder: [{ '@id': 'https://drerickkaufman.com/#person' }, { '@type': 'Person', name: 'Mary Pearson', jobTitle: 'Co-Founder' }],
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '1717 E Cherokee St, Suite 103',
+    addressLocality: 'Springfield',
+    addressRegion: 'MO',
+    postalCode: '65804',
+    addressCountry: 'US',
+  },
   parentOrganization: { '@id': 'https://drerickkaufman.com/#organization' },
   areaServed: 'United States',
   knowsAbout: ['Functional Medicine', 'Integrative Medicine', 'Telehealth', 'Professional-grade supplements'],
@@ -41,7 +49,7 @@ const HolisticallyRx = () => {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <div className="inline-block bg-medical-primary/10 text-medical-primary text-sm font-semibold px-4 py-1 rounded-full mb-4 uppercase tracking-wide">
-                Founded by Dr. Erick Kaufman
+                Co-founded by Dr. Erick Kaufman
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-professional-navy mb-6">
                 Holistically Rx
@@ -101,7 +109,7 @@ const HolisticallyRx = () => {
                   What is Holistically Rx?
                 </h2>
                 <p className="text-lg text-medical-gray-600 mb-6">
-                  HRx is a physician-designed platform that connects patients with independent integrative medicine providers. It was built by Dr. Kaufman after decades in specialty care, academic medicine, and research — driven by a simple conviction: Americans deserve healthcare that helps them achieve optimal health, not just manage disease.
+                  HRx is a physician-designed platform that connects patients with independent integrative medicine providers. It was co-founded by Dr. Kaufman and Mary Pearson after his decades in specialty care, academic medicine, and research — driven by a simple conviction: Americans deserve healthcare that helps them achieve optimal health, not just manage disease.
                 </p>
                 <p className="text-lg text-medical-gray-600 mb-8">
                   Every provider in the HRx network is independently licensed and vetted. They use secure, approved telehealth technology and are guided by the same four pillars that define all of Dr. Kaufman's work: Accessible, Affordable, Authoritative, and Patient-Centered.

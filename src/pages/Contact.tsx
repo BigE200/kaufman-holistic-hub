@@ -15,30 +15,30 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Professional Inquiries",
-      description: "For medical consultations and professional collaborations",
+      description: "For speaking, media, consulting and professional collaborations",
       contact: "contact@drerickkaufman.com",
       note: "HIPAA-compliant secure messaging"
     },
     {
       icon: Phone,
-      title: "Telehealth Services",
-      description: "Schedule secure video consultations",
-      contact: "Available through patient portal",
-      note: "Book through Holistically Rx platform"
+      title: "Looking for Care?",
+      description: "Dr. Kaufman does not see, diagnose or treat patients",
+      contact: "Care is delivered by independent, licensed providers",
+      note: "Book through Holistically Rx or Doctors of Cannabis"
     },
     {
       icon: MapPin,
-      title: "Virtual Practice",
-      description: "Serving patients nationwide via telehealth",
-      contact: "Remote consultations available",
-      note: "Licensed in multiple states"
+      title: "Location",
+      description: "Based in the Springfield / Nixa, Missouri area",
+      contact: "Office at Holistically Rx, Springfield, MO",
+      note: "Active Oklahoma medical license"
     },
     {
       icon: Clock,
       title: "Response Time",
       description: "Professional inquiry responses",
       contact: "24-48 hours",
-      note: "Emergency consultations available"
+      note: "For a medical emergency, call 911"
     }
   ];
 
@@ -58,8 +58,8 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title="Contact Dr. Erick Kaufman, MD - Integrative Medicine Consultations"
-        description="Contact Dr. Erick Kaufman for integrative medicine consultations, medical cannabis guidance, and telehealth services. HIPAA-compliant secure messaging available."
+        title="Contact Dr. Erick Kaufman, MD — Speaking, Media & Inquiries"
+        description="Contact Dr. Erick Kaufman, MD for speaking, media, consulting and professional inquiries. Care is delivered by independent providers at Holistically Rx and Doctors of Cannabis."
         canonical="https://drerickkaufman.com/contact"
       />
       
@@ -73,8 +73,8 @@ const Contact = () => {
               Contact Dr. Kaufman
             </h1>
             <p className="text-xl text-medical-gray-600 max-w-3xl mx-auto">
-              Ready to explore integrative medicine? Connect with Dr. Kaufman for personalized consultations, 
-              medical cannabis guidance, and holistic healthcare solutions.
+              Reach Dr. Kaufman for speaking, media, consulting and professional inquiries. He does not see
+              patients; for care, book with an independent provider through Holistically Rx or Doctors of Cannabis.
             </p>
           </div>
 
