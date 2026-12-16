@@ -1,41 +1,29 @@
-## Code Cleanup Pass — Audit First, Prune Second
+# One Consistent Homepage Portrait
 
-The goal is a leaner codebase without breaking anything that works. We'll run automated audits, present findings in categories, and only delete after you approve each category.
+## Goal
+Replace the homepage portrait with Erick's approved cowboy-hat photograph. Keep one final image file and one displayed portrait, with the same appearance on phones, desktops, and repeat visits.
 
-### Phase 1 — Audit (read-only, no changes)
+## Confirmed findings
+- The homepage currently uses a picture element with separate AVIF, WebP, mobile, and fallback image references.
+- Inspected files contain different portraits, not simply different resolutions of one photograph.
+- The inspected mobile and fallback files have different aspect ratios. The current image declares yet another width-to-height ratio.
+- The homepage image preload references the existing multi-image set separately from the displayed image.
+- Erick selected the outdoor solo photograph, Erick_for_hire.JPG.
 
-I'll run four scans and produce a single findings report:
+## Implementation
+1. Prepare one optimized WebP file from the approved original. Preserve the full hat, face, and natural appearance, using the existing square composition without AI retouching. Choose compression and resolution after checking image quality and file size.
+2. Store that single file as a Lovable asset with a descriptive, new filename and one committed asset pointer. Keep the original upload as source material, not a second app image.
+3. Replace the homepage picture and its competing sources with one image referencing the approved asset. Declare matching square dimensions to reserve space before it loads. Retain existing rounded corners, shadow, image priority, and surrounding page content.
+4. Update the homepage preload to the exact same asset URL and image type. Remove its old source-set references, preventing a separate portrait from being fetched as the priority image.
+5. Search all homepage portrait paths and remove obsolete hero-only image files and references once confirmed unused. Leave About-page photographs and social metadata outside this change. Do not delete shared CDN assets used by older published versions.
+6. Check preview and published-site caching behavior. Use the new immutable asset URL to avoid reusing an old portrait URL. If a returning visitor still receives an old page, confirm the cause before proposing any cache or service-worker change; do not promise this fixes every historical cache.
 
-1. **Unused files & exports** — `knip` against the repo. Catches orphaned components, unused exports, dead routes.
-2. **Unused npm dependencies** — `depcheck`. The `package.json` already has suspects: `@huggingface/transformers` (huge bundle, no obvious use), several `@radix-ui/*` packages, `recharts`, `embla-carousel`, `input-otp`, `react-day-picker`.
-3. **Duplicate / near-duplicate components** — diff scan. Known: `LeadMagnetSection` vs `SleepResetLeadMagnet` (~90% overlap). Likely more in section components.
-4. **Junk grep** — `console.log`, `// TODO`, commented-out blocks, unused imports flagged by ESLint.
+## Verification
+- Check the homepage in a desktop browser and a narrow phone viewport, including high-density display settings.
+- Confirm exactly one homepage portrait is rendered and the same image URL remains selected after resizing, reloading, and navigating away and back.
+- Visually inspect the hat, face, crop, and credentials badge for clipping or overlap.
+- Confirm the preload and displayed image share one URL and no obsolete hero-image requests occur.
+- Check the latest build result and image transfer size. A new live PageSpeed score requires publishing and a fresh measurement; do not predict a score.
 
-Deliverable: a categorized report like:
-```
-A. Unused files (12)         — safe to delete
-B. Unused deps (6)           — safe to remove, ~MB bundle savings
-C. Duplicated components (2) — consolidate into 1 configurable
-D. Console.logs (8)          — strip
-E. Drift: sitemap/posts.ts   — reconcile
-```
-
-### Phase 2 — You approve which categories to act on
-
-For each category I list the exact files/packages/lines. You say "do A, B, D, skip C for now" or similar. Nothing gets touched without that approval.
-
-### Phase 3 — Execute approved cleanups
-
-Surgical edits only. After each category I verify the build still passes and the key flows (HubSpot form submit, AI Chat, blog rendering, sitemap) still work.
-
-### Explicitly out of scope
-
-- AI Chat edge function, HubSpot integration, Supabase RLS, auth — load-bearing, no touch
-- Rewriting working components for "elegance"
-- Design system refactors
-- Performance micro-optimizations without a measured problem
-- Any blog post content changes
-
-### What you'll see next
-
-When you implement this plan, I'll run the audits and come back with the findings report — no deletions yet. That's the decision point.
+## Scope
+No changes to homepage wording, forms, AI chat, About-page images, or other site features. No generated portrait and no new image-format or mobile alternatives.
