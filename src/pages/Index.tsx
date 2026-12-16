@@ -1,14 +1,9 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import HeroSection from '@/components/HeroSection';
-import TrustSection from '@/components/TrustSection';
-import CredentialsSection from '@/components/CredentialsSection';
-import TestimonialsSection from '@/components/TestimonialsSection';
-import EcosystemSection from '@/components/EcosystemSection';
-import AskAISection from '@/components/AskAISection';
-import LeadMagnetSection from '@/components/LeadMagnetSection';
 import { lazy, Suspense, useEffect, useState } from 'react';
 const AIChat = lazy(() => import('@/components/AIChat'));
+const HomepageSections = lazy(() => import('@/components/HomepageSections'));
 import ErrorBoundary from '@/components/ErrorBoundary';
 import SEOHead from '@/components/SEOHead';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
@@ -87,25 +82,10 @@ const Index = () => {
           {/* 1. Hero — the concept and the guide */}
           <HeroSection />
 
-          {/* 2. Trust / Social Proof Stats */}
-          <TrustSection />
-
-          {/* 3. The EKMD Ecosystem — three clear pathways */}
-          <EcosystemSection />
-
-          {/* 4. Ask AI Erick — elevated content guide feature */}
-          <AskAISection />
-
-          {/* 5. Credentials — authority and research background */}
-          <CredentialsSection />
-
-          {/* 6. Patient Testimonials */}
-          <div id="testimonials">
-            <TestimonialsSection />
-          </div>
-
-          {/* 7. Lead Magnet — email capture with free guide */}
-          <LeadMagnetSection />
+          {/* Non-critical sections load independently of the opening content. */}
+          <Suspense fallback={null}>
+            <HomepageSections />
+          </Suspense>
 
         </main>
       </ErrorBoundary>

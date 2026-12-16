@@ -18,7 +18,7 @@ const HeroSection = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Content */}
           <div className="space-y-6 lg:space-y-8 text-center lg:text-left">
-            <div className="space-y-3 lg:space-y-4 animate-fade-in">
+            <div className="space-y-3 lg:space-y-4">
               <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-professional-navy leading-tight">
                 I don't see patients anymore.{" "}
                 <span className="text-medical-primary block mt-1">
@@ -50,10 +50,21 @@ const HeroSection = () => {
                 variant="outline"
                 className="medical-button-secondary text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto"
                 onClick={() => {
-                  const testimonialsSection = document.getElementById('testimonials');
-                  if (testimonialsSection) {
-                    testimonialsSection.scrollIntoView({ behavior: 'smooth' });
-                  }
+                  const scrollToStories = () => {
+                    const section = document.getElementById('testimonials');
+                    section?.scrollIntoView({ behavior: 'smooth' });
+                    return Boolean(section);
+                  };
+                  if (scrollToStories()) return;
+                  // The lower-page chunk may still be loading on a slow connection.
+                  const observer = new MutationObserver(() => {
+                    if (scrollToStories()) {
+                      observer.disconnect();
+                      window.clearTimeout(timeout);
+                    }
+                  });
+                  const timeout = window.setTimeout(() => observer.disconnect(), 15000);
+                  observer.observe(document.getElementById('main-content')!, { childList: true, subtree: true });
                 }}
                 aria-label="Read patient success stories"
               >

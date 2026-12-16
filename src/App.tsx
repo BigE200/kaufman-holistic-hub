@@ -8,9 +8,9 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import LoadingSpinner from "./components/LoadingSpinner";
 import ErrorBoundary from "./components/ErrorBoundary";
 import ScrollToTop from "./components/ScrollToTop";
+import Index from "./pages/Index";
 
-// Lazy load all route components for better performance
-const Index = lazy(() => import("./pages/Index"));
+// Keep the landing page on the initial path; load secondary routes on demand.
 const About = lazy(() => import("./pages/About"));
 const Services = lazy(() => import("./pages/Services"));
 const ContentLibrary = lazy(() => import("./pages/ContentLibrary"));
