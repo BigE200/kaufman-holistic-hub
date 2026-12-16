@@ -16,3 +16,5 @@
 - [ ] Measure post-publication visitor LCP after sufficient new visits.
 - [x] Public identity: link YouTube channel in footer, About page and search data.
 - [x] Public identity: prompt for Claude (DOC + HRx in HubSpot) saved to Files; re-read both sites after Erick reports Claude has published.
+- [x] Public identity: confirm the three open facts (more than 30 years in medicine; Mary Pearson co-founded Holistically Rx; University of Oklahoma faculty from 2010).
+- [ ] Public identity: re-read docsofcannabis.com and holisticallyrx.com after Claude publishes, and confirm they match the fact sheet.
