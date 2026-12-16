@@ -15,3 +15,4 @@
 - [ ] Public identity: draft replacement text for HRx author page, DOC bio, LinkedIn, Doximity, US News, Vitals, RateMDs, The Org.
 - [ ] Measure post-publication visitor LCP after sufficient new visits.
 - [x] Public identity: link YouTube channel in footer, About page and search data.
+- [x] Public identity: prompt for Claude (DOC + HRx in HubSpot) saved to Files; re-read both sites after Erick reports Claude has published.
