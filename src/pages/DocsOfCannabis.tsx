@@ -22,6 +22,7 @@ const docSchema = {
     streetAddress: '5929 N May Ave',
     addressLocality: 'Oklahoma City',
     addressRegion: 'OK',
+    postalCode: '73112',
     addressCountry: 'US',
   },
   parentOrganization: { '@id': 'https://drerickkaufman.com/#organization' },
@@ -54,7 +55,7 @@ const DocsOfCannabis = () => {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <div className="inline-block bg-medical-primary/10 text-medical-primary text-sm font-semibold px-4 py-1 rounded-full mb-4 uppercase tracking-wide">
-                Founded by Dr. Erick Kaufman, MD
+                Co-founded by Dr. Erick Kaufman, MD
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-professional-navy mb-6">
                 Medical Marijuana Doctors, Online

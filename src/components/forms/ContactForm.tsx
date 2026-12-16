@@ -232,7 +232,7 @@ const ContactForm = ({ onSubmit }: ContactFormProps) => {
               </FormControl>
               <div className="space-y-1 leading-none">
                 <FormLabel className="text-sm">
-                  I agree to the privacy policy and consent to secure processing of my information *
+                  I agree to the privacy policy and consent to the processing of my information *
                 </FormLabel>
                 <FormMessage />
               </div>
@@ -257,7 +257,7 @@ const ContactForm = ({ onSubmit }: ContactFormProps) => {
         </Button>
 
         <p className="text-xs text-medical-gray-500 text-center">
-          All communications are HIPAA-compliant and secure. Response time: 24-48 hours.
+          Please do not include personal health information. Response time: 24-48 hours.
         </p>
       </form>
     </Form>

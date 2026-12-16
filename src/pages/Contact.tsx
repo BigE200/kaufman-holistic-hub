@@ -17,7 +17,7 @@ const Contact = () => {
       title: "Professional Inquiries",
       description: "For speaking, media, consulting and professional collaborations",
       contact: "contact@drerickkaufman.com",
-      note: "HIPAA-compliant secure messaging"
+      note: "Please do not send personal health information"
     },
     {
       icon: Phone,
@@ -45,8 +45,8 @@ const Contact = () => {
   const trustIndicators = [
     {
       icon: Shield,
-      title: "HIPAA Compliant",
-      description: "All communications secure"
+      title: "Not for Medical Questions",
+      description: "Please do not send personal health information"
     },
     {
       icon: Award,
@@ -125,7 +125,7 @@ const Contact = () => {
               {/* Trust Indicators */}
               <div className="bg-medical-gray-50 rounded-xl p-6">
                 <h3 className="font-semibold text-professional-navy mb-4">
-                  Secure & Professional
+                  Good to Know
                 </h3>
                 <div className="space-y-4">
                   {trustIndicators.map((indicator, index) => (

@@ -5,7 +5,7 @@ const EcosystemSection = () => {
   const pillars = [
     {
       icon: Leaf,
-      label: 'Founded by Dr. Kaufman',
+      label: 'Co-founded by Dr. Kaufman',
       title: 'Doctors of Cannabis',
       subtitle: 'Safe, Compliant Cannabis Care',
       description:
