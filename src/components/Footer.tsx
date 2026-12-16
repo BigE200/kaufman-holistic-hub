@@ -43,7 +43,7 @@ const Footer = () => {
                 Doximity
               </a>
               <a
-                href="#"
+                href="https://www.youtube.com/@drerickkaufman"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="YouTube"

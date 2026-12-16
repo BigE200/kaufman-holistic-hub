@@ -110,6 +110,12 @@ const About = () => {
                     Doximity Profile <ExternalLink className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
+                <Button variant="outline" asChild>
+                  <a href="https://www.youtube.com/@drerickkaufman" target="_blank" rel="noopener noreferrer">
+                    <Youtube className="mr-2 h-4 w-4" />
+                    YouTube Channel
+                  </a>
+                </Button>
               </div>
             </div>
             

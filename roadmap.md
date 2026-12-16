@@ -14,3 +14,4 @@
 - [x] Public identity: apply board certification wording (Internal Medicine, 1998).
 - [ ] Public identity: draft replacement text for HRx author page, DOC bio, LinkedIn, Doximity, US News, Vitals, RateMDs, The Org.
 - [ ] Measure post-publication visitor LCP after sufficient new visits.
+- [x] Public identity: link YouTube channel in footer, About page and search data.
