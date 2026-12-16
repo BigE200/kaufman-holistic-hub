@@ -288,8 +288,8 @@ export default function Post() {
         </Link>{' '}
         or have a state-licensed clinician evaluate you through{' '}
         <Link to="/docs-of-cannabis" className="text-medical-primary">
-          Docs of Cannabis
-        </Link>. For a product- and strain-level companion read, see the Docs of Cannabis{' '}
+          Doctors of Cannabis
+        </Link>. For a product- and strain-level companion read, see the Doctors of Cannabis{' '}
         <a
           href="https://docsofcannabis.com/blog/the-best-marijuana-strains-for-anxiety-management-in-2025"
           target="_blank"

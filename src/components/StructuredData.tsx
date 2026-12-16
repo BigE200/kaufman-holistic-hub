@@ -9,17 +9,6 @@ interface PersonSchemaProps {
   sameAs?: string[];
 }
 
-interface OrganizationSchemaProps {
-  name: string;
-  description: string;
-  url: string;
-  contactPoint?: {
-    telephone?: string;
-    email?: string;
-    contactType: string;
-  };
-}
-
 interface FAQSchemaProps {
   questions: Array<{
     question: string;
@@ -34,12 +23,21 @@ interface WebPageSchemaProps {
   dateModified?: string;
 }
 
-// Medical Professional Schema
-export const PersonSchema = ({ name, jobTitle, description, url, image, sameAs }: PersonSchemaProps) => {
+// Dr. Kaufman's own public profiles. Brand sites are organizations he founded, not profiles.
+export const KAUFMAN_PROFILES = [
+  "https://www.linkedin.com/in/c-erick-kaufman-md-32a76b26",
+  "https://www.doximity.com/pub/c-erick-kaufman-md",
+  "https://npiregistry.cms.hhs.gov/provider-view/1013955400",
+  "https://docsofcannabis.com/about/dr-erick-kaufman",
+  "https://holisticallyrx.com/health-blog/author/c-erick-kaufman-md",
+];
+
+// Person Schema — one shared identity across pages
+export const PersonSchema = ({ name, jobTitle, description, url, image, sameAs = KAUFMAN_PROFILES }: PersonSchemaProps) => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": `${url}#person`,
+    "@id": "https://drerickkaufman.com/#person",
     "name": name,
     "jobTitle": jobTitle,
     "description": description,
@@ -54,44 +52,13 @@ export const PersonSchema = ({ name, jobTitle, description, url, image, sameAs }
       "Telehealth",
       "Functional Medicine"
     ],
-    "hasOccupation": {
-      "@type": "Occupation",
-      "name": "Medical Doctor",
-      "occupationLocation": "United States",
-      "skills": ["Integrative Medicine", "Alternative Therapies", "Medical Cannabis Consultation"]
-    }
-  };
-
-  return (
-    <Helmet>
-      <script type="application/ld+json">
-        {JSON.stringify(schema)}
-      </script>
-    </Helmet>
-  );
-};
-
-// Organization Schema
-export const OrganizationSchema = ({ name, description, url, contactPoint }: OrganizationSchemaProps) => {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "MedicalOrganization",
-    "@id": `${url}#organization`,
-    "name": name,
-    "description": description,
-    "url": url,
-    "contactPoint": contactPoint ? {
-      "@type": "ContactPoint",
-      "telephone": contactPoint.telephone,
-      "email": contactPoint.email,
-      "contactType": contactPoint.contactType,
-      "availableLanguage": "English"
-    } : undefined,
-    "medicalSpecialty": [
-      "Integrative Medicine",
-      "Alternative Medicine",
-      "Medical Cannabis",
-      "Holistic Healthcare"
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Oklahoma College of Medicine" },
+      { "@type": "CollegeOrUniversity", "name": "Oklahoma State University" }
+    ],
+    "founder": [
+      { "@id": "https://holisticallyrx.com/#organization" },
+      { "@id": "https://docsofcannabis.com/#organization" }
     ]
   };
 
@@ -141,66 +108,9 @@ export const WebPageSchema = ({ name, description, url, dateModified }: WebPageS
     "inLanguage": "en-US",
     "isPartOf": {
       "@type": "WebSite",
-      "@id": "https://drerickkaufman.com#website",
+      "@id": "https://drerickkaufman.com/#website",
       "name": "Dr. Erick Kaufman, MD",
       "url": "https://drerickkaufman.com"
-    }
-  };
-
-  return (
-    <Helmet>
-      <script type="application/ld+json">
-        {JSON.stringify(schema)}
-      </script>
-    </Helmet>
-  );
-};
-
-// Medical Service Schema
-export const MedicalServiceSchema = () => {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "@id": "https://drerickkaufman.com#medicalbusiness",
-    "name": "Dr. Erick Kaufman, MD - Integrative Medicine",
-    "description": "Board certified physician specializing in integrative medicine, alternative therapies, and medical cannabis consultation.",
-    "url": "https://drerickkaufman.com",
-    "telephone": "+1-555-0123",
-    "email": "contact@drerickkaufman.com",
-    "medicalSpecialty": [
-      "Integrative Medicine",
-      "Alternative Medicine", 
-      "Medical Cannabis Consultation",
-      "Holistic Healthcare"
-    ],
-    "serviceType": [
-      "Telehealth Consultation",
-      "Medical Cannabis Guidance",
-      "Integrative Medicine Planning",
-      "Alternative Therapy Consultation"
-    ],
-    "areaServed": "United States",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Medical Services",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "MedicalProcedure",
-            "name": "Integrative Medicine Consultation",
-            "description": "Comprehensive integrative medicine consultation focusing on root-cause analysis and personalized treatment plans."
-          }
-        },
-        {
-          "@type": "Offer", 
-          "itemOffered": {
-            "@type": "MedicalProcedure",
-            "name": "Medical Cannabis Consultation",
-            "description": "Professional medical cannabis consultation and guidance for therapeutic applications."
-          }
-        }
-      ]
     }
   };
 
@@ -218,9 +128,9 @@ export const WebSiteSchema = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://drerickkaufman.com#website",
+    "@id": "https://drerickkaufman.com/#website",
     "name": "Dr. Erick Kaufman, MD",
-    "description": "Board Certified Integrative Medicine Physician specializing in alternative therapies and holistic healthcare.",
+    "description": "Education and authority hub for functional medicine, integrative care, and medical cannabis. Care is delivered by independent licensed providers.",
     "url": "https://drerickkaufman.com",
     "inLanguage": "en-US",
     "potentialAction": {
@@ -233,7 +143,7 @@ export const WebSiteSchema = () => {
     },
     "publisher": {
       "@type": "Person",
-      "@id": "https://drerickkaufman.com#person",
+      "@id": "https://drerickkaufman.com/#person",
       "name": "Dr. Erick Kaufman, MD"
     }
   };

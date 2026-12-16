@@ -30,7 +30,7 @@ const MedicalDisclaimer = () => {
       <SEOHead
         canonical="https://drerickkaufman.com/medical-disclaimer"
         title="Medical Disclaimer | Dr. Erick Kaufman, MD"
-        description="Full medical disclaimer for the Dr. Erick Kaufman, MD authority hub. Educational content only. Care delivered by independent licensed providers via Holistically Rx and Docs of Cannabis."
+        description="Full medical disclaimer for the Dr. Erick Kaufman, MD authority hub. Educational content only. Care delivered by independent licensed providers via Holistically Rx and Doctors of Cannabis."
         keywords="medical disclaimer, educational content, not medical advice, independent providers, Dr Erick Kaufman MD"
       />
 
@@ -60,7 +60,7 @@ const MedicalDisclaimer = () => {
               diagnosis, treatment, prescriptions, or doctor-patient care through this
               website. All clinical services referenced on this site are delivered by
               <strong> independent, state-licensed providers</strong> operating within their
-              own practices via Holistically Rx and Docs of Cannabis.
+              own practices via Holistically Rx and Doctors of Cannabis.
             </p>
           </div>
 
@@ -91,7 +91,7 @@ const MedicalDisclaimer = () => {
               <p>
                 A clinical relationship is established only when you complete intake and
                 are accepted as a patient by an independent licensed provider within the{' '}
-                Holistically Rx or Docs of Cannabis networks, subject to the laws of
+                Holistically Rx or Doctors of Cannabis networks, subject to the laws of
                 your state.
               </p>
             </Section>
@@ -122,7 +122,7 @@ const MedicalDisclaimer = () => {
                 residence.
               </p>
               <p>
-                Docs of Cannabis (docsofcannabis.com) connects patients with licensed
+                Doctors of Cannabis (docsofcannabis.com) connects patients with licensed
                 physicians authorized to evaluate eligibility under their own state's
                 medical cannabis program. Nothing on this website constitutes a
                 prescription, recommendation, or certification for cannabis use — that
@@ -139,7 +139,7 @@ const MedicalDisclaimer = () => {
 
             <Section icon={ShieldCheck} title="Independent Providers & Networks">
               <p>
-                Holistically Rx and Docs of Cannabis are independent platforms founded
+                Holistically Rx and Doctors of Cannabis are independent platforms founded
                 by Dr. Kaufman that connect patients with separately licensed,
                 independent healthcare providers. These providers exercise their own
                 clinical judgment, are responsible for their own care decisions, and

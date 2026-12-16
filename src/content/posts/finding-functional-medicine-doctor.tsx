@@ -22,7 +22,7 @@ export default function Post() {
         I have spent thirty years inside American medicine — as a physician, a medical scientist
         with 232 peer-reviewed citations, an educator, and the founder of two provider networks
         (<Link to="/holistically-rx">Holistically Rx</Link> and{' '}
-        <Link to="/docs-of-cannabis">Docs of Cannabis</Link>). I do not see patients directly
+        <Link to="/docs-of-cannabis">Doctors of Cannabis</Link>). I do not see patients directly
         anymore. I build and vet the networks that do. That gives me an unusual vantage point on a
         question patients ask me almost every week:
       </p>

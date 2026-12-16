@@ -12,7 +12,7 @@ interface SEOHeadProps {
 const SEOHead = ({ 
   title = "Dr. Erick Kaufman, MD | Functional Medicine Hub",
   description = "Authority hub for functional medicine, integrative care, and medical cannabis. Care delivered by vetted independent providers via HRx and DOC.",
-  keywords = "Dr Erick Kaufman MD, functional medicine, integrative medicine, medical cannabis, holistic healthcare, Holistically Rx, Docs of Cannabis",
+  keywords = "Dr Erick Kaufman MD, functional medicine, integrative medicine, medical cannabis, holistic healthcare, Holistically Rx, Doctors of Cannabis",
   canonical,
   ogImage = "https://drerickkaufman.com/dr-kaufman-social.jpg",
   noIndex = false

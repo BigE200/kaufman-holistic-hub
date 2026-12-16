@@ -22,7 +22,7 @@ export default function Post() {
         If you have searched "how to get a medical marijuana card," you have already seen
         twenty pages that look the same: a glossy form, a $199 price tag, a promise of
         "approved in 15 minutes." Some of those clinics are fine. Many are not. I built{' '}
-        <Link to="/docs-of-cannabis">Docs of Cannabis</Link> because patients deserved a
+        <Link to="/docs-of-cannabis">Doctors of Cannabis</Link> because patients deserved a
         clearer answer. Here is what the process actually involves — and what a real
         cannabis-certifying physician should be doing for you.
       </p>
@@ -168,7 +168,7 @@ export default function Post() {
       <h2 id="docs-of-cannabis">What we built</h2>
 
       <p>
-        <Link to="/docs-of-cannabis">Docs of Cannabis</Link> is the network I built so
+        <Link to="/docs-of-cannabis">Doctors of Cannabis</Link> is the network I built so
         patients could find certifying physicians who actually do the work above —
         licensed in the patient's state, registered with the state program, no dispensary
         ownership, no upsells, transparent pricing, and a real follow-up plan. For
@@ -184,7 +184,7 @@ export default function Post() {
       </p>
 
       <p>
-        State-specific deep dives from the Docs of Cannabis clinical team:{' '}
+        State-specific deep dives from the Doctors of Cannabis clinical team:{' '}
         <a
           href="https://docsofcannabis.com/blog/oklahoma-medical-marijuana-card-renewal-your-complete-guide"
           target="_blank"

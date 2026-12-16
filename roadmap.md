@@ -8,4 +8,9 @@
 - [x] Measure homepage LCP and first paint from real visitors.
 - [x] Remove the homepage route download delay and separate lower-page content from the opening section.
 - [x] Compare controlled mobile loading before and after; verify page content, delayed Patient Stories clicks, and build.
+- [x] Public identity: real education, Doximity/NPI profile links, removed practice-implying search data.
+- [x] Public identity: apply confirmed brand name (Doctors of Cannabis), title (Founder & Physician Advisor), founding year 2018 site-wide.
+- [x] Public identity: apply home city (Oklahoma City, OK).
+- [x] Public identity: apply board certification wording (Internal Medicine, 1998).
+- [ ] Public identity: draft replacement text for HRx author page, DOC bio, LinkedIn, Doximity, US News, Vitals, RateMDs, The Org.
 - [ ] Measure post-publication visitor LCP after sufficient new visits.

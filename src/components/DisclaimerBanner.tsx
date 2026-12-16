@@ -23,7 +23,7 @@ const DisclaimerBanner = () => {
             is delivered by independent, state-licensed providers via{' '}
             <Link to="/holistically-rx" className="underline hover:text-white">Holistically Rx</Link>{' '}
             and{' '}
-            <Link to="/docs-of-cannabis" className="underline hover:text-white">Docs of Cannabis</Link>.{' '}
+            <Link to="/docs-of-cannabis" className="underline hover:text-white">Doctors of Cannabis</Link>.{' '}
             <Link to="/medical-disclaimer" className="underline hover:text-white font-medium">
               Read the full medical disclaimer →
             </Link>

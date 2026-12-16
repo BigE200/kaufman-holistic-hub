@@ -132,7 +132,7 @@ const ContentLibrary = () => {
               </a>
               <span className="text-medical-gray-300">·</span>
               <a href="/docs-of-cannabis" className="text-medical-primary hover:text-medical-accent font-medium">
-                Docs of Cannabis
+                Doctors of Cannabis
               </a>
             </div>
           </div>

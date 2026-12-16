@@ -76,7 +76,7 @@ const HeroSection = () => {
             {/* Trust Indicators */}
             <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 pt-4 text-center lg:text-left">
               <div className="text-sm text-medical-gray-600">
-                <span className="font-semibold">Founder & Systems Architect:</span>
+                <span className="font-semibold">Founder &amp; Physician Advisor:</span>
               </div>
               <div className="flex flex-wrap justify-center lg:justify-start gap-3 sm:gap-4">
                 <a 
@@ -94,7 +94,7 @@ const HeroSection = () => {
                   rel="noopener noreferrer"
                   className="text-medical-primary hover:text-medical-accent font-medium text-sm sm:text-base transition-colors"
                 >
-                  Docs of Cannabis
+                  Doctors of Cannabis
                 </a>
               </div>
             </div>

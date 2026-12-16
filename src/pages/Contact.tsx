@@ -50,8 +50,8 @@ const Contact = () => {
     },
     {
       icon: Award,
-      title: "Board Certified",
-      description: "Licensed medical professional"
+      title: "Board Certified, 1998",
+      description: "Internal Medicine"
     }
   ];
 

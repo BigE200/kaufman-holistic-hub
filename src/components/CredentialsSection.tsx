@@ -5,7 +5,7 @@ const CredentialsSection = () => {
   const achievements = [
     {
       icon: Award,
-      title: "Board Certified",
+      title: "Board Certified, 1998",
       description: "Internal Medicine",
       color: "text-medical-primary"
     },
@@ -23,8 +23,8 @@ const CredentialsSection = () => {
     },
     {
       icon: Users,
-      title: "Medical Director",
-      description: "Doctors of Cannabis Network",
+      title: "Founder & Physician Advisor",
+      description: "Doctors of Cannabis (founded 2018)",
       color: "text-medical-secondary"
     }
   ];
@@ -53,8 +53,8 @@ const CredentialsSection = () => {
   ];
 
   const affiliations = [
-    "Founder & Medical Director - Doctors of Cannabis",
-    "Founder & Medical Director - Holistically Rx", 
+    "Founder & Physician Advisor - Doctors of Cannabis",
+    "Founder & Physician Advisor - Holistically Rx", 
     "Assistant Professor of Medicine - OU Health Sciences",
     "Internal Medicine Residency Clinic Medical Director"
   ];
@@ -125,7 +125,7 @@ const CredentialsSection = () => {
           <Card className="p-8 bg-gradient-to-r from-medical-primary/5 to-trust-blue/5 border-medical-primary/20">
             <blockquote className="text-xl sm:text-2xl text-professional-navy italic mb-4">
               "Champion for patient-centered, affordable and integrative health care. 
-              Co-founder and medical director passionate about advancing medical cannabis education and accessibility."
+              Founder and physician advisor passionate about advancing medical cannabis education and accessibility."
             </blockquote>
             <cite className="text-medical-primary font-semibold">- Erick Kaufman MD</cite>
           </Card>

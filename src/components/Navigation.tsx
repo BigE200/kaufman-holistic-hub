@@ -37,7 +37,7 @@ const Navigation = () => {
       color: 'text-medical-primary',
     },
     {
-      name: 'Docs of Cannabis',
+      name: 'Doctors of Cannabis',
       description: 'Safe, compliant cannabis guidance',
       href: 'https://docsofcannabis.com',
       external: true,

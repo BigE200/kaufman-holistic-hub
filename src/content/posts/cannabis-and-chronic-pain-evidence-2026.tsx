@@ -220,7 +220,7 @@ export default function Post() {
       <h2 id="how-we-do-it">How we do this</h2>
 
       <p>
-        <Link to="/docs-of-cannabis">Docs of Cannabis</Link> is the network I built to
+        <Link to="/docs-of-cannabis">Doctors of Cannabis</Link> is the network I built to
         deliver exactly the workflow above — licensed, state-registered physicians who
         treat cannabis as medicine, coordinate with conventional care, and follow patients
         over time. For patients whose pain sits inside a broader chronic-disease picture
@@ -237,7 +237,7 @@ export default function Post() {
         functional or integrative physician to manage chronic pain holistically, see{' '}
         <Link to="/blog/finding-functional-medicine-doctor">how to find a functional
         medicine doctor</Link>. For a strain-level companion read from the clinical team
-        at Docs of Cannabis, see their{' '}
+        at Doctors of Cannabis, see their{' '}
         <a
           href="https://docsofcannabis.com/blog/the-ultimate-guide-to-the-best-marijuana-strains-for-pain-management"
           target="_blank"

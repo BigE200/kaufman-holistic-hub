@@ -226,10 +226,10 @@ export default function Post() {
 
       <p>
         For patients whose sleep is tangled with chronic pain, our cannabis-care colleagues
-        at <Link to="/docs-of-cannabis">Docs of Cannabis</Link> approach cannabinoids
+        at <Link to="/docs-of-cannabis">Doctors of Cannabis</Link> approach cannabinoids
         with the same rigor — see{' '}
         <Link to="/blog/cannabis-and-chronic-pain-evidence-2026">cannabis and chronic
-        pain</Link>, and the Docs of Cannabis{' '}
+        pain</Link>, and the Doctors of Cannabis{' '}
         <a
           href="https://docsofcannabis.com/blog/top-marijuana-strains-for-better-sleep-a-comprehensive-guide"
           target="_blank"

@@ -70,7 +70,7 @@ const TrustSection = () => {
           </h4>
           <div className="bg-background rounded-lg p-6 border border-medical-gray-200">
             <div className="text-medical-gray-600 mb-4">
-              <em>Trustmary Review Widget — Live Reviews from Holistically Rx &amp; Docs of Cannabis</em>
+              <em>Trustmary Review Widget — Live Reviews from Holistically Rx &amp; Doctors of Cannabis</em>
             </div>
             <p className="text-sm text-medical-gray-600">
               Real-time verified patient feedback from the HRx and DOC provider networks.

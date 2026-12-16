@@ -21,7 +21,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-xs">
-              The authority and education hub for <Link to="/holistically-rx" className="underline hover:text-white">Holistically Rx</Link> and <Link to="/docs-of-cannabis" className="underline hover:text-white">Docs of Cannabis</Link>. Dr. Kaufman is not in clinical practice — care is delivered by independent, state-licensed providers in those networks.
+              The authority and education hub for <Link to="/holistically-rx" className="underline hover:text-white">Holistically Rx</Link> and <Link to="/docs-of-cannabis" className="underline hover:text-white">Doctors of Cannabis</Link>. Dr. Kaufman is not in clinical practice — care is delivered by independent, state-licensed providers in those networks.
             </p>
             {/* Social Icons */}
             <div className="flex space-x-4">
@@ -33,6 +33,14 @@ const Footer = () => {
                 className="text-white/50 hover:text-white transition-colors"
               >
                 <Linkedin className="h-5 w-5" />
+              </a>
+              <a
+                href="https://www.doximity.com/pub/c-erick-kaufman-md"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/50 hover:text-white transition-colors text-sm font-medium leading-5"
+              >
+                Doximity
               </a>
               <a
                 href="#"
@@ -100,7 +108,7 @@ const Footer = () => {
                   to="/docs-of-cannabis"
                   className="text-white/60 hover:text-white text-sm transition-colors"
                 >
-                  Docs of Cannabis
+                  Doctors of Cannabis
                 </Link>
               </li>
               <li>
@@ -166,7 +174,7 @@ const Footer = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-4">
           <p className="text-white/75 text-sm leading-relaxed max-w-4xl mx-auto text-center">
             <span className="font-semibold text-white">Medical Disclaimer.</span>{' '}
-            Dr. Erick Kaufman, MD is not currently in clinical practice and does not provide direct medical care, diagnosis, or prescriptions through this website. EKMD LLC is an education and authority platform that connects individuals with independent, state-licensed healthcare providers via Holistically Rx and Docs of Cannabis. Content on this site is for educational purposes only and does not constitute medical advice or create a doctor-patient relationship.{' '}
+            Dr. Erick Kaufman, MD is not currently in clinical practice and does not provide direct medical care, diagnosis, or prescriptions through this website. EKMD LLC is an education and authority platform that connects individuals with independent, state-licensed healthcare providers via Holistically Rx and Doctors of Cannabis. Content on this site is for educational purposes only and does not constitute medical advice or create a doctor-patient relationship.{' '}
             <Link to="/medical-disclaimer" className="underline hover:text-white">Read the full disclaimer →</Link>
           </p>
           <p className="text-white/60 text-xs leading-relaxed max-w-4xl mx-auto text-center">

@@ -6,12 +6,12 @@ const EcosystemSection = () => {
     {
       icon: Leaf,
       label: 'Founded by Dr. Kaufman',
-      title: 'Docs of Cannabis',
+      title: 'Doctors of Cannabis',
       subtitle: 'Safe, Compliant Cannabis Care',
       description:
         'Patients seeking guidance on medical cannabis deserve educated, licensed physicians — not guesswork. DOC connects you with independent doctors who specialize in evidence-based cannabis medicine, in full compliance with your state\'s laws.',
       stats: '45,000+ patients · 4.6/5 Trustpilot',
-      cta: 'Explore Docs of Cannabis',
+      cta: 'Explore Doctors of Cannabis',
       href: 'https://docsofcannabis.com',
       accent: 'wellness-green',
       borderColor: 'border-wellness-green/30 hover:border-wellness-green/60',

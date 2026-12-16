@@ -23,7 +23,7 @@ export default function Post() {
         corrupt. Functional medicine is either visionary or quackery. I have spent thirty
         years inside both, published 232 peer-reviewed citations, and built the provider
         networks behind <Link to="/holistically-rx">Holistically Rx</Link> and{' '}
-        <Link to="/docs-of-cannabis">Docs of Cannabis</Link>. The honest answer is harder
+        <Link to="/docs-of-cannabis">Doctors of Cannabis</Link>. The honest answer is harder
         than the headlines: <strong>they are different tools for different problems, and
         most patients need both.</strong>
       </p>
@@ -215,7 +215,7 @@ export default function Post() {
         physicians and nurse practitioners trained in functional medicine, who coordinate
         with your conventional doctors, work from evidence, and price their care
         transparently. For cannabis-specific care, the same standards apply at{' '}
-        <Link to="/docs-of-cannabis">Docs of Cannabis</Link>. Neither replaces your PCP.
+        <Link to="/docs-of-cannabis">Doctors of Cannabis</Link>. Neither replaces your PCP.
         Both make the rest of your care better.
       </p>
 
@@ -236,7 +236,7 @@ export default function Post() {
           rel="noopener"
         >
           oral tirzepatide for weight loss
-        </a>, and the Docs of Cannabis team's{' '}
+        </a>, and the Doctors of Cannabis team's{' '}
         <a
           href="https://docsofcannabis.com/blog/the-ultimate-guide-to-the-best-marijuana-strains-for-pain-management"
           target="_blank"

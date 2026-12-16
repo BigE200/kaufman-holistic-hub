@@ -26,7 +26,7 @@ const About = () => {
     },
     {
       year: "Systemic Solutions",
-      title: "Docs of Cannabis (DOC)",
+      title: "Doctors of Cannabis (DOC)",
       description: "Founded DOC to help patients safely navigate medical cannabis in compliance with state laws, anticipating federal alignment. Built a network of 1,200+ physicians serving 45,000+ patients.",
       icon: Building2
     },
@@ -38,27 +38,37 @@ const About = () => {
     }
   ];
 
+  const education = [
+    { what: "Residency, Internal Medicine", where: "Providence St. Vincent Medical Center, Portland, Oregon", when: "1996–1998" },
+    { what: "Residency, Ophthalmology", where: "University of Arkansas for Medical Sciences", when: "1994–1996" },
+    { what: "Internship, Transitional Year", where: "University of Oklahoma College of Medicine", when: "1992–1993" },
+    { what: "Doctor of Medicine", where: "University of Oklahoma College of Medicine", when: "1992" },
+    { what: "B.S., Psychology", where: "Oklahoma State University", when: "1987" },
+  ];
+
+  const honors = [
+    "Board certified in Internal Medicine (1998)",
+    "Graduate of Outstanding Distinction, University of Oklahoma College of Medicine (1992)",
+    "Presbyterian Health Foundation Scholarship for Honors Research (1989)",
+    "Former Assistant Professor of Internal Medicine, University of Oklahoma College of Medicine",
+  ];
+
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
         title="Dr. Erick Kaufman, MD — Medical Scientist & Founder"
-        description="Medical scientist with 232 peer-reviewed citations. Founder of Holistically Rx and Docs of Cannabis (45,000+ patients served)."
-        keywords="Dr Erick Kaufman MD, medical scientist, functional medicine founder, Docs of Cannabis founder, Holistically Rx founder"
+        description="Medical scientist with 232 peer-reviewed citations. Founder of Holistically Rx and Doctors of Cannabis (45,000+ patients served)."
+        keywords="Dr Erick Kaufman MD, medical scientist, functional medicine founder, Doctors of Cannabis founder, Holistically Rx founder"
         canonical="https://drerickkaufman.com/about"
       />
       
       {/* Structured Data */}
       <PersonSchema 
         name="Dr. C. Erick Kaufman, MD"
-        jobTitle="Medical Scientist & Healthcare Entrepreneur"
-        description="Medical scientist and systems builder. Founder of Holistically Rx and Docs of Cannabis."
+        jobTitle="Founder & Physician Advisor, Doctors of Cannabis and Holistically Rx"
+        description="Medical scientist and systems builder. Founder of Holistically Rx and Doctors of Cannabis."
         url="https://drerickkaufman.com/about"
         image="https://drerickkaufman.com/dr-kaufman-social.jpg"
-        sameAs={[
-          "https://www.linkedin.com/in/c-erick-kaufman-md-32a76b26",
-          "https://holisticallyrx.com",
-          "https://docsofcannabis.com"
-        ]}
       />
       <WebPageSchema 
         name="About Dr. C. Erick Kaufman, MD"
@@ -89,6 +99,15 @@ const About = () => {
                   >
                     <Linkedin className="mr-2 h-4 w-4" />
                     LinkedIn Profile
+                  </a>
+                </Button>
+                <Button variant="outline" asChild>
+                  <a
+                    href="https://www.doximity.com/pub/c-erick-kaufman-md"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Doximity Profile <ExternalLink className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
               </div>
@@ -140,7 +159,7 @@ const About = () => {
             </p>
 
             <p className="text-medical-gray-600 leading-relaxed mb-8">
-              I founded <strong>Docs of Cannabis (DOC)</strong> to help patients safely navigate medical cannabis with the guidance of educated, independent physicians. When those same patients asked, "What else can you do?", I built <strong>Holistically Rx (HRx)</strong>. Today, I use my expertise to build secure, approved technologies that connect you with vetted, independent medical professionals who are capable of helping you achieve your personal health outcomes.
+              I founded <strong>Doctors of Cannabis (DOC)</strong> to help patients safely navigate medical cannabis with the guidance of educated, independent physicians. When those same patients asked, "What else can you do?", I built <strong>Holistically Rx (HRx)</strong>. Today, I use my expertise to build secure, approved technologies that connect you with vetted, independent medical professionals who are capable of helping you achieve your personal health outcomes.
             </p>
           </div>
         </div>
@@ -181,6 +200,43 @@ const About = () => {
               </Card>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Credentials & Training */}
+      <section className="medical-section">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-professional-navy mb-8 text-center">
+            Credentials &amp; Training
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <h3 className="text-xl font-bold text-medical-primary mb-3">Education</h3>
+              <ul className="space-y-2 text-medical-gray-600">
+                {education.map((item) => (
+                  <li key={item.what}>
+                    <span className="font-semibold text-professional-navy">{item.what}</span>
+                    <br />
+                    {item.where} · {item.when}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-medical-primary mb-3">Certification &amp; Honors</h3>
+              <ul className="space-y-2 text-medical-gray-600">
+                {honors.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <p className="mt-8 text-sm text-medical-gray-500 text-center">
+            Independently listed on{' '}
+            <a href="https://www.doximity.com/pub/c-erick-kaufman-md" target="_blank" rel="noopener noreferrer" className="underline hover:text-medical-primary">Doximity</a>
+            {' '}and the{' '}
+            <a href="https://npiregistry.cms.hhs.gov/provider-view/1013955400" target="_blank" rel="noopener noreferrer" className="underline hover:text-medical-primary">national provider registry</a>.
+          </p>
         </div>
       </section>
 
@@ -250,7 +306,7 @@ const About = () => {
             <Card className="trust-card p-6 border-wellness-green/20 hover:border-wellness-green/50 transition-colors">
               <CardContent className="p-0">
                 <h3 className="text-xl font-bold text-professional-navy mb-2">
-                  Docs of Cannabis
+                  Doctors of Cannabis
                 </h3>
                 <p className="text-medical-gray-600 mb-6 text-sm">
                   Connecting patients with licensed physicians for safe, compliant medical cannabis consultations and education.

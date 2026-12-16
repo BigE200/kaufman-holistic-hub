@@ -77,13 +77,13 @@ const RecommendedPracticesSection = () => {
             </CardContent>
           </Card>
 
-          {/* Docs of Cannabis Card */}
+          {/* Doctors of Cannabis Card */}
           <Card className="h-full flex flex-col border-2 border-wellness-green/20 hover:border-wellness-green/50 transition-colors">
             <CardHeader>
               <div className="text-xs font-semibold text-wellness-green uppercase tracking-wide mb-1">
                 Founded by Dr. Kaufman
               </div>
-              <CardTitle className="text-xl">Docs of Cannabis (DOC)</CardTitle>
+              <CardTitle className="text-xl">Doctors of Cannabis (DOC)</CardTitle>
               <CardDescription className="text-base font-medium">
                 Safe, Compliant Medical Cannabis Guidance
               </CardDescription>
@@ -126,7 +126,7 @@ const RecommendedPracticesSection = () => {
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2"
                   >
-                    Explore Docs of Cannabis
+                    Explore Doctors of Cannabis
                     <ExternalLink className="w-4 h-4" />
                   </a>
                 </Button>

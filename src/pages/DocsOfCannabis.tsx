@@ -11,8 +11,9 @@ const docSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   '@id': 'https://docsofcannabis.com/#organization',
-  name: 'Docs of Cannabis',
+  name: 'Doctors of Cannabis',
   alternateName: 'DOC',
+  foundingDate: '2018',
   url: 'https://docsofcannabis.com',
   description: 'Nationwide network of state-licensed physicians providing compliant medical cannabis evaluations.',
   founder: { '@id': 'https://drerickkaufman.com/#person' },
@@ -30,9 +31,9 @@ const DocsOfCannabis = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Docs of Cannabis — Medical Marijuana Doctor Online"
-        description="Connect with a licensed medical marijuana doctor through Docs of Cannabis. 45,000+ patients, 4.6★ rating, 1,200+ vetted physicians."
-        keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, Docs of Cannabis"
+        title="Doctors of Cannabis — Medical Marijuana Doctor Online"
+        description="Connect with a licensed medical marijuana doctor through Doctors of Cannabis. 45,000+ patients, 4.6★ rating, 1,200+ vetted physicians."
+        keywords="medical marijuana doctor, marijuana doctor near me, medical cannabis doctor, medical marijuana card online, Doctors of Cannabis"
         canonical="https://drerickkaufman.com/docs-of-cannabis"
       />
       <Helmet>
@@ -52,7 +53,7 @@ const DocsOfCannabis = () => {
                 Medical Marijuana Doctors, Online
               </h1>
               <p className="text-xl md:text-2xl text-medical-gray-600 mb-6 max-w-3xl mx-auto">
-                Docs of Cannabis connects patients with licensed physicians for safe, state-law-compliant medical cannabis evaluations.
+                Doctors of Cannabis connects patients with licensed physicians for safe, state-law-compliant medical cannabis evaluations.
               </p>
 
               {/* Social proof row */}
@@ -106,7 +107,7 @@ const DocsOfCannabis = () => {
                   An Online Medical Cannabis Card, Done Right
                 </h2>
                 <p className="text-lg text-medical-gray-600 mb-6">
-                  Docs of Cannabis (DOC) was founded by Dr. Erick Kaufman to give patients a safe, compliant path to medical cannabis — guided by physicians who actually know the science, not a forms factory.
+                  Doctors of Cannabis (DOC) was founded by Dr. Erick Kaufman to give patients a safe, compliant path to medical cannabis — guided by physicians who actually know the science, not a forms factory.
                 </p>
                 <p className="text-lg text-medical-gray-600 mb-8">
                   Every consultation runs through a licensed physician in your state. Every recommendation is grounded in current evidence on dosing, drug interactions, and condition-specific protocols.
@@ -218,7 +219,7 @@ const DocsOfCannabis = () => {
               Get a Medical Marijuana Card from a Real Doctor
             </h2>
             <p className="text-xl text-medical-gray-300 mb-8">
-              Book an online evaluation with a state-licensed physician through Docs of Cannabis. Safe, compliant, evidence-based.
+              Book an online evaluation with a state-licensed physician through Doctors of Cannabis. Safe, compliant, evidence-based.
             </p>
             <Button
               size="lg"
