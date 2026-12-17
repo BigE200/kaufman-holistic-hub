@@ -166,7 +166,7 @@ const About = () => {
             </p>
 
             <p className="text-medical-gray-600 leading-relaxed mb-8">
-              I founded <strong>Doctors of Cannabis (DOC)</strong> to help patients safely navigate medical cannabis with the guidance of educated, independent physicians. When those same patients asked, "What else can you do?", I built <strong>Holistically Rx (HRx)</strong>. Today, I use my expertise to build secure, approved technologies that connect you with vetted, independent medical professionals who are capable of helping you achieve your personal health outcomes.
+              I founded <strong>Doctors of Cannabis (DOC)</strong> to help patients safely navigate medical cannabis with the guidance of educated, independent physicians. When those same patients asked, "What else can you do?", I built <strong>Holistically Rx (HRx)</strong>. Today, I use my expertise to build technologies that connect you with vetted, independent medical professionals who are capable of helping you achieve your personal health outcomes.
             </p>
           </div>
         </div>
@@ -263,7 +263,7 @@ const About = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div>
                   <h4 className="text-xl font-bold text-medical-primary mb-3">1. Accessible</h4>
-                  <p className="text-medical-gray-600">Breaking down barriers to entry through secure telehealth, concierge services, and clear, transparent communication.</p>
+                  <p className="text-medical-gray-600">Breaking down barriers to entry through telehealth, concierge services, and clear, transparent communication.</p>
                 </div>
                 
                 <div>

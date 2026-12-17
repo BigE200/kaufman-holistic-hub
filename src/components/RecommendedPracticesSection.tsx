@@ -50,7 +50,7 @@ const RecommendedPracticesSection = () => {
                   </li>
                   <li className="flex items-start text-sm text-muted-foreground">
                     <span className="w-2 h-2 bg-medical-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    Secure, approved telehealth technology
+                    Telehealth technology
                   </li>
                 </ul>
               </div>

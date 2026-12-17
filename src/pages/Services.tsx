@@ -49,7 +49,7 @@ const Services = () => {
     },
     {
       icon: Leaf,
-      title: 'Do they offer secure telehealth?',
+      title: 'Do they offer telehealth?',
       description:
         'For most non-acute concerns, telehealth gives you access to a wider pool of vetted providers and removes geographic constraints — without sacrificing quality.',
     },

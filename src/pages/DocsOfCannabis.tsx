@@ -127,7 +127,7 @@ const DocsOfCannabis = () => {
                   </div>
                   <div className="flex items-start">
                     <CheckCircle className="h-6 w-6 text-medical-primary mr-3 flex-shrink-0 mt-0.5" />
-                    <span className="text-medical-gray-700">Secure telehealth — no clinic visit required in most states</span>
+                    <span className="text-medical-gray-700">Telehealth — no clinic visit required in most states</span>
                   </div>
                   <div className="flex items-start">
                     <CheckCircle className="h-6 w-6 text-medical-primary mr-3 flex-shrink-0 mt-0.5" />

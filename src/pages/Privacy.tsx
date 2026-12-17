@@ -184,19 +184,18 @@ const Privacy = () => {
               {/* Data Security */}
               <section className="mb-12">
                 <h2 className="text-2xl font-semibold text-professional-navy mb-6 border-b border-medical-gray-200 pb-3">
-                  Data Security Measures
+                  Data Security
                 </h2>
                 <div className="space-y-4 text-medical-gray-700">
                   <p>
-                    We implement security measures to protect your information:
+                    We use third-party service providers to operate this website and process information submitted through it. Their handling of information is described in the Information Sharing and Third-Party Platforms sections above.
                   </p>
-                  <ul className="space-y-2 list-disc list-inside">
-                    <li>Secure data transmission and storage</li>
-                    <li>Regular security updates and monitoring</li>
-                    <li>Access controls and user authentication</li>
-                    <li>Employee training on privacy best practices</li>
-                    <li>Incident response procedures for potential security issues</li>
-                  </ul>
+                  <p>
+                    Please do not send personal health information through this website or by email. No method of internet transmission or electronic storage can be guaranteed to be completely secure.
+                  </p>
+                  <p>
+                    You should review the privacy and security information provided by any third-party service you choose to use.
+                  </p>
                 </div>
               </section>
 

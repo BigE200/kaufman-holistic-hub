@@ -14,7 +14,7 @@ const hrxSchema = {
   name: 'Holistically Rx',
   alternateName: 'HRx',
   url: 'https://holisticallyrx.com',
-  description: 'Independent provider network delivering evidence-based functional and integrative medicine via secure telehealth.',
+  description: 'Independent provider network delivering evidence-based functional and integrative medicine via telehealth.',
   founder: [{ '@id': 'https://drerickkaufman.com/#person' }, { '@type': 'Person', name: 'Mary Pearson', jobTitle: 'Co-Founder' }],
   address: {
     '@type': 'PostalAddress',
@@ -34,7 +34,7 @@ const HolisticallyRx = () => {
     <div className="min-h-screen bg-white">
       <SEOHead
         title="Holistically Rx — Integrative Medicine Provider Network"
-        description="Holistically Rx connects you with vetted functional and integrative medicine providers via secure telehealth. Whole-person, evidence-based care."
+        description="Holistically Rx connects you with vetted functional and integrative medicine providers via telehealth. Whole-person, evidence-based care."
         keywords="integrative medicine near me, functional medicine near me, holistic medicine near me, telehealth functional medicine, Holistically Rx"
         canonical="https://drerickkaufman.com/holistically-rx"
       />
@@ -112,7 +112,7 @@ const HolisticallyRx = () => {
                   HRx is a physician-designed platform that connects patients with independent integrative medicine providers. It was co-founded by Dr. Kaufman and Mary Pearson after his decades in specialty care, academic medicine, and research — driven by a simple conviction: Americans deserve healthcare that helps them achieve optimal health, not just manage disease.
                 </p>
                 <p className="text-lg text-medical-gray-600 mb-8">
-                  Every provider in the HRx network is independently licensed and vetted. They use secure, approved telehealth technology and are guided by the same four pillars that define all of Dr. Kaufman's work: Accessible, Affordable, Authoritative, and Patient-Centered.
+                  Every provider in the HRx network is independently licensed and vetted. They use telehealth technology and are guided by the same four pillars that define all of Dr. Kaufman's work: Accessible, Affordable, Authoritative, and Patient-Centered.
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-center">
@@ -175,7 +175,7 @@ const HolisticallyRx = () => {
                 The HRx Supplement Dispensary
               </h2>
               <p className="text-lg text-medical-gray-600 max-w-3xl mx-auto">
-                Access professional-grade supplements and labs recommended by the HRx provider network — all through our secure, trusted Fullscript dispensary. No guessing. No unverified brands. Just evidence-based nutritional support, curated by medical professionals.
+                Access professional-grade supplements and labs recommended by the HRx provider network — all through our Fullscript dispensary. No guessing. No unverified brands. Just evidence-based nutritional support, curated by medical professionals.
               </p>
             </div>
 
@@ -227,7 +227,7 @@ const HolisticallyRx = () => {
                 </a>
               </Button>
               <p className="text-xs text-medical-gray-400 mt-3">
-                You will be taken to a secure Fullscript page to create your patient account. Supplement recommendations are made by your independent licensed provider.
+                You will be taken to Fullscript to create your patient account. Supplement recommendations are made by your independent licensed provider.
               </p>
             </div>
           </div>

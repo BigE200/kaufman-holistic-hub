@@ -20,3 +20,6 @@
 - [ ] Public identity: re-read docsofcannabis.com and holisticallyrx.com after Claude publishes, and confirm they match the fact sheet.
 - [x] Public identity: apply Erick's 16 Dec corrections (Providence Portland residency, Mary Pearson co-founder of both brands, HRx title Co-Founder & Physician Advisor, addresses, Oklahoma license/OMMA, single Person identity) to site, memory, both plans and the Claude prompt in Files.
 - [ ] Erick to review the corrections in preview and publish when satisfied (not published by request).
+- [x] Trust wording: remove unverified secure-telehealth, secure-Fullscript and broad security claims; replace the Privacy Policy's unsupported security-control list.
+- [ ] Google account: Erick to protect DrErickKaufman@gmail.com with 2-Step Verification/passkey and add it to Search Console without replacing existing verified ownership.
+- [ ] Professional email: DNS check on 17 Dec found no MX, SPF or DMARC records, so the existing domain addresses are not properly configured. Establish and test `contact@drerickkaufman.com` as the shared professional mailbox, then configure MX, SPF, DKIM and DMARC before changing public contact details.
