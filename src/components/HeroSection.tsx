@@ -119,7 +119,7 @@ const HeroSection = () => {
               <div className="absolute -bottom-4 sm:-bottom-6 -right-4 sm:-right-6 bg-background p-3 sm:p-4 rounded-xl shadow-lg border border-medical-gray-200">
                 <div className="text-center">
                   <div className="font-bold text-professional-navy text-base sm:text-lg">MD</div>
-                  <div className="text-xs text-medical-gray-600">Medical Scientist</div>
+                  <div className="text-xs text-medical-gray-600">Physician Advisor</div>
                 </div>
               </div>
             </div>

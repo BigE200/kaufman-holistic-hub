@@ -4,7 +4,7 @@ export const meta = {
   slug: 'cannabis-and-chronic-pain-evidence-2026',
   title: "Cannabis and Chronic Pain: What the Evidence Actually Says in 2026",
   description:
-    "A physician and medical scientist with 232 peer-reviewed citations reviews the real evidence for medical cannabis in chronic pain — what works, what doesn't, and how to use it safely.",
+    "A physician and educator with 232 peer-reviewed citations reviews the real evidence for medical cannabis in chronic pain — what works, what doesn't, and how to use it safely.",
   excerpt:
     "Cannabis for pain is neither a miracle nor a placebo. Here is what the 2026 literature actually shows — and how a serious clinician decides who it is right for.",
   category: 'Medical Cannabis',

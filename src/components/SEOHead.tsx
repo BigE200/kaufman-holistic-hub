@@ -57,8 +57,6 @@ const SEOHead = ({
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={ogImage} />
-      <meta name="twitter:creator" content="@DrErickKaufman" />
-      <meta name="twitter:site" content="@DrErickKaufman" />
       
       {/* Medical/Healthcare Specific Tags */}
       <meta name="medical-disclaimer" content="This website is for educational purposes only and does not provide medical advice." />

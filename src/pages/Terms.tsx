@@ -2,6 +2,7 @@ import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import SEOHead from '@/components/SEOHead';
+import { Link } from 'react-router-dom';
 
 const Terms = () => {
   return (
@@ -27,7 +28,7 @@ const Terms = () => {
                 Please read these terms carefully before using our educational platform and referral services. By using our website, you agree to be bound by these terms.
               </p>
               <p className="text-sm text-medical-gray-500 mt-4">
-                Last updated: May 23, 2026
+                Last updated: December 17, 2026
               </p>
             </div>
 
@@ -41,7 +42,7 @@ const Terms = () => {
                 </h2>
                 <div className="space-y-4 text-medical-gray-700">
                   <p>
-                    These Terms of Service ("Terms") constitute a legally binding agreement between you and Dr. Erick Kaufman ("we," "us," "our") regarding your use of our educational platform and referral services. By using this website, you agree to be bound by these Terms.
+                    These Terms of Service ("Terms") constitute a legally binding agreement between you and EKMD LLC (Dr. Erick Kaufman) ("we," "us," "our") regarding your use of our educational platform and referral services. By using this website, you agree to be bound by these Terms.
                   </p>
                   <div className="bg-trust-blue/10 p-6 rounded-lg border border-trust-blue/20">
                     <p className="font-semibold text-professional-navy mb-2">Important Notice:</p>
@@ -288,10 +289,9 @@ const Terms = () => {
                   </p>
                   
                   <div className="bg-medical-gray-50 p-6 rounded-lg border border-medical-gray-200">
-                    <p><strong>Dr. Erick Kaufman</strong><br />
-                    Email: info@drerickkaufman.com<br />
-                    Phone: (405) XXX-XXXX<br />
-                    Website: docs-of-cannabis.lovable.app</p>
+                    <p><strong>EKMD LLC (Dr. Erick Kaufman)</strong><br />
+                    Contact: <Link to="/contact" className="text-medical-primary underline">Contact page</Link><br />
+                    Website: drerickkaufman.com</p>
                   </div>
 
                   <p className="text-sm text-medical-gray-500">

@@ -2,6 +2,7 @@ import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import SEOHead from '@/components/SEOHead';
+import { Link } from 'react-router-dom';
 
 const Privacy = () => {
   return (
@@ -303,10 +304,9 @@ const Privacy = () => {
                   
                   <div className="bg-medical-gray-50 p-6 rounded-lg border border-medical-gray-200">
                     <h3 className="font-semibold text-professional-navy mb-3">Privacy Officer</h3>
-                    <p><strong>Dr. Erick Kaufman</strong><br />
-                    Email: privacy@drerickkaufman.com<br />
-                    Phone: (405) XXX-XXXX<br />
-                    Website: docs-of-cannabis.lovable.app</p>
+                    <p><strong>EKMD LLC (Dr. Erick Kaufman)</strong><br />
+                    Contact: <Link to="/contact" className="text-medical-primary underline">Contact page</Link><br />
+                    Website: drerickkaufman.com</p>
                   </div>
 
                   <p className="text-sm text-medical-gray-500">

@@ -4,7 +4,7 @@ export const meta = {
   slug: 'glp-1-functional-medicine-perspective',
   title: "GLP-1s and Functional Medicine: An Honest Physician's Take on Ozempic",
   description:
-    "A physician and medical scientist explains where GLP-1 drugs like Ozempic, Wegovy, Mounjaro and Zepbound fit — what they actually do, who they help, what they cost long-term, and how to use them inside a real metabolic plan.",
+    "A physician and educator explains where GLP-1 drugs like Ozempic, Wegovy, Mounjaro and Zepbound fit — what they actually do, who they help, what they cost long-term, and how to use them inside a real metabolic plan.",
   excerpt:
     "GLP-1s are not magic and they are not cheating. They are the most consequential metabolic drugs in a generation — and they are being prescribed at scale by clinicians who have not thought hard about what comes next.",
   category: 'Metabolic Health',
@@ -24,7 +24,7 @@ export default function Post() {
         most consequential metabolic drugs of the last 30 years. They also expose
         everything broken about how American medicine handles chronic disease: prescribed
         in 7-minute visits, with little nutritional support, no muscle-preservation plan,
-        and almost no thinking about year three. As a physician, medical scientist, and
+        and almost no thinking about year three. As a physician, educator, and
         a co-founder of <Link to="/holistically-rx">Holistically Rx</Link>, here is the
         honest functional-medicine take on these drugs in 2026.
       </p>

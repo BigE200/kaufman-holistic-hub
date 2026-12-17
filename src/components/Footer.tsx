@@ -51,13 +51,13 @@ const Footer = () => {
               >
                 <Youtube className="h-5 w-5" />
               </a>
-              <a
-                href="mailto:contact@drerickkaufman.com"
-                aria-label="Email"
+              <Link
+                to="/contact"
+                aria-label="Contact"
                 className="text-white/50 hover:text-white transition-colors"
               >
                 <Mail className="h-5 w-5" />
-              </a>
+              </Link>
             </div>
           </div>
 

@@ -56,9 +56,9 @@ const About = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title="Dr. Erick Kaufman, MD — Medical Scientist & Founder"
-        description="Medical scientist with 232 peer-reviewed citations. Founder of Doctors of Cannabis, which has served 45,000+ patients, and co-founder of Holistically Rx."
-        keywords="Dr Erick Kaufman MD, medical scientist, functional medicine founder, Doctors of Cannabis founder, Holistically Rx co-founder"
+        title="Dr. Erick Kaufman, MD — Physician Advisor & Founder"
+        description="Physician advisor with 232 peer-reviewed citations. Founder of Doctors of Cannabis, which has served 45,000+ patients, and co-founder of Holistically Rx."
+        keywords="Dr Erick Kaufman MD, physician advisor, functional medicine founder, Doctors of Cannabis founder, Holistically Rx co-founder"
         canonical="https://drerickkaufman.com/about"
       />
       
@@ -66,7 +66,7 @@ const About = () => {
       <PersonSchema 
         name="Dr. Erick Kaufman, MD"
         jobTitle="Founder & Physician Advisor"
-        description="Medical scientist and systems builder. Founder of Doctors of Cannabis and co-founder of Holistically Rx."
+        description="Physician advisor and systems builder. Founder of Doctors of Cannabis and co-founder of Holistically Rx."
         url="https://drerickkaufman.com/about"
         image="https://drerickkaufman.com/__l5e/assets-v1/94fd28b4-b32f-409d-90f1-b41c7eb68caf/dr-erick-kaufman-share.jpg"
       />
@@ -87,7 +87,7 @@ const About = () => {
                 Meet Dr. Erick Kaufman
               </h1>
               <p className="text-xl text-medical-gray-600 leading-relaxed mb-8">
-                A medical scientist and systems builder who recognized that the traditional healthcare model was broken—and decided to build a better way.
+                A physician advisor and systems builder who recognized that the traditional healthcare model was broken—and decided to build a better way.
               </p>
               
               <div className="flex flex-wrap gap-4">
@@ -122,7 +122,7 @@ const About = () => {
             <div className="relative">
               <img
                 src={drKaufmanImage}
-                alt="Dr. Erick Kaufman, MD - Medical Scientist and Healthcare Entrepreneur"
+                alt="Dr. Erick Kaufman, MD - Physician Advisor and Healthcare Entrepreneur"
                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
                 {...{ fetchpriority: "high" }}
                 decoding="async"

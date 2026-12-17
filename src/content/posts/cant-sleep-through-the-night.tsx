@@ -5,7 +5,7 @@ export const meta = {
   slug: 'cant-sleep-through-the-night',
   title: "Can't Sleep Through the Night? A Physician's Guide to Fixing It Without Ambien",
   description:
-    "A physician and medical scientist explains why so many adults wake at 3 a.m. — what the real causes are, what actually works (CBT-I, magnesium, hormones, light), and when sleep medications make sense.",
+    "A physician and educator explains why so many adults wake at 3 a.m. — what the real causes are, what actually works (CBT-I, magnesium, hormones, light), and when sleep medications make sense.",
   excerpt:
     "Waking at 3 a.m. and not getting back to sleep is not normal aging. It is a symptom with treatable causes — and the answer is rarely a benzodiazepine.",
   category: 'Sleep & Recovery',

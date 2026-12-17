@@ -4,7 +4,7 @@ export const meta = {
   slug: 'low-testosterone-symptoms-in-men',
   title: "Low Testosterone Symptoms in Men: What's Actually Low, What's Just Aging, and What to Do About It",
   description:
-    "A physician and medical scientist on the real symptoms of low testosterone, what a defensible workup looks like, when TRT is appropriate, and the lifestyle interventions that move the needle as much as a prescription.",
+    "A physician and educator on the real symptoms of low testosterone, what a defensible workup looks like, when TRT is appropriate, and the lifestyle interventions that move the needle as much as a prescription.",
   excerpt:
     'Half of men told they have "low T" don\'t. The other half are told their numbers are fine when they\'re not. This is what a defensible workup and an honest treatment conversation actually look like.',
   category: "Men's Health",

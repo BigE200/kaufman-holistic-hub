@@ -4,7 +4,7 @@ export const meta = {
   slug: 'functional-vs-conventional-medicine',
   title: "Functional Medicine vs. Conventional Medicine: An MD's Honest Take",
   description:
-    "A licensed physician and medical scientist compares functional and conventional medicine — what each does well, where they fail, and how to use both without getting played by either.",
+    "A licensed physician and educator compares functional and conventional medicine — what each does well, where they fail, and how to use both without getting played by either.",
   excerpt:
     "Conventional medicine saved my patients' lives. Functional medicine kept them well between the emergencies. Here is what each one is actually for — from a doctor who has practiced and taught both.",
   category: 'Functional Medicine',

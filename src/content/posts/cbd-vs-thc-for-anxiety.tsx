@@ -4,7 +4,7 @@ export const meta = {
   slug: 'cbd-vs-thc-for-anxiety',
   title: "CBD vs. THC for Anxiety: What a Physician Actually Recommends in 2026",
   description:
-    "A physician and medical scientist on what the evidence actually says about CBD and THC for anxiety — when each helps, when each makes anxiety worse, dosing, drug interactions, and how to use cannabis without trading one problem for another.",
+    "A physician and educator on what the evidence actually says about CBD and THC for anxiety — when each helps, when each makes anxiety worse, dosing, drug interactions, and how to use cannabis without trading one problem for another.",
   excerpt:
     "CBD is widely sold as anxiolytic. THC is widely used the same way. The evidence on both is more nuanced than either the wellness industry or the cannabis industry wants you to know — and getting it wrong can make anxiety much worse.",
   category: 'Cannabinoid Medicine',

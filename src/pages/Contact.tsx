@@ -16,7 +16,7 @@ const Contact = () => {
       icon: Mail,
       title: "Professional Inquiries",
       description: "For speaking, media, consulting and professional collaborations",
-      contact: "contact@drerickkaufman.com",
+      contact: "Use the form on this page",
       note: "Please do not send personal health information"
     },
     {

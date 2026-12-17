@@ -2,11 +2,11 @@ import { Link } from 'react-router-dom';
 
 export const meta = {
   slug: 'finding-functional-medicine-doctor',
-  title: "How to Find a Functional Medicine Doctor: A Medical Scientist's Honest Guide",
+  title: "How to Find a Functional Medicine Doctor: A Physician's Honest Guide",
   description:
     "A licensed MD with 232 peer-reviewed citations walks through the questions, credentials, and red flags that actually matter when choosing a functional medicine doctor.",
   excerpt:
-    "Most checklists for picking a functional medicine doctor are written by marketers. This one is written by a physician and medical scientist who built two provider networks. Here is what actually separates legitimate functional medicine from theatre.",
+    "Most checklists for picking a functional medicine doctor are written by marketers. This one is written by a physician who built two provider networks. Here is what actually separates legitimate functional medicine from theatre.",
   category: 'Functional Medicine',
   tags: ['functional medicine', 'integrative medicine', 'patient guide', 'how to choose a doctor'],
   date: '2026-05-23',
@@ -19,8 +19,8 @@ export default function Post() {
   return (
     <>
       <p className="lead">
-        I have spent thirty years inside American medicine — as a physician, a medical scientist
-        with 232 peer-reviewed citations, an educator, and the founder of two provider networks
+        I have spent thirty years inside American medicine — as a physician with 232
+        peer-reviewed citations, an educator, and the founder of two provider networks
         (<Link to="/holistically-rx">Holistically Rx</Link> and{' '}
         <Link to="/docs-of-cannabis">Doctors of Cannabis</Link>). I do not see patients directly
         anymore. I build and vet the networks that do. That gives me an unusual vantage point on a

@@ -4,7 +4,7 @@ export const meta = {
   slug: 'biological-age-test-longevity-blood-panel',
   title: "Biological Age Test: What a Longevity Blood Panel Actually Measures (and What's Marketing)",
   description:
-    "A physician and medical scientist explains which longevity blood tests actually predict healthspan — apoB, Lp(a), hs-CRP, fasting insulin, HbA1c, GlycanAge, GrimAge — and which $500 panels are mostly storytelling.",
+    "A physician and educator explains which longevity blood tests actually predict healthspan — apoB, Lp(a), hs-CRP, fasting insulin, HbA1c, GlycanAge, GrimAge — and which $500 panels are mostly storytelling.",
   excerpt:
     "Function Health, InsideTracker, Levels, GrimAge, GlycanAge — every wellness brand now sells a 'biological age' panel. Some of these tests will change how long you live. Others are expensive horoscopes. Here is the difference.",
   category: 'Longevity & Prevention',
@@ -29,7 +29,7 @@ export default function Post() {
         Every wellness brand now sells a <strong>biological age test</strong> or a{' '}
         <strong>longevity blood panel</strong>. Function Health, InsideTracker, Levels,
         Thorne, SiPhox, GrimAge, GlycanAge, TruDiagnostic — the menu is endless, and so is
-        the marketing. As a physician and medical scientist, I will tell you what most of
+        the marketing. As a physician and educator, I will tell you what most of
         these companies will not: a small number of these tests genuinely predict how long
         and how well you will live. Most of the rest are sold because they are
         impressive-looking, not because they will change your trajectory. Here is how to

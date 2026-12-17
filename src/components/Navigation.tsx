@@ -82,7 +82,7 @@ const Navigation = () => {
                 Erick Kaufman
               </span>
               <span className="block text-xs text-medical-gray-500 font-medium tracking-widest uppercase">
-                MD · Medical Scientist
+                MD · Physician Advisor
               </span>
             </div>
           </Link>

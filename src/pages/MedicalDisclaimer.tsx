@@ -2,6 +2,7 @@ import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import SEOHead from '@/components/SEOHead';
+import { Link } from 'react-router-dom';
 import { AlertTriangle, ShieldCheck, BookOpen, Phone, Scale, Leaf } from 'lucide-react';
 
 const Section = ({
@@ -56,7 +57,7 @@ const MedicalDisclaimer = () => {
             <p className="text-professional-navy font-medium leading-relaxed">
               Dr. Erick Kaufman, MD (“EKMD”) holds an active Oklahoma medical license, is a registered physician with
               the Oklahoma Medical Marijuana Authority (OMMA), and serves
-              as a medical scientist, educator, author, and founder. <strong>He is not
+              as a physician advisor, educator, author, and founder. <strong>He is not
               currently in direct clinical practice</strong>, does not see patients, and does not provide medical
               diagnosis, treatment, prescriptions, or doctor-patient care through this
               website. All clinical services referenced on this site are delivered by
@@ -193,10 +194,10 @@ const MedicalDisclaimer = () => {
                 constitutes acceptance of the revised disclaimer.
               </p>
               <p>
-                Questions? Contact{' '}
-                <a href="mailto:contact@drerickkaufman.com" className="text-medical-primary underline">
-                  contact@drerickkaufman.com
-                </a>
+                Questions? Use the{' '}
+                <Link to="/contact" className="text-medical-primary underline">
+                  Contact page
+                </Link>
                 .
               </p>
             </Section>

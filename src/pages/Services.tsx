@@ -59,7 +59,7 @@ const Services = () => {
     <div className="min-h-screen bg-background">
       <SEOHead
         title="Find a Functional Medicine Doctor — 7-Question Guide"
-        description="A medical scientist's 7-question checklist for choosing a functional or integrative medicine doctor. Evidence-based and transparent."
+        description="A physician advisor's 7-question checklist for choosing a functional or integrative medicine doctor. Evidence-based and transparent."
         keywords="how to find a functional medicine doctor, functional medicine doctor checklist, integrative medicine doctor, functional medicine provider"
         canonical="https://drerickkaufman.com/services"
       />
@@ -85,7 +85,7 @@ const Services = () => {
               How to Find a Functional Medicine Doctor You Can Trust
             </h1>
             <p className="text-xl text-medical-gray-600 max-w-3xl mx-auto">
-              Seven questions every patient should ask before booking. Written by Dr. Erick Kaufman, MD — a medical scientist with more than 30 years in medicine and 232 peer-reviewed citations.
+              Seven questions every patient should ask before booking. Written by Dr. Erick Kaufman, MD — a physician advisor with more than 30 years in medicine and 232 peer-reviewed citations.
             </p>
           </div>
 

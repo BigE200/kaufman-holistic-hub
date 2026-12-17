@@ -39,7 +39,7 @@ const Index = () => {
       <PersonSchema
         name="Dr. Erick Kaufman, MD"
         jobTitle="Founder & Physician Advisor"
-        description="Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Doctors of Cannabis and co-founder of Holistically Rx. Does not see, diagnose or treat patients — connects patients with vetted, independent licensed providers."
+        description="Physician and educator with 232 peer-reviewed citations. Founder of Doctors of Cannabis and co-founder of Holistically Rx. Does not see, diagnose or treat patients — connects patients with vetted, independent licensed providers."
         url="https://drerickkaufman.com"
         image="https://drerickkaufman.com/__l5e/assets-v1/94fd28b4-b32f-409d-90f1-b41c7eb68caf/dr-erick-kaufman-share.jpg"
       />
@@ -52,7 +52,7 @@ const Index = () => {
           },
           {
             question: "Is Dr. Kaufman currently seeing patients?",
-            answer: "No. Dr. Kaufman holds an active Oklahoma medical license but does not see, diagnose or treat patients. He serves as a medical scientist, educator, and systems builder — connecting patients with vetted, independent licensed providers through Holistically Rx and Doctors of Cannabis.",
+            answer: "No. Dr. Kaufman holds an active Oklahoma medical license but does not see, diagnose or treat patients. He serves as a physician advisor, educator, and systems builder — connecting patients with vetted, independent licensed providers through Holistically Rx and Doctors of Cannabis.",
           },
           {
             question: "What is Holistically Rx (HRx)?",

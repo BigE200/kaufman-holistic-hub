@@ -78,7 +78,7 @@ const ContactForm = ({ onSubmit }: ContactFormProps) => {
       console.error('Contact form error:', error);
       toast({
         title: "Error sending message",
-        description: "Please try again or contact us directly at contact@drerickkaufman.com",
+        description: "Please try again in a few minutes.",
         variant: "destructive",
       });
     } finally {

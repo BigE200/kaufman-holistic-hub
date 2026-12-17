@@ -4,7 +4,7 @@ export const meta = {
   slug: 'perimenopause-vs-menopause',
   title: "Perimenopause vs. Menopause: The Symptoms Your Doctor Was Never Trained to Treat",
   description:
-    "A physician and medical scientist explains the real difference between perimenopause and menopause — when each begins, the symptoms women are gaslit about, and what evidence-based treatment actually looks like.",
+    "A physician and educator explains the real difference between perimenopause and menopause — when each begins, the symptoms women are gaslit about, and what evidence-based treatment actually looks like.",
   excerpt:
     "Most U.S. medical schools spend less than two hours on menopause across four years. That gap is why women in their forties are told their symptoms are stress. They aren't.",
   category: 'Women\'s Health',

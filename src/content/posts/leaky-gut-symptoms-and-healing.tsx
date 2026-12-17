@@ -4,7 +4,7 @@ export const meta = {
   slug: 'leaky-gut-symptoms-and-healing',
   title: "Leaky Gut Symptoms: What's Real, What's Hype, and How a Physician Actually Heals It",
   description:
-    "A medical scientist and physician separates the evidence on intestinal permeability ('leaky gut') from the wellness noise — real symptoms, what testing is worth doing, and the protocol that actually moves the needle.",
+    "A physician and educator separates the evidence on intestinal permeability ('leaky gut') from the wellness noise — real symptoms, what testing is worth doing, and the protocol that actually moves the needle.",
   excerpt:
     "Conventional medicine calls it 'not a real diagnosis.' Wellness influencers blame it for everything. The truth — backed by twenty years of zonulin and tight-junction research — is somewhere in between, and it matters more than most physicians admit.",
   category: 'Functional Medicine',
@@ -25,7 +25,7 @@ export default function Post() {
         permeability</strong> — the technical term — is a measurable physiologic state with
         twenty years of peer-reviewed mechanistic research behind it. It is real. It is
         relevant to a specific subset of conditions. And it can be addressed, but not with
-        a $300 powder. This is what a physician and medical scientist actually does about
+        a $300 powder. This is what a physician and educator actually does about
         it.
       </p>
 
