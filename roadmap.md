@@ -23,3 +23,7 @@
 - [x] Trust wording: remove unverified secure-telehealth, secure-Fullscript and broad security claims; replace the Privacy Policy's unsupported security-control list.
 - [ ] Google account: Erick to protect DrErickKaufman@gmail.com with 2-Step Verification/passkey and add it to Search Console without replacing existing verified ownership.
 - [ ] Professional email: DNS check on 17 Dec found no MX, SPF or DMARC records, so the existing domain addresses are not properly configured. Establish and test `contact@drerickkaufman.com` as the shared professional mailbox, then configure MX, SPF, DKIM and DMARC before changing public contact details.
+- [x] 17 Dec: replace the AI-generated share image with one built from the real cowboy-hat photo (index.html + SEOHead default); hero alt text without "C.".
+- [x] 17 Dec: board certification now past tense everywhere ("was board certified in Internal Medicine, 1998"); credential removed from search data.
+- [x] 17 Dec: add clinician article /blog/time-under-temperature-artemis-t-shape-2 (not published).
+- [ ] Erick to decide: `src/assets/dr-kaufman-headshot.jpg` (About page fallback + search-data image) and unused `dr-kaufman-web-optimized.webp` look AI-generated and differ from the real 2011 white-coat photo; `https://drerickkaufman.com/dr-kaufman-headshot.jpg` and `/dr-kaufman-social.jpg` in search data return 404.

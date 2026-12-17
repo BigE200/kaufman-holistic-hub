@@ -5,8 +5,8 @@ const CredentialsSection = () => {
   const achievements = [
     {
       icon: Award,
-      title: "Board Certified, 1998",
-      description: "Internal Medicine",
+      title: "Internal Medicine",
+      description: "Was board certified in 1998",
       color: "text-medical-primary"
     },
     {

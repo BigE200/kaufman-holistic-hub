@@ -37,7 +37,7 @@ const BlogPost = () => {
     publisher: { '@id': 'https://drerickkaufman.com/#organization' },
     keywords: post.tags.join(', '),
     articleSection: post.category,
-    audience: { '@type': 'MedicalAudience', audienceType: 'Patient' },
+    audience: { '@type': 'MedicalAudience', audienceType: post.clinician ? 'Clinician' : 'Patient' },
     isFamilyFriendly: true,
     citation: 'Based on peer-reviewed clinical literature current as of publication date.',
   };
@@ -136,6 +136,7 @@ const BlogPost = () => {
             <Content />
           </div>
 
+          {!post.clinician && (
           <aside className="mt-16 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-medical-primary/5 to-trust-blue/5 border border-medical-primary/10">
             <p className="text-xs uppercase tracking-widest text-medical-primary font-semibold mb-2">
               Next step
@@ -154,6 +155,7 @@ const BlogPost = () => {
               Explore Holistically Rx →
             </Link>
           </aside>
+          )}
         </article>
       </main>
 

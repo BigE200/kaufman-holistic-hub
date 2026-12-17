@@ -47,7 +47,7 @@ const About = () => {
   ];
 
   const honors = [
-    "Board certified in Internal Medicine (1998)",
+    "Was board certified in Internal Medicine (1998)",
     "Active Oklahoma medical license; registered physician with the Oklahoma Medical Marijuana Authority (OMMA)",
     "Graduate of Outstanding Distinction, University of Oklahoma College of Medicine (1992)",
     "Presbyterian Health Foundation Scholarship for Honors Research (1989)",

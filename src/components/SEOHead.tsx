@@ -1,4 +1,8 @@
 import { Helmet } from 'react-helmet-async';
+import shareImage from '@/assets/dr-erick-kaufman-share.jpg.asset.json';
+
+// One share image site-wide: built from the approved cowboy-hat photo.
+const DEFAULT_SHARE_IMAGE = `https://drerickkaufman.com${shareImage.url}`;
 
 interface SEOHeadProps {
   title?: string;
@@ -14,7 +18,7 @@ const SEOHead = ({
   description = "Authority hub for functional medicine, integrative care, and medical cannabis. Care delivered by vetted independent providers via HRx and DOC.",
   keywords = "Dr Erick Kaufman MD, functional medicine, integrative medicine, medical cannabis, holistic healthcare, Holistically Rx, Doctors of Cannabis",
   canonical,
-  ogImage = "https://drerickkaufman.com/dr-kaufman-social.jpg",
+  ogImage = DEFAULT_SHARE_IMAGE,
   noIndex = false
 }: SEOHeadProps) => {
   const fullTitle = title;

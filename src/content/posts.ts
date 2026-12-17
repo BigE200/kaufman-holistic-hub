@@ -9,6 +9,7 @@ import sleep, { meta as sleepMeta } from './posts/cant-sleep-through-the-night';
 import leakyGut, { meta as leakyGutMeta } from './posts/leaky-gut-symptoms-and-healing';
 import lowT, { meta as lowTMeta } from './posts/low-testosterone-symptoms-in-men';
 import cbdThc, { meta as cbdThcMeta } from './posts/cbd-vs-thc-for-anxiety';
+import artemis, { meta as artemisMeta } from './posts/time-under-temperature-artemis-t-shape-2';
 import bioAge, { meta as bioAgeMeta } from './posts/biological-age-test-longevity-blood-panel';
 
 export interface PostMeta {
@@ -22,6 +23,8 @@ export interface PostMeta {
   readMinutes: number;
   author: string;
   pillar?: boolean;
+  /** Written for clinicians: marks the audience as clinicians and hides the patient next-step box. */
+  clinician?: boolean;
 }
 
 export interface Post extends PostMeta {
@@ -41,6 +44,7 @@ export const posts: Post[] = [
   { ...lowTMeta, Component: lowT },
   { ...cbdThcMeta, Component: cbdThc },
   { ...bioAgeMeta, Component: bioAge },
+  { ...artemisMeta, Component: artemis },
 ].sort((a, b) => (a.date < b.date ? 1 : -1));
 
 export function getPost(slug: string): Post | undefined {

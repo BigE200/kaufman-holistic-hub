@@ -105,7 +105,7 @@ const HeroSection = () => {
             <div className="relative z-10">
                   <img
                     src={portrait.url}
-                    alt="Dr. C. Erick Kaufman, MD, wearing a white cowboy hat outdoors"
+                    alt="Dr. Erick Kaufman, MD, wearing a white cowboy hat outdoors"
                     className="w-full max-w-sm sm:max-w-md mx-auto rounded-2xl shadow-2xl"
                     fetchPriority="high"
                     decoding="async"
