@@ -105,7 +105,7 @@ export default function Post() {
       <h2 id="causes">What actually causes increased permeability</h2>
 
       <p>
-        The honest list, in roughly the order I see drive cases clinically:
+        The honest list, in roughly the order they drive cases clinically:
       </p>
 
       <ul>
@@ -328,7 +328,7 @@ export default function Post() {
         </Link>. For the dietary foundation that supports any gut-healing protocol, the
         Holistically Rx team's{' '}
         <a
-          href="https://holisticallyrx.com/health-blog/10-healthy-eating-tips-to-help-you-lose-weight"
+          href="https://holisticallyrx.com/insights/10-healthy-eating-tips-to-help-you-lose-weight"
           target="_blank"
           rel="noopener"
           className="text-medical-primary"

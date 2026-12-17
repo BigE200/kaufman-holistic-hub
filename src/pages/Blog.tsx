@@ -1,3 +1,4 @@
+import { formatPostDate } from '@/lib/dates';
 import { Link } from 'react-router-dom';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
@@ -77,11 +78,7 @@ const Blog = () => {
                       <span className="text-medical-gray-300">·</span>
                       <span className="flex items-center gap-1 text-medical-gray-600">
                         <Calendar className="h-3 w-3" aria-hidden="true" />
-                        {new Date(post.date).toLocaleDateString('en-US', {
-                          year: 'numeric',
-                          month: 'long',
-                          day: 'numeric',
-                        })}
+                        {formatPostDate(post.date)}
                       </span>
                       <span className="text-medical-gray-300">·</span>
                       <span className="flex items-center gap-1 text-medical-gray-600">

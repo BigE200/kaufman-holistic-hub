@@ -49,7 +49,7 @@ export default function Post() {
       <ul>
         <li><strong>Alcohol.</strong> Even one drink with dinner reliably fragments REM
           and triggers a 2–4 a.m. surge in catecholamines. This is the most common
-          fixable cause I see, full stop.</li>
+          fixable cause, full stop.</li>
         <li><strong>Cortisol dysregulation.</strong> Chronic stress flattens the diurnal
           cortisol curve. The result is afternoon fatigue and a paradoxical 3 a.m.
           cortisol spike that wakes you up.</li>
@@ -217,7 +217,7 @@ export default function Post() {
       <p>
         At <Link to="/holistically-rx">Holistically Rx</Link>, sleep is part of every
         intake — the metabolic panel, the hormone panel, the medication review, the
-        behavioral assessment, the screen for apnea. We use CBT-I as first-line for
+        behavioral assessment, the screen for apnea. Providers in the network use CBT-I as first-line for
         chronic insomnia, deploy evidence-based supplements and medications when
         appropriate, and coordinate with sleep medicine when a study is indicated.
         Patients should not be prescribed Ambien for a year as a substitute for working

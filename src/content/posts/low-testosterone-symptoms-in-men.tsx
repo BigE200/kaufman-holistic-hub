@@ -157,7 +157,7 @@ export default function Post() {
       <h2 id="reversible">Reversible causes — fix these before reaching for TRT</h2>
 
       <p>
-        I run this list with every man before TRT is considered. Genuinely working through
+        This list should be run with every man before TRT is considered. Genuinely working through
         it normalizes testosterone in a meaningful percentage of patients.
       </p>
 
@@ -323,7 +323,7 @@ export default function Post() {
         applies here line-for-line. Body composition matters more than the scale in T
         management — the Holistically Rx team's primer on{' '}
         <a
-          href="https://holisticallyrx.com/health-blog/what-is-continuous-glucose-monitoring"
+          href="https://holisticallyrx.com/insights/what-is-continuous-glucose-monitoring"
           target="_blank"
           rel="noopener"
           className="text-medical-primary"

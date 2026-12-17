@@ -107,7 +107,7 @@ const HeroSection = () => {
                     src={portrait.url}
                     alt="Dr. Erick Kaufman, MD, wearing a white cowboy hat outdoors"
                     className="w-full max-w-sm sm:max-w-md mx-auto rounded-2xl shadow-2xl"
-                    fetchPriority="high"
+                    {...{ fetchpriority: "high" }}
                     decoding="async"
                     loading="eager"
                     width={960}

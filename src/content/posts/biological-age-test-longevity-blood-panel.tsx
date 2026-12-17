@@ -98,7 +98,7 @@ export default function Post() {
           variability and is distorted by anemia, hemoglobinopathies, and red cell
           turnover. Pair it with fasting insulin and, ideally, a 14-day{' '}
           <a
-            href="https://holisticallyrx.com/health-blog/what-is-continuous-glucose-monitoring"
+            href="https://holisticallyrx.com/insights/what-is-continuous-glucose-monitoring"
             target="_blank"
             rel="noopener"
             className="text-medical-primary hover:underline"

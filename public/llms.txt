@@ -1,24 +1,37 @@
 # Dr. Erick Kaufman, MD
 
-> Medical scientist and healthcare systems builder. Founder of Doctors of Cannabis (medical cannabis care) and co-founder of Holistically Rx (integrative medicine). Connects patients with vetted, independent licensed providers via the EKMD ecosystem. 30+ years in medicine, 232 peer-reviewed citations.
+> Physician, medical scientist and educator with more than 30 years in medicine and 232 peer-reviewed citations. Founder & Physician Advisor of Doctors of Cannabis (medical cannabis care) and Co-Founder & Physician Advisor of Holistically Rx (integrative medicine). Dr. Kaufman does not see, diagnose or treat patients; this site is an education and referral hub that points people to vetted, independent licensed providers.
 
-EKMD is a referral and education platform — it does not provide direct medical care. All providers in the network are independent, licensed professionals practicing evidence-based integrative or cannabis medicine.
+This site does not provide direct medical care. All providers in the network are independent, licensed professionals.
 
 ## Pages
 
-- [Home](/): Overview of Dr. Kaufman, his mission, the EKMD ecosystem, and the four pillars (Accessible, Affordable, Authoritative, Patient-Centered).
-- [About](/about): Dr. Kaufman's biography, career arc from clinical care to academic research to systems building, and the founding stories of HRx and DOC.
-- [Services](/services): Integrative medicine consultations, medical cannabis evaluations, integrative mental health, and corporate wellness — all delivered via vetted independent providers.
-- [Holistically Rx](/holistically-rx): The HRx platform — whole-person integrative medicine via telehealth, plus the HRx supplement dispensary.
-- [Doctors of Cannabis](/docs-of-cannabis): The DOC platform — licensed-physician medical cannabis consultations compliant with each state's law. 45,000+ patients, 4.6/5 Trustpilot.
-- [HRx Supplement Dispensary](/supplements): Professional-grade supplements and lab tests curated by Dr. Kaufman, powered by Fullscript.
-- [Content Library](/content-library): Articles, podcasts, and videos on integrative medicine, medical cannabis, and whole-person health.
-- [Blog](/blog): In-depth articles on integrative medicine, medical cannabis, telehealth, and healthcare innovation.
-- [Media](/media): Podcast episodes, video interviews, and press appearances featuring Dr. Kaufman.
-- [Resources](/resources): Curated list of trusted independent integrative and functional medicine practices.
-- [Contact](/contact): Speaking, consulting, media, and general inquiries.
+- [Home](https://drerickkaufman.com/): Overview of Dr. Kaufman, his mission, the two provider networks, and the four pillars (Accessible, Affordable, Authoritative, Patient-Centered).
+- [About](https://drerickkaufman.com/about): Biography, credentials and training, and the founding stories of Holistically Rx and Doctors of Cannabis.
+- [How to choose a functional medicine doctor](https://drerickkaufman.com/services): A seven-question guide for choosing a functional or integrative medicine provider.
+- [Holistically Rx](https://drerickkaufman.com/holistically-rx): Whole-person integrative medicine delivered by independent licensed providers, plus the supplement dispensary.
+- [Doctors of Cannabis](https://drerickkaufman.com/docs-of-cannabis): Medical cannabis evaluations by state-licensed physicians, compliant with each state's law.
+- [Supplement Dispensary](https://drerickkaufman.com/supplements): Professional-grade supplements through Fullscript.
+- [Resources](https://drerickkaufman.com/resources): The two provider networks and how to choose between them.
+- [Contact](https://drerickkaufman.com/contact): Speaking, consulting, media and general inquiries. Not for medical questions.
+- [Medical Disclaimer](https://drerickkaufman.com/medical-disclaimer)
+
+## Articles
+
+- [How to Find a Functional Medicine Doctor](https://drerickkaufman.com/blog/finding-functional-medicine-doctor)
+- [Functional Medicine vs. Conventional Medicine](https://drerickkaufman.com/blog/functional-vs-conventional-medicine)
+- [How to Get a Medical Marijuana Card](https://drerickkaufman.com/blog/how-to-get-medical-marijuana-card)
+- [Cannabis and Chronic Pain: What the Evidence Says in 2026](https://drerickkaufman.com/blog/cannabis-and-chronic-pain-evidence-2026)
+- [Perimenopause vs. Menopause](https://drerickkaufman.com/blog/perimenopause-vs-menopause)
+- [GLP-1s and Functional Medicine](https://drerickkaufman.com/blog/glp-1-functional-medicine-perspective)
+- [Can't Sleep Through the Night?](https://drerickkaufman.com/blog/cant-sleep-through-the-night)
+- [Leaky Gut Symptoms](https://drerickkaufman.com/blog/leaky-gut-symptoms-and-healing)
+- [Low Testosterone Symptoms in Men](https://drerickkaufman.com/blog/low-testosterone-symptoms-in-men)
+- [CBD vs. THC for Anxiety](https://drerickkaufman.com/blog/cbd-vs-thc-for-anxiety)
+- [Biological Age Test and Longevity Blood Panels](https://drerickkaufman.com/blog/biological-age-test-longevity-blood-panel)
+- [Time Under Temperature: The Thermal Biology Behind the Artemis T-Shape 2](https://drerickkaufman.com/blog/time-under-temperature-artemis-t-shape-2)
 
 ## Optional
 
-- [Privacy Policy](/privacy)
-- [Terms of Service](/terms)
+- [Privacy Policy](https://drerickkaufman.com/privacy)
+- [Terms of Service](https://drerickkaufman.com/terms)

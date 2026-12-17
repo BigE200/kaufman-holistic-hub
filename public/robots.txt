@@ -24,7 +24,6 @@ Allow: /docs-of-cannabis
 # Block unnecessary crawling
 Disallow: /tmp/
 Disallow: /*.json$
-Disallow: /*.txt$
 
 # Sitemap location
 Sitemap: https://drerickkaufman.com/sitemap.xml

@@ -85,7 +85,7 @@ const Services = () => {
               How to Find a Functional Medicine Doctor You Can Trust
             </h1>
             <p className="text-xl text-medical-gray-600 max-w-3xl mx-auto">
-              Seven questions every patient should ask before booking. Written by Dr. Erick Kaufman, MD — a medical scientist with 30+ years of clinical experience and 232 peer-reviewed citations.
+              Seven questions every patient should ask before booking. Written by Dr. Erick Kaufman, MD — a medical scientist with more than 30 years in medicine and 232 peer-reviewed citations.
             </p>
           </div>
 

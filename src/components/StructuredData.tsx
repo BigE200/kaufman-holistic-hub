@@ -30,7 +30,7 @@ export const KAUFMAN_PROFILES = [
   "https://www.youtube.com/@drerickkaufman",
   "https://npiregistry.cms.hhs.gov/provider-view/1013955400",
   "https://docsofcannabis.com/about/dr-erick-kaufman",
-  "https://holisticallyrx.com/health-blog/author/c-erick-kaufman-md",
+  "https://holisticallyrx.com/health-blog/author/dr-erick-kaufman-md",
 ];
 
 // Person Schema — one shared identity across pages
@@ -105,7 +105,7 @@ export const WebPageSchema = ({ name, description, url, dateModified }: WebPageS
     "name": name,
     "description": description,
     "url": url,
-    "dateModified": dateModified || new Date().toISOString(),
+    ...(dateModified ? { "dateModified": dateModified } : {}),
     "inLanguage": "en-US",
     "isPartOf": {
       "@type": "WebSite",
@@ -134,19 +134,7 @@ export const WebSiteSchema = () => {
     "description": "Education and authority hub for functional medicine, integrative care, and medical cannabis. Care is delivered by independent licensed providers.",
     "url": "https://drerickkaufman.com",
     "inLanguage": "en-US",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://drerickkaufman.com/search?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
-    },
-    "publisher": {
-      "@type": "Person",
-      "@id": "https://drerickkaufman.com/#person",
-      "name": "Dr. Erick Kaufman, MD"
-    }
+    "publisher": { "@id": "https://drerickkaufman.com/#organization" }
   };
 
   return (

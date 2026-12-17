@@ -8,9 +8,9 @@ const RecommendedPracticesSection = () => {
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
+          <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             Find Your Path to Optimal Health
-          </h2>
+          </h1>
           <p className="text-lg text-muted-foreground max-w-4xl mx-auto">
             Dr. Kaufman's expertise led him to build two distinct platforms to connect patients with the right independent, licensed providers. Choose the path that fits your goals. This site provides informational referrals only and does not offer medical services.
           </p>

@@ -1,3 +1,5 @@
+import shareImage from '@/assets/dr-erick-kaufman-share.jpg.asset.json';
+import { formatPostDate } from '@/lib/dates';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
@@ -6,6 +8,8 @@ import SEOHead from '@/components/SEOHead';
 import { Helmet } from 'react-helmet-async';
 import { getPost } from '@/content/posts';
 import { Calendar, Clock, ArrowLeft } from 'lucide-react';
+
+const SHARE_IMAGE = `https://drerickkaufman.com${shareImage.url}`;
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -25,6 +29,7 @@ const BlogPost = () => {
     datePublished: post.date,
     dateModified: post.date,
     inLanguage: 'en-US',
+    image: SHARE_IMAGE,
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     author: {
@@ -119,11 +124,7 @@ const BlogPost = () => {
               <span className="font-medium text-professional-navy">{post.author}</span>
               <span className="flex items-center gap-1">
                 <Calendar className="h-3.5 w-3.5" aria-hidden="true" />
-                {new Date(post.date).toLocaleDateString('en-US', {
-                  year: 'numeric',
-                  month: 'long',
-                  day: 'numeric',
-                })}
+                {formatPostDate(post.date)}
               </span>
               <span className="flex items-center gap-1">
                 <Clock className="h-3.5 w-3.5" aria-hidden="true" />

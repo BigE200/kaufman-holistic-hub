@@ -205,7 +205,7 @@ export default function Post() {
 
       <p>
         Conventional and functional medicine are not enemies. They are complements with
-        different superpowers. The patients I worry about are the ones who pick a tribe
+        different superpowers. The people I worry about are the ones who pick a tribe
         — who refuse all medications on principle, or who refuse to consider lifestyle
         because "the studies are not there yet." Both extremes lose.
       </p>
@@ -223,7 +223,7 @@ export default function Post() {
         For practical examples of this hybrid approach in action, see the Holistically Rx
         clinical team's writing on{' '}
         <a
-          href="https://holisticallyrx.com/health-blog/what-is-continuous-glucose-monitoring"
+          href="https://holisticallyrx.com/insights/what-is-continuous-glucose-monitoring"
           target="_blank"
           rel="noopener"
         >
@@ -231,7 +231,7 @@ export default function Post() {
         </a>{' '}
         and{' '}
         <a
-          href="https://holisticallyrx.com/health-blog/unlock-your-weight-loss-potential-with-oral-tirzepatide"
+          href="https://holisticallyrx.com/insights/unlock-your-weight-loss-potential-with-oral-tirzepatide"
           target="_blank"
           rel="noopener"
         >

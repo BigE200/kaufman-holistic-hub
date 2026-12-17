@@ -124,7 +124,7 @@ const About = () => {
                 src={drKaufmanImage}
                 alt="Dr. Erick Kaufman, MD - Medical Scientist and Healthcare Entrepreneur"
                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
-                fetchPriority="high"
+                {...{ fetchpriority: "high" }}
                 decoding="async"
                 width={400}
                 height={500}

@@ -27,7 +27,7 @@ const Privacy = () => {
                 Your privacy is important to us. This policy explains how we collect, use, and protect your information on our educational and referral platform.
               </p>
               <p className="text-sm text-medical-gray-500 mt-4">
-                Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                Last updated: December 17, 2026
               </p>
             </div>
 

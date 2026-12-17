@@ -27,7 +27,7 @@ const Terms = () => {
                 Please read these terms carefully before using our educational platform and referral services. By using our website, you agree to be bound by these terms.
               </p>
               <p className="text-sm text-medical-gray-500 mt-4">
-                Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                Last updated: May 23, 2026
               </p>
             </div>
 

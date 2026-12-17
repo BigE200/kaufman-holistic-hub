@@ -222,7 +222,7 @@ export default function Post() {
         For a deep dive on oral tirzepatide outcomes from the Holistically Rx clinical
         team, see their{' '}
         <a
-          href="https://holisticallyrx.com/health-blog/unlock-your-weight-loss-potential-with-oral-tirzepatide"
+          href="https://holisticallyrx.com/insights/unlock-your-weight-loss-potential-with-oral-tirzepatide"
           target="_blank"
           rel="noopener"
         >

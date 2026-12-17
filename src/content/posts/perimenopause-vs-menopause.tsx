@@ -240,7 +240,7 @@ export default function Post() {
         medicine</Link>. Because so much of the perimenopausal metabolic shift shows up
         on glucose curves before it shows up on a scale, the Holistically Rx primer on{' '}
         <a
-          href="https://holisticallyrx.com/health-blog/what-is-continuous-glucose-monitoring"
+          href="https://holisticallyrx.com/insights/what-is-continuous-glucose-monitoring"
           target="_blank"
           rel="noopener"
         >

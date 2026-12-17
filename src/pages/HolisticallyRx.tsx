@@ -212,7 +212,7 @@ const HolisticallyRx = () => {
             <div className="text-center">
               <Button 
                 size="lg"
-                className="bg-medical-primary text-white hover:bg-medical-accent px-10"
+                className="bg-medical-primary text-white hover:bg-medical-accent px-6 sm:px-10 h-auto py-3 whitespace-normal text-center max-w-full"
                 asChild
               >
                 <a 
