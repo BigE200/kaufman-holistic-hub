@@ -250,7 +250,7 @@ const Terms = () => {
                 </h2>
                 <div className="space-y-4 text-medical-gray-700">
                   <p>
-                    These Terms are governed by the laws of the State of Oklahoma, without regard to conflict of law principles. Any disputes arising under these Terms will be resolved in the courts of Oklahoma.
+                    These Terms are governed by the laws of the State of Missouri, without regard to conflict of law principles. Any disputes arising under these Terms will be resolved in the courts of Missouri.
                   </p>
                   <p>
                     You agree to resolve any disputes through individual legal action and waive any right to participate in class action lawsuits or class-wide arbitrations.
