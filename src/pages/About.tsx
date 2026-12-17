@@ -7,7 +7,6 @@ import DisclaimerBanner from '@/components/DisclaimerBanner';
 import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 import { PersonSchema, WebPageSchema } from '@/components/StructuredData';
-import drKaufmanOptimized from '@/assets/dr-kaufman-optimized.webp';
 import drKaufmanImage from '@/assets/dr-kaufman-white-coat-2011.jpg';
 
 const About = () => {
@@ -121,25 +120,21 @@ const About = () => {
             </div>
             
             <div className="relative">
-              <picture>
-                <source srcSet={drKaufmanOptimized} type="image/webp" />
-                <img
-                  src={drKaufmanImage}
-                  alt="Dr. Erick Kaufman, MD - Medical Scientist and Healthcare Entrepreneur"
-                  className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
-                  fetchPriority="high"
-                  decoding="async"
-                  width={400}
-                  height={500}
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
-                  style={{ 
-                    contentVisibility: 'auto', 
-                    containIntrinsicSize: '400px 500px',
-                    objectFit: 'cover',
-                    objectPosition: 'center top'
-                  }}
-                />
-              </picture>
+              <img
+                src={drKaufmanImage}
+                alt="Dr. Erick Kaufman, MD - Medical Scientist and Healthcare Entrepreneur"
+                className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
+                fetchPriority="high"
+                decoding="async"
+                width={400}
+                height={500}
+                style={{ 
+                  contentVisibility: 'auto', 
+                  containIntrinsicSize: '400px 500px',
+                  objectFit: 'cover',
+                  objectPosition: 'center top'
+                }}
+              />
             </div>
           </div>
         </div>
