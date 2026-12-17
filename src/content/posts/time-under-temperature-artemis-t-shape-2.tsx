@@ -64,7 +64,7 @@ export default function Post() {
 
       <p>
         Erick Kaufman, MD | Internal medicine physician, ophthalmology-trained | Co-Founder,
-        HolisticallyRx, Springfield, Missouri
+        Holistically Rx, Springfield, Missouri
       </p>
 
       <h2 id="treatment-room">A question from the treatment room</h2>
@@ -330,7 +330,7 @@ export default function Post() {
       </p>
 
       <p>
-        <strong>Disclosure:</strong> I am co-founder of HolisticallyRx, which offers Artemis
+        <strong>Disclosure:</strong> I am co-founder of Holistically Rx, which offers Artemis
         T-Shape 2 treatments, and I have a financial interest in the device used there. I also
         have a business relationship with Artemis North America.
       </p>

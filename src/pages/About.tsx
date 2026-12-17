@@ -8,7 +8,7 @@ import AIChat from '@/components/AIChat';
 import SEOHead from '@/components/SEOHead';
 import { PersonSchema, WebPageSchema } from '@/components/StructuredData';
 import drKaufmanOptimized from '@/assets/dr-kaufman-optimized.webp';
-import drKaufmanImage from '@/assets/dr-kaufman-headshot.jpg';
+import drKaufmanImage from '@/assets/dr-kaufman-white-coat-2011.jpg';
 
 const About = () => {
   const milestones = [
@@ -65,14 +65,14 @@ const About = () => {
       
       {/* Structured Data */}
       <PersonSchema 
-        name="Dr. C. Erick Kaufman, MD"
+        name="Dr. Erick Kaufman, MD"
         jobTitle="Founder & Physician Advisor"
         description="Medical scientist and systems builder. Founder of Doctors of Cannabis and co-founder of Holistically Rx."
         url="https://drerickkaufman.com/about"
-        image="https://drerickkaufman.com/dr-kaufman-social.jpg"
+        image="https://drerickkaufman.com/__l5e/assets-v1/94fd28b4-b32f-409d-90f1-b41c7eb68caf/dr-erick-kaufman-share.jpg"
       />
       <WebPageSchema 
-        name="About Dr. C. Erick Kaufman, MD"
+        name="About Dr. Erick Kaufman, MD"
         description="Learn about Dr. Erick Kaufman's journey from direct patient care to building healthcare systems."
         url="https://drerickkaufman.com/about"
       />
@@ -85,7 +85,7 @@ const About = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-4xl lg:text-5xl font-bold text-professional-navy mb-6">
-                Meet Dr. C. Erick Kaufman
+                Meet Dr. Erick Kaufman
               </h1>
               <p className="text-xl text-medical-gray-600 leading-relaxed mb-8">
                 A medical scientist and systems builder who recognized that the traditional healthcare model was broken—and decided to build a better way.
@@ -125,7 +125,7 @@ const About = () => {
                 <source srcSet={drKaufmanOptimized} type="image/webp" />
                 <img
                   src={drKaufmanImage}
-                  alt="Dr. C. Erick Kaufman, MD - Medical Scientist and Healthcare Entrepreneur"
+                  alt="Dr. Erick Kaufman, MD - Medical Scientist and Healthcare Entrepreneur"
                   className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
                   fetchPriority="high"
                   decoding="async"

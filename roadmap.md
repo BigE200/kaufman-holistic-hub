@@ -26,4 +26,4 @@
 - [x] 17 Dec: replace the AI-generated share image with one built from the real cowboy-hat photo (index.html + SEOHead default); hero alt text without "C.".
 - [x] 17 Dec: board certification now past tense everywhere ("was board certified in Internal Medicine, 1998"); credential removed from search data.
 - [x] 17 Dec: add clinician article /blog/time-under-temperature-artemis-t-shape-2 (not published).
-- [ ] Erick to decide: `src/assets/dr-kaufman-headshot.jpg` (About page fallback + search-data image) and unused `dr-kaufman-web-optimized.webp` look AI-generated and differ from the real 2011 white-coat photo; `https://drerickkaufman.com/dr-kaufman-headshot.jpg` and `/dr-kaufman-social.jpg` in search data return 404.
+- [x] Done 17 Dec (AI files deleted, About fallback is the real 2011 photo, dead image addresses point to the share image): `src/assets/dr-kaufman-headshot.jpg` (About page fallback + search-data image) and unused `dr-kaufman-web-optimized.webp` look AI-generated and differ from the real 2011 white-coat photo; `https://drerickkaufman.com/dr-kaufman-headshot.jpg` and `/dr-kaufman-social.jpg` in search data return 404.

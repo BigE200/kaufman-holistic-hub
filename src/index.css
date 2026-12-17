@@ -267,11 +267,6 @@
     contain: layout style paint;
   }
 
-  /* WebP support check */
-  .webp .hero-image {
-    background-image: url('./assets/dr-kaufman-optimized.webp');
-  }
-
   /* Resource hints */
   img[loading="lazy"] {
     opacity: 0;

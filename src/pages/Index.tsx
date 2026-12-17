@@ -41,7 +41,7 @@ const Index = () => {
         jobTitle="Founder & Physician Advisor"
         description="Physician, medical scientist, and educator with 232 peer-reviewed citations. Founder of Doctors of Cannabis and co-founder of Holistically Rx. Does not see, diagnose or treat patients — connects patients with vetted, independent licensed providers."
         url="https://drerickkaufman.com"
-        image="https://drerickkaufman.com/dr-kaufman-social.jpg"
+        image="https://drerickkaufman.com/__l5e/assets-v1/94fd28b4-b32f-409d-90f1-b41c7eb68caf/dr-erick-kaufman-share.jpg"
       />
       <WebSiteSchema />
       <FAQSchema
